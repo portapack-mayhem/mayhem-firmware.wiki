@@ -10,7 +10,7 @@ The current list is:
 |-------|---|-------------|------|------|------|------|------|------|----|
 |[H1 R1](#h1r1r2)|:+1:|2.4"||:heavy_check_mark:||QFP64||||
 |[H1 R2](#h1r1r2)|:+1:|2.4"|:heavy_check_mark:|||QFP64||||
-|[H2M (Mayhem edition)](#h2m-mayhem-edition)|:+1:|3.2"|||:heavy_check_mark:|QFP100||||
+|[H2M (Mayhem edition)](#h2m-mayhem-edition)|:heart::+1:|3.2"|||:heavy_check_mark:|QFP100||||
 |[H2 (H2 R1)](#h2)|:+1:|3.2"|:heavy_check_mark:|||QFP64||||
 |[H2 (maxgeek)](#maxgeek-h2)|:question:|3.2"||||QFP64||||
 |[H2 (old OpenSource SDRLab version)](#h2)|:+1:|3.2"|:heavy_check_mark:|||QFP64|||:heavy_check_mark:|
