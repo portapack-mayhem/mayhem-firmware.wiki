@@ -77,7 +77,7 @@
   * [Scanner](Scanner)
   * [Microphone Transceiver](Microphone-Transceiver)
   * [Looking Glass](Looking-Glass)
-  * [Tools](Tools)
+  * [Utilities](Utilities)
     * [Antenna length](antennas)
     * [File manager](File-manager)
     * [Freq manager](Freq-manager)
