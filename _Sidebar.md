@@ -88,7 +88,7 @@
     * Wave viewer
     * [Flash Utility](Flash-Utility)
     * [Wipe SD card](Wipe-SD-Card)  
-    * [Pac-Man](Pac-Man)  
+    * [Pac-Man](Pac ‐ Man)  
   * [Settings](Settings)
     * [App Settings](Settings#app-settings)
     * [Audio](Settings#audio)
