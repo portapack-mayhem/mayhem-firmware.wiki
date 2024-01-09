@@ -10,6 +10,7 @@ The current list is:
 |-------|---|-------------|------|------|------|------|------|------|----|
 |[H1 R1](#h1r1r2)|:+1:|2.4"||:heavy_check_mark:||QFP64||||
 |[H1 R2](#h1r1r2)|:+1:|2.4"|:heavy_check_mark:|||QFP64||||
+|[H2M (Mayhem edition)](#h2m)|:+1:|3.2"|||:heavy_check_mark:|QFP100||||
 |[H2 (H2 R1)](#h2)|:+1:|3.2"|:heavy_check_mark:|||QFP64||||
 |[H2 (maxgeek)](#maxgeek-h2)|:question:|3.2"||||QFP64||||
 |[H2 (old OpenSource SDRLab version)](#h2)|:+1:|3.2"|:heavy_check_mark:|||QFP64|||:heavy_check_mark:|
@@ -54,6 +55,17 @@ A: Check the hints on the top of this page.
 * Bigger touch screen
 * Different control/button layout
 * Built in battery
+
+## [H2M (Mayhem Edition)](https://www.aliexpress.com/item/1005006433814245.html)
+![image](https://github.com/eried/portapack-mayhem/assets/4393979/09800e60-044b-4be2-a9ea-ebe4707b87f9)
+![image](https://github.com/eried/portapack-mayhem/assets/4393979/858bbcf1-5b48-4302-a401-cc8f2b6eb9df)
+
+
+### Differences:
+* Custom PCB built specifically for Mayhem with all the top contributors names silkscreened on the back of it and the Mayhem logo on the front.
+* This usually comes with a new crystal clear case so you can see all the beautiful silkscreen art.
+* Comes with a built in microphone.
+* Has new CPLD code so the reboot button doesn't freeze the device unlike some of the other H2's on the market.
 
 ## H2 (old OpenSourceSDRLab version)
 ![261866889-6a4c7de5-15f2-4119-9329-db76917f9466-b](https://github.com/eried/portapack-mayhem/assets/129641948/7078c63c-cc35-4636-946c-6f944171d455)
