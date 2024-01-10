@@ -57,8 +57,8 @@ A: Check the hints on the top of this page.
 * Built in battery
 
 ## [H2M (Mayhem Edition)](https://www.aliexpress.com/item/1005006433814245.html)
-![image](https://github.com/eried/portapack-mayhem/assets/4393979/09800e60-044b-4be2-a9ea-ebe4707b87f9)
-![image](https://github.com/eried/portapack-mayhem/assets/4393979/858bbcf1-5b48-4302-a401-cc8f2b6eb9df)
+![image](https://github.com/portapack-mayhem/mayhem-firmware/assets/4393979/8e5b661c-f946-4cee-8b2d-0a615f7715f4)
+![image](https://github.com/portapack-mayhem/mayhem-firmware/assets/4393979/c4366743-d46a-4155-9758-e99bef734ed6)
 
 
 ### Differences:
