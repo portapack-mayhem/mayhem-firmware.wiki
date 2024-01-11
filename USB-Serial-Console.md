@@ -1,5 +1,3 @@
-# USB Serial Console
-
 The PortaPack Mayhem firmware exposes a serial console via USB when connected to a computer.
 
 ![image](https://github.com/portapack-mayhem/mayhem-firmware/assets/1091420/2caf6ccf-0ee2-4bad-8a19-a140ee856c84)
