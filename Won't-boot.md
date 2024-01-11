@@ -33,8 +33,8 @@ If you device won't boot and leaves you on a black screen, then you will need to
 
 >p.s. ^valid content : either a splash screen or any of the interface
 
-
-_**Note:** H2+ usually require you to hold the **UP key** on the first boot to configure them._
+> [!NOTE]  
+> H2+ usually require you to hold the **UP key** on the first boot to configure them.
 
 _This is valid from nightly version **n_220412** and stable release version: **v1.5.1**_
 
