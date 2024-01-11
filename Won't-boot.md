@@ -38,62 +38,61 @@ If you device won't boot and leaves you on a black screen, then you will need to
 
 _This is valid from nightly version **n_220412** and stable release version: **v1.5.1**_
 
-## H2+ (and H1) not powering up , just black LCD (after flashing new Mayhem fw, and it is ignoring previous above key buttons init description ):
+## H2+ (and H1) not powering up, just black LCD (after flashing new Mayhem FW, and it is ignoring previous above key buttons init description):
 
-If your device was working correctly before updating the fw , and now you just got black screen after been reflashed and it is ignoring the keyboard of the above instructions and looks like bricked , you have several options , depending the case that you have : 
- 
-### (1) if your device  is still detecting correctly the USB plug to your USB PC 
-(showing in the front of the HackRF board a green LED when plug in USB cable ) , You are lucky , it means that your device is in “hackrf mode” , with good USB communication ,
-### then just follow the below process (I)
+If your device was working correctly before updating the firmware, and now you see a black screen after it's been flashed and it is ignoring the keyboard of the above instructions and looks like it's bricked (or also if the Mayhem menus appear but running any app causes an M0 guru fault indicating that the ROM may be partially flashed), then you have several options to try below depending the situation. Make sure the PortaPack is charged using a separate 5V USB power adapter (not connected to the PC).  After charging, connect the USB cable from your PC to the device and follow the steps below:
 
-### (2) if you have an H1 device (without integrated battery)  that does not detect any USB communication, 
- (usually no need to be disassembled ), Just  try to set up it to DFU mode , And after,  Send from terminal that following command 
+### (1) If your device is still detecting correctly the USB plug to your USB PC
+(showing in the front of the HackRF board a green LED when plug in USB cable), then you are lucky; it means that your device is in “hackrf mode”, with good USB communication,
+**then just follow the below process (I)**
 
-Type dfu-util --device 1fc9:000c --alt 0 --download hackrf_one_usb.dfu
+### (2) If you have an H1 device (without integrated battery) that does not detect any USB communication
+(usually no need to disassemble), try to set up it to DFU mode (by holding in the DFU button while turning on power or attaching the USB cable).  In DFU mode, the device will show up as an "NXP LPC" USB device.  While in DFU mode, run the following batch file: 
 
-You will see from that point that the USB LED from the Hackrf becomes active. You can confirm it , with linux command lsub ==> we are in hackrf mode, with green LED when connecting USB cable to the USB), 
-### then just follow the below process (I)
+`dfu_hackrf_one.bat`
+This batch file performs the command:   dfu-util --device 1fc9:000c --alt 0 --download hackrf_one_usb.dfu
 
-### (3) if you have an H2+ (With integrated battery) device that does not detect any USB communication 
- (in my case , there is no way to put it into DFU mode  without disassembling and separating Hackrf from Portapack  ) , 
-In that case, Dissassembly carefully both boards from the metal case box .
+You will see from that point that the green USB LED from the Hackrf becomes active when the USB cable is connected, and the linux command lsusb should show a "Great Scott Gadgets HackRF One" device. If hackrf mode has been entered successfully, **then just follow the below process (I)**
+
+### (3) If you have an H2+ (with integrated battery) device that does not detect any USB communication,
+first try the steps under (2) above.  If that does not work, then disassembling the HackRF from the PortaPack will be necessary to get the device into DFU mode.
+In that case, Dissassemble carefully both boards from the metal case box.
 Separate with maximum care to not bend / force so much the PCB's and the LCD Panel , both boards (Hackrf - Portapack) , It is a matter of patience , step by step from both connectors , trying to keep coplanarity of both boards ,
 ![image](https://user-images.githubusercontent.com/86470699/227355755-a0213c19-31e9-42d1-beb4-f58e04bad355.png)
 
 
-(A) pick up your hackrf board ,
+
+(A) Once disassembled, pick up your hackrf board,
 ![image](https://user-images.githubusercontent.com/86470699/227356035-3dd044f0-dfb1-4bfe-b780-6c05fa038770.png)
 
- connect it to USB,
- If it's not bricked , you will have a green LED when plugging USB. 
- if it is bricked you will need to set up to DFU mode 
+ and connect it to USB.
+ If it's not bricked, you will have a green LED when plugging USB (indicating HackRF mode is enabled). 
+ if it is bricked you will need to enter DFU mode (by holding in the DFU button while turning on power or attaching the USB cable).
+In DFU mode, the device will show up as an "NXP LPC" USB device. While in DFU mode, run the following batch file to get the device into HackRF mode:
 
-And after,  Send from terminal that following command  (to put your  device in correct “Hackrf mode” (with green LED when connecting USB cable to the USB), 
+`dfu_hackrf_one.bat`
+This batch file performs the command:   dfu-util --device 1fc9:000c --alt 0 --download hackrf_one_usb.dfu
 
- Type dfu-util --device 1fc9:000c --alt 0 --download hackrf_one_usb.dfu 
-
-You will see from that point that the USB LED from the Hackrf becomes active. You can confirm it , with linux command lsub ==> we are in hackrf mode,
-### then just follow the below process (I)
-
+You will see from that point that the green USB LED from the Hackrf becomes active when the USB cable is connected, and the linux command lsusb should show a "Great Scott Gadgets HackRF One" device. If hackrf mode has been entered successfully, **then just follow the below process (I)**
 
 
 
 ## Special Step process (I) to recover it (usually only needs to be done just once)
 
-Assuming that you are here, with already in correct Hackrf mode (with green LED when connecting USB cable to the USB),
+Assuming that you are here, with already in correct Hackrf mode (with green LED when connecting USB cable to the USB).  If you have already done the steps below in the past, you can skip to just flashing the firmware to the latest version using HackRF mode (see Flashing page of this Wiki).
 
-In case that you have H2+ Portapack with big CPLD QFP100, 
+**In case that you have H2+ Portapack with big CPLD QFP100:**
      flash it with special fw jumbo77 1.43 first 
 
-In case that you have H1/H2+ Portapack with standard small CPLD QFP64, 
-      flash it with official  Mayhem fw  1.43 first 
+**In case that you have H1/H2+ Portapack with standard small CPLD QFP64:**
+     flash it with official Mayhem fw 1.43 first 
      
-If you came from (3) case , assemble both  boards again.
+If you came from (3) case, assemble both boards again.
 
 Then , 
 (a) Confirm correct boot  power up of fw version 1.43 (special jumbo 1.4.3 for big CPLD QFP100,  or official 1.4.3  for std CPLD QFP64)  
 
-(b) From that 1.43 fw ,with correct boot,  put the device in “hackRF mode” and flash it again, but now with latest Mayhem firmware.
+(b) From that 1.43 fw ,with correct boot, put the device in “hackRF mode” and flash it again, but now with latest Mayhem firmware.
 
 (c) At first power up, keep pressing the appropriate button for your unit for more than 2 secs, until getting correct LCD display, and it should work all correctly ! 
 
