@@ -53,6 +53,7 @@ If your device was working correctly before updating the firmware, and now you s
 This batch file performs the command:   dfu-util --device 1fc9:000c --alt 0 --download hackrf_one_usb.dfu
 
 You will see from that point that the green USB LED from the Hackrf becomes active when the USB cable is connected, and the linux command lsusb should show a "Great Scott Gadgets HackRF One" device. If hackrf mode has been entered successfully, **then just follow the below process (I)**
+If not, see [Update firmware troubleshooting](https://github.com/portapack-mayhem/mayhem-firmware/wiki/Update-firmware-troubleshooting).
 
 ### (3) If you have an H2+ (with integrated battery) device that does not detect any USB communication,
 first try the steps under (2) above.  If that does not work, then disassembling the HackRF from the PortaPack will be necessary to get the device into DFU mode.
@@ -79,7 +80,7 @@ You will see from that point that the green USB LED from the Hackrf becomes acti
 
 ## Special Step process (I) to recover it (usually only needs to be done just once)
 
-Assuming that you are here, with already in correct Hackrf mode (with green LED when connecting USB cable to the USB).  If you have already done the steps below in the past, you can skip to just flashing the firmware to the latest version using HackRF mode (see Flashing page of this Wiki).
+Assuming that you are here, with already in correct Hackrf mode (with green LED when connecting USB cable to the USB).  If you have already done the steps below in the past, you can skip to just flashing the firmware to the latest version using HackRF mode, see [Update firmware](https://github.com/portapack-mayhem/mayhem-firmware/wiki/Update-firmware).
 
 **In case that you have H2+ Portapack with big CPLD QFP100:**
      flash it with special fw jumbo77 1.43 first 
