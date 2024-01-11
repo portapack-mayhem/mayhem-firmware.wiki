@@ -6,7 +6,7 @@
 * [Intended use and Legality](Intended-Use-and-Legality)
 * [Features](Features)
 * [PortaPack Versions (which one to buy)](PortaPack-Versions)
-* [Hackrf Versions](Hackrf-versions)
+* [HackRF Versions](HackRF-versions)
 * [Firmware update procedure](Update-firmware)
   * [Updating the CPLD](Updating-the-CPLD)
 * [Description of the hardware](Hardware-overview)
