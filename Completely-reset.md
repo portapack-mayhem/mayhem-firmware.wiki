@@ -37,7 +37,7 @@
 
 # Notes
 
-* If your device cannot be recongnized whatever you do:
+* If your device cannot be recognized no matter whatever you do:
 
   * Try on a Linux machine.
   * Try at least 5 different cables.
