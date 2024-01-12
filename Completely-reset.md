@@ -44,4 +44,5 @@
 * If you are a Ubuntu or Ubuntu based user:
 
   * Ubuntu doesn't update their `hackrf`packages in their stable repo (till 2024.Jan.02, they're still keeping 2021 version), so you might have a bunch of issues. Just don't use Ubuntu or Ubuntu based distro.
+* You can try to update the Xilinx cpld on Hackrf, following this: https://github.com/portapack-mayhem/mayhem-firmware/wiki/Updating-the-Xilinx-CPLD-on-hackrf-board
 * Submit a GitHub issue if the problem you are trying to resolve still exist.
