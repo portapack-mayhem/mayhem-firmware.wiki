@@ -2,7 +2,7 @@ You can update the CPLD manually:
 
 First get the original HackRF project into your computer:
 
-`git clone https://github.com/mossmann/hackrf.git`
+`git clone https://github.com/greatscottgadgets/hackrf`
 
 Then, connect your portapack into your machine, put it into HackRF mode and use the following command in order to update the CPLD:
 
