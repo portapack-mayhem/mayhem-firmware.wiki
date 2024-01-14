@@ -5,5 +5,5 @@ User FAQ:
   > A: Try [Completely reset](Completely-reset), if not helps, try [Updating the Xilinx CPLD on hackrf board](Updating-the-Xilinx-CPLD-on-hackrf-board), if still not helps, [report an issue on GitHub](https://github.com/portapack-mayhem/mayhem-firmware/issues/new/choose).  
 - Q: `no splash screen displayed`/`No time & date displayed`/ `touchscreen not working`/ `status bar icon disappeared`/ `backlight timeout abnormal`/ `encoder dial abnormal`  
   > A: It's an option in settings, go check settings.  
-- Q: It says `xxx missing`/ `can't find xxx`/ `xxx read error`/ `xxx out of date`/ `apps are missing`/ `can't see xxx`  
+- Q: It says `xxx missing`/ `can't find xxx`/ `xxx read error`/ `xxx is outdated`/ `apps are missing`/ `can't see xxx`  
   > A: Make sure you correctly put the sdcard contents matching your firmware version.    
