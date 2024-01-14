@@ -64,4 +64,4 @@ The terminal exposes the ChibiOS/RT Shell:
 
  ![291070841-9e4ecef9-89bb-4a47-be0c-710384a84a22](https://github.com/eried/portapack-mayhem/assets/13151053/b7156f62-537a-4a7b-9d76-0c197992a040)
 > [!TIP]
-> there is a faster binary write option: `frw`
+> there is a faster binary write option: `fwb`
