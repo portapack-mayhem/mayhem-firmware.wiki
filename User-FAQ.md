@@ -1,4 +1,3 @@
-User FAQ:
 - Q: My device `never boot`/ `white screen`/ `black screen` after `upgrade firmware`/ `reset`/ `coin battery dead`/ `took out sdcard`.  
   > A: Check [Won't boot](Won't-boot) and [Config Menu](Config-Menu)  
 - Q: Something is `abnormal`/ `crashed`/ `not working`/ `behaving unexpected`/ `Guru Meditation`
