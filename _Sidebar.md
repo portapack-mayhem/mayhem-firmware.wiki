@@ -5,7 +5,7 @@
 * [First steps](First-steps)
 * [Intended use and Legality](Intended-Use-and-Legality)
 * [Features](Features)
-* [User FAQ](User-FAQ)
+* [FAQ](FAQ)
 * [PortaPack Versions (which one to buy)](PortaPack-Versions)
 * [HackRF Versions](HackRF-versions)
 * [Firmware update procedure](Update-firmware)
