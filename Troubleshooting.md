@@ -1,25 +1,9 @@
-# Troubleshooting
+| Problem                                            | Solution                                                                                                     |
+|----------------------------------------------------|--------------------------------------------------------------------------------------------------------------|
+| Does not boot / white screen / black screen / resets / coin battery dead | Check [Won't boot](Won't-boot) and [Config Menu](Config-Menu).                                              |
+| crash / not working / Guru Meditation.                            | Try [reset](Completely-reset). If still does not work, try [Updating the Xilinx CPLD on hackrf board](Updating-the-Xilinx-CPLD-on-hackrf-board). If nothing works, [report an issue on GitHub](https://github.com/portapack-mayhem/mayhem-firmware/issues/new/choose). |
+| No splash screen / No time & date / Touchscreen does not work / Status bar icon disappeared / Backlight timeout abnormal / Encoder dial abnormal | Check [settings](https://github.com/portapack-mayhem/mayhem-firmware/wiki/Settings).                                                               |
+| It says xxx missing / can't find xxx / xxx read error / xxx is outdated or you can't see xxx.                     | Make sure sdcard contents matches your [firmware version](https://github.com/portapack-mayhem/mayhem-firmware/releases).                              |
+| Unexpected spike on my waterfall / IQ / spectrum. | It's either a [DC offset](https://hackrf.readthedocs.io/en/latest/faq.html#what-is-the-big-spike-in-the-center-of-my-received-spectrum) or noise from power. For reducing the noise, try using the internal battery. For DC offset, there's nothing you can do. |
+| Something else | Check more _Troubleshooting_ topics on the sidebar |
 
-You can find here a list of common problems and a way to try to solve them:
-
-[Won't boot](Won't-boot)
-
-[Config Menu](Config-Menu)
-
-[Firmware upgrade](Update-firmware-troubleshooting)
-
-[Diagnose firmware update in Windows](Diagnose-firmware-update-in-Windows)
-
-[Receive Quality Issues](Help!-Im-not-receiving-anything!---Receive-Quality-Issues)
-
-[No TX/RX](preamplifier-ic-replacement)
-
-[H2+ speaker modifications](H2-Plus-speaker-modifications)
-
-[Dead Coin Cell Battery](Dead-Coin-Cell-Battery)
-
-[Factory Defaults](Factory-Defaults)
-
-[SD card not recognized by PC with the SD-card over USB selected](SD-card-not-recognized-by-PC-with-the-SD-card-over-USB-selected)
-
-[DFU overlay](DFU-overlay)
