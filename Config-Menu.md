@@ -29,3 +29,6 @@ When done correctly the TX, RX and USB LEDs will blink fast (8 times per second)
 Press the DFU button to switch to the next option. 10 presses will return you to the original active option.
 * **Don't press the DFU button too fast. Hold it down for at least 200ms or it might be ignored.**
 * Once a new option is active it is immediately saved. The device can be restarted and the new selected option will be active.
+
+## Unwanted Config Menu activation
+In some cases a PortaPack may start up intermittently in Config Menu mode, such as when the power button is pressed twice rapidly, or if a little electrical noise occurs when a USB cable is attached.  If this occurs frequently (dark screen and blinking LEDs), the Config Menu code can be disabled using the Settings -> Config Mode app (which sets a flag in persistent memory to disable the Config Menu completely).
