@@ -32,7 +32,7 @@ Below short example on using the BLE Rx App.
 https://vimeo.com/886881206?share=copy
 
 # References:
-BLE Tx App: https://github.com/eried/portapack-mayhem/wiki/BLETX
+BLE Tx App: [Bluetooth Low Energy Transmitter](../Bluetooth-Low-Energy-Transmitter)
 
 BLE Packet Types: https://www.bluetooth.com/wp-content/uploads/Files/Specification/Assigned_Numbers.pdf?id=3
 
