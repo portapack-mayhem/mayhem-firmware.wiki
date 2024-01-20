@@ -8,6 +8,8 @@ If you get a black or white screen after updating, please check the wiki here: [
 
 Maybe an update in the application settings broke the settings file for the app. Just go in the SETTINGS folder at the root of the SD card and delete the related settings file. As an example lets take the audio app: if we follow the previously mentioned method, then we just go and delete the rx_audio.ini file in SETTINGS directory. This will force a new settings file to be generated with all new needed parameters at the next attempt to launch the app.
 
+If an app is missing entirely, or greyed out, make sure that apps are placed in the APPS folder of the SD card and that their version matches that of the firmware.  Many apps have been moved from flash ROM to the SD card to make room for new apps.
+
 ## Update failed on Ubuntu/Mint/Ubuntu based distro?
 For Ubuntu and Mint user: Ubuntu based distro never maintains their repo for hackrf package. You’ll face a lot of weird problems if your hackrf is R9.  
 To resolve these, please compile hackrf package yourself, or use other distro.
