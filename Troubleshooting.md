@@ -1,6 +1,6 @@
 | Problem                                            | Solution                                                                                                     |
 |----------------------------------------------------|--------------------------------------------------------------------------------------------------------------|
-| Does not boot / white screen / black screen / resets / coin battery dead | Check [Won't boot](Won't-boot) and [Config Menu](Config-Menu).                                              |
+| Does not boot / white screen / black screen | Check [Won't boot](Won't-boot) and [Config Menu](Config-Menu).                                              |
 | Crash / Guru Meditation.                            | Try [Full reset](Completely-reset). If still does not work, try [Updating the Xilinx CPLD on hackrf board](Updating-the-Xilinx-CPLD-on-hackrf-board). If nothing works, [report an issue on GitHub](https://github.com/portapack-mayhem/mayhem-firmware/issues/new/choose). |
 | No splash screen / No time & date / Touchscreen does not work / Status bar icon disappeared / Backlight timeout abnormal / Encoder dial abnormal | Check [settings](https://github.com/portapack-mayhem/mayhem-firmware/wiki/Settings).                                                               |
 | It says xxx missing / can't find xxx / xxx read error / xxx is outdated or you can't see xxx.                     | Make sure sdcard contents matches your [firmware version](https://github.com/portapack-mayhem/mayhem-firmware/releases).                              |
