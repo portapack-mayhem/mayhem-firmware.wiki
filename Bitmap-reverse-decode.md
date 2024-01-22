@@ -1,0 +1,1 @@
+When you wanna check your bitmap with human eyes, you can use this script to convert it back to image that human eyes can read.
