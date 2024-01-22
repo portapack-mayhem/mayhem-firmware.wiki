@@ -4,4 +4,4 @@ To partially work around a dead or missing coin cell battery, persistent memory 
 
 Those with an H2 model and soldering skills might want to consider adding a larger CR2032 battery holder such as the one below (attached with double-stick foam tape), to lengthen the time that the coin battery lasts by about 6X:
 
-![coin-battery-mod1](https://github.com/eried/portapack-mayhem/assets/129641948/bafd644f-9792-40fa-95cb-d8a4dde76eca)
+![coin-battery-mod1](https://github.com/portapack-mayhem/mayhem-firmware/assets/129641948/bafd644f-9792-40fa-95cb-d8a4dde76eca)

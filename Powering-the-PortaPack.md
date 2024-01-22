@@ -15,7 +15,7 @@ If you identified the problem correctly, you can try to solve it by discarding t
 
 With this battery charging module, even using a powerbank, the interference due to the old noisy charging IC is gone.
 
-See the following pictures for more informations, and take a look at the [related issue](https://github.com/eried/portapack-mayhem/issues/898)
+See the following pictures for more informations, and take a look at the [related issue](https://github.com/portapack-mayhem/mayhem-firmware/issues/898)
 
 ![image](https://user-images.githubusercontent.com/3157857/234560558-0c103541-3309-4f44-bd3c-e0bf067b8d17.png)
 ![image](https://user-images.githubusercontent.com/3157857/234560580-4cc392a7-dab1-462c-bd83-c82f228bab66.png)

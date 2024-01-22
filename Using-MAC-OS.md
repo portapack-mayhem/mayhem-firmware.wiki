@@ -1,10 +1,10 @@
 > This guide is a temporal entry.
 
-1. Navigate into **github.com** (Create account if not have already) get your own fork of **eried/portapack-mayhem**
+1. Navigate into **github.com** (Create account if not have already) get your own fork of **portapack-mayhem/mayhem-firmware**
 
 1. Download and install Github Desktop  **https://desktop.github.com**
 
-1. Next, start github desktop, get into your account and clone forked eried/portapack-mayhem into local folder (i.e. **/Users/enrique/Documents/GitHub/portapack-mayhem**)
+1. Next, start github desktop, get into your account and clone forked portapack-mayhem/mayhem-firmware into local folder (i.e. **/Users/enrique/Documents/GitHub/portapack-mayhem**)
 
 1. Download and install Docker Desktop for Mac **https://hub.docker.com/editions/community/docker-ce-desktop-mac/**
 

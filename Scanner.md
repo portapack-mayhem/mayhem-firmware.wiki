@@ -73,5 +73,5 @@ Follow the instructions below to use Scanner as a Broadcast FM Radio Tuner:
 6. In future listening sessions, just load the same file (step 1) and Scanner will loop through the saved frequencies, spending "Wsa" delay time on each saved station.  To stay on a saved station indefinitely, press `<PAUSE>`.  To manually change stations, move focus to the `<PAUSE>`/`<RESUME>` button and use the tuning dial.  Additional stations may be added in the future by pressing `SRCH`, then `ADD FQ` as desired (step 5).  Consider renaming the frequency file to SCANNER.TXT if you wish it to be loaded automatically whenever the app is started.
 
 ## Also see:  Recon app
-Advanced users may want to try the [Recon](https://github.com/eried/portapack-mayhem/wiki/Recon) app, which is a more fully-featured Scanner application.
+Advanced users may want to try the [Recon](https://github.com/portapack-mayhem/mayhem-firmware/wiki/Recon) app, which is a more fully-featured Scanner application.
 

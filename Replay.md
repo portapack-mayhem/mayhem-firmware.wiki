@@ -2,7 +2,7 @@ This app allows captured signals to be replayed.
 
 # The UI
 
-![Playlist](https://github.com/eried/portapack-mayhem/assets/3761006/8e494c6a-bed6-43f8-8af0-aca58f7958ff)
+![Playlist](https://github.com/portapack-mayhem/mayhem-firmware/assets/3761006/8e494c6a-bed6-43f8-8af0-aca58f7958ff)
 
 Top controls
 * The top line is the name of the currently selected capture file to play (*.C8 or *.C16) .

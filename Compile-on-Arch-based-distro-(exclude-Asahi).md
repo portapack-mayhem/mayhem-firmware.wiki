@@ -42,7 +42,7 @@ _This will automatically add the path of arm toolchain to the ``PATH`` of your d
 # 3. Clone your repo to local and satisfying the sub-module
 ```
 cd ~
-git clone https://github.com/eried/portapack-mayhem.git
+git clone https://github.com/portapack-mayhem/mayhem-firmware.git
 cd portapack-mayhem  
 git submodule update --init --recursive
 ```

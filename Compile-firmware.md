@@ -1,16 +1,16 @@
 There are severals ways to compile the firmware. As the traditional way, check the original [Building from Source](https://github.com/furrtek/portapack-havoc/wiki/Building-from-source) document, however, Docker is recommended because it provides a very clean way to go from source to a `.bin` file.
 
-[Using Docker and Kitematic](https://github.com/eried/portapack-mayhem/wiki/Compile-firmware#using-docker-hub-and-kitematic)
+[Using Docker and Kitematic](https://github.com/portapack-mayhem/mayhem-firmware/wiki/Compile-firmware#using-docker-hub-and-kitematic)
 
-[Docker command-line reference](https://github.com/eried/portapack-mayhem/wiki/Compile-firmware#docker---command-line-reference)
+[Docker command-line reference](https://github.com/portapack-mayhem/mayhem-firmware/wiki/Compile-firmware#docker---command-line-reference)
 
-[Using Buddyworks and other CI platforms](https://github.com/eried/portapack-mayhem/wiki/Compile-firmware#using-buddyworks-and-other-ci-platforms)
+[Using Buddyworks and other CI platforms](https://github.com/portapack-mayhem/mayhem-firmware/wiki/Compile-firmware#using-buddyworks-and-other-ci-platforms)
 
-[Notes for Buddy.Works (and other CI platforms)](https://github.com/eried/portapack-mayhem/wiki/Compile-firmware#notes-for-buddyworks-and-other-ci-platforms)
+[Notes for Buddy.Works (and other CI platforms)](https://github.com/portapack-mayhem/mayhem-firmware/wiki/Compile-firmware#notes-for-buddyworks-and-other-ci-platforms)
 
-[Using ARM on Debian host](https://github.com/eried/portapack-mayhem/wiki/Compile-firmware#using-arm-on-debian)
+[Using ARM on Debian host](https://github.com/portapack-mayhem/mayhem-firmware/wiki/Compile-firmware#using-arm-on-debian)
 
-[All in one script for ARM on Debian host](https://github.com/eried/portapack-mayhem/wiki/Compile-firmware#all-in-one-script-for-arm-on-debian-host)
+[All in one script for ARM on Debian host](https://github.com/portapack-mayhem/mayhem-firmware/wiki/Compile-firmware#all-in-one-script-for-arm-on-debian-host)
 
 # Using Docker Hub and Kitematic
 
@@ -58,7 +58,7 @@ Make sure they look like this:
 
 After that click run!
 
-_Note: Come across a `/usr/bin/env: ‘python\r’: No such file or directory` error? RTFM and go back to step 2 https://github.com/eried/portapack-mayhem/wiki/Compile-firmware#step-2-clone-the-repository_
+_Note: Come across a `/usr/bin/env: ‘python\r’: No such file or directory` error? RTFM and go back to step 2 https://github.com/portapack-mayhem/mayhem-firmware/wiki/Compile-firmware#step-2-clone-the-repository_
 
 
 ## Step 4: Compile!
@@ -74,7 +74,7 @@ If you have additional questions, please check [this guide](Using-MAC-OS).
 If you are inclined for using the command line, you can try the following:
 * Clone the repository and submodules:
 ```
-git clone https://github.com/eried/portapack-mayhem.git
+git clone https://github.com/portapack-mayhem/mayhem-firmware.git
 cd portapack-mayhem
 git submodule update --init --recursive
 ```
@@ -135,7 +135,7 @@ You can use the following _yml _as your template for your CI platform (pipeline 
 
 ## Notes for Buddy.Works (and other CI platforms)
 
-If you decide to [ignore this guide](https://github.com/eried/portapack-mayhem/issues/75) and use the command line instead, you will need to include submodules
+If you decide to [ignore this guide](https://github.com/portapack-mayhem/mayhem-firmware/issues/75) and use the command line instead, you will need to include submodules
 
     git clone --recurse-submodules --remote-submodules <url>
 
@@ -192,7 +192,7 @@ some compiling errors to check it's better to call it without '-j 8')
 ## 4. Clone the eried's mayhem repository from GitHub (if not done before) into /opt
 
     cd /opt
-    sudo git clone --recurse-submodules https://github.com/eried/portapack-mayhem.git
+    sudo git clone --recurse-submodules https://github.com/portapack-mayhem/mayhem-firmware.git
 
 ## 5. Give permission for the portapack-mayhem directory to your user 
 
@@ -221,4 +221,4 @@ If you want to have all these commands in one go, go to https://github.com/GullC
 # Other Toolsets
 - [Linux Aarch64 gcc-arm-none-eabi-9-2020-q2-update-aarch64-linux.tar.bz2](https://developer.arm.com/-/media/Files/downloads/gnu-rm/9-2020q2/gcc-arm-none-eabi-9-2020-q2-update-aarch64-linux.tar.bz2?revision=7166404a-b4f5-4598-ac75-e5f8b90abb09&rev=7166404ab4f54598ac75e5f8b90abb09&hash=07EE5CACCCE77E97A1A8C049179D77EACA5AD4E5)
 - [Toolsets archive](https://developer.arm.com/downloads/-/gnu-rm)
-- [Compilation error after changing toolsets](https://github.com/eried/portapack-mayhem/issues/420)
+- [Compilation error after changing toolsets](https://github.com/portapack-mayhem/mayhem-firmware/issues/420)

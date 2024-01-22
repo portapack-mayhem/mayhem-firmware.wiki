@@ -1,6 +1,6 @@
 _**Note: This is for Windows only**_
 
-The steps on the [Compile-firmware](https://github.com/eried/portapack-mayhem/wiki/Compile-firmware#step-3-prepare-the-docker-container) page work fine for compiling, but you may find it takes around 35 minutes each time.
+The steps on the [Compile-firmware](https://github.com/portapack-mayhem/mayhem-firmware/wiki/Compile-firmware#step-3-prepare-the-docker-container) page work fine for compiling, but you may find it takes around 35 minutes each time.
 In this guide I will show you how to get that time down to 2 seconds - 1 minute depending on your hardware.
 
 
@@ -44,7 +44,7 @@ After Step 5 do this:
 
 ![image](https://user-images.githubusercontent.com/120348698/208135792-cb7ce5a0-69d8-4f7f-badf-e85e23e7979b.png)
 
-**Step 5.2)**  Do a sudo git clone --recurse-submodules `sudo git clone --recurse-submodules https://github.com/eried/portapack-mayhem.git`
+**Step 5.2)**  Do a sudo git clone --recurse-submodules `sudo git clone --recurse-submodules https://github.com/portapack-mayhem/mayhem-firmware.git`
 
 _(Note if it still doesn't compile, you might need to run ```git submodule update --init --recursive```)_
 

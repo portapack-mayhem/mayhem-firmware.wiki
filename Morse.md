@@ -17,5 +17,5 @@ The Key Items on the App that can be selected with the cursor and changed with t
 * **Start:** This button starts the transmission and if pressed again can stop the transmission.
 
 # Important note
-Due to the way it is designed, the first 2 characters are somewhat not sent. If you encounter the problem, try prefixing your message with two characters, like 'E' and space. Example: "E MyMessageStartsHere"  (see issue [!303](https://github.com/eried/portapack-mayhem/issues/303) if you think you can help)
+Due to the way it is designed, the first 2 characters are somewhat not sent. If you encounter the problem, try prefixing your message with two characters, like 'E' and space. Example: "E MyMessageStartsHere"  (see issue [!303](https://github.com/portapack-mayhem/mayhem-firmware/issues/303) if you think you can help)
 

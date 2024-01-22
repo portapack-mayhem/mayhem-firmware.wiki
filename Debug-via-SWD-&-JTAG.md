@@ -337,7 +337,7 @@ Before a microcontroller’s SWD port is serviceable, an initialization sequence
   
 (1) We need to buy a MULTI PURPOSE USB TO UART FT232H  MODULE  (RS232, RS422 o RS485), USB a FIFO, USB a FT1248, USB a JTAG, USB a SPI, USB a I2C))
 
-![image](https://github.com/eried/portapack-mayhem/assets/86470699/f4985d5c-ac16-472c-8be5-4c7baf3375c4)
+![image](https://github.com/portapack-mayhem/mayhem-firmware/assets/86470699/f4985d5c-ac16-472c-8be5-4c7baf3375c4)
 
 Features
 Chip: FT232H
@@ -359,7 +359,7 @@ Pin Number: 24 Pins
 
 (2) And prepare the proper interface cables to connect 4 wires + GND from the Hackrf connector . 
 
-![image](https://github.com/eried/portapack-mayhem/assets/86470699/8a1e6f1c-1808-47b2-bcc6-e1b4a1b1e92c)
+![image](https://github.com/portapack-mayhem/mayhem-firmware/assets/86470699/8a1e6f1c-1808-47b2-bcc6-e1b4a1b1e92c)
 
 From this 10 pin Hackrf  JTAG connector , we need to connect (4 wires + GND)  to the FT232H module. (the yellow pins, in  below JTAG table pinout) 
 
@@ -375,23 +375,23 @@ From this 10 pin Hackrf  JTAG connector , we need to connect (4 wires + GND)  to
 
 * GND - GND
 
-![image](https://github.com/eried/portapack-mayhem/assets/86470699/4fbe2694-db6b-4419-9818-c2c228f9efcc)
+![image](https://github.com/portapack-mayhem/mayhem-firmware/assets/86470699/4fbe2694-db6b-4419-9818-c2c228f9efcc)
 
 I used a bridge Hackrf female cable connector PCB , to make those easy connections .
 
-![image](https://github.com/eried/portapack-mayhem/assets/86470699/cbc64b35-e65d-4134-86d5-9e097193f7e5)
+![image](https://github.com/portapack-mayhem/mayhem-firmware/assets/86470699/cbc64b35-e65d-4134-86d5-9e097193f7e5)
 
-![image](https://github.com/eried/portapack-mayhem/assets/86470699/2a375e0a-bfdb-499f-8d38-b9117738012b)
+![image](https://github.com/portapack-mayhem/mayhem-firmware/assets/86470699/2a375e0a-bfdb-499f-8d38-b9117738012b)
 
-![image](https://github.com/eried/portapack-mayhem/assets/86470699/cd90fa5f-afb7-4a84-a795-52ee39d4bcce)
+![image](https://github.com/portapack-mayhem/mayhem-firmware/assets/86470699/cd90fa5f-afb7-4a84-a795-52ee39d4bcce)
 
-![image](https://github.com/eried/portapack-mayhem/assets/86470699/09e2e44e-9727-4b18-8952-12cea8bcd758)
+![image](https://github.com/portapack-mayhem/mayhem-firmware/assets/86470699/09e2e44e-9727-4b18-8952-12cea8bcd758)
 
-![image](https://github.com/eried/portapack-mayhem/assets/86470699/a738661a-5bc1-40f3-b16b-32cfc875dad9)
+![image](https://github.com/portapack-mayhem/mayhem-firmware/assets/86470699/a738661a-5bc1-40f3-b16b-32cfc875dad9)
 
-![image](https://github.com/eried/portapack-mayhem/assets/86470699/16759631-22a0-4a54-8f73-bec586070b37)
+![image](https://github.com/portapack-mayhem/mayhem-firmware/assets/86470699/16759631-22a0-4a54-8f73-bec586070b37)
 
-![image](https://github.com/eried/portapack-mayhem/assets/86470699/d5458f98-bd65-4d22-85ab-477a2382944b)
+![image](https://github.com/portapack-mayhem/mayhem-firmware/assets/86470699/d5458f98-bd65-4d22-85ab-477a2382944b)
 
 
 (3) Make sure to have installed the OpenOCD package.
@@ -424,7 +424,7 @@ Info : Listening on port 3334 for gdb connections"
 
 It is matching with the expected M0, M4 JTAG ID, 
 
-![image](https://github.com/eried/portapack-mayhem/assets/86470699/d1c6c8d5-55c6-418d-a571-02a99e1c878c)
+![image](https://github.com/portapack-mayhem/mayhem-firmware/assets/86470699/d1c6c8d5-55c6-418d-a571-02a99e1c878c)
 
 then , now you are ready to proceed with vscode debug integration, 
 
@@ -434,7 +434,7 @@ then , now you are ready to proceed with vscode debug integration,
 
 Note , it can be added to the previous  SWD Jeff debug  module block  , so in this example , my launch.json file  , will have 3 config blocks , and  every time before debugging , you will need to connect Jeff SWD or FT232H JTAG , and  select the proper one, and click play 
 
-![image](https://github.com/eried/portapack-mayhem/assets/86470699/84317aea-d40d-422b-97e7-888dfb6a04e4)
+![image](https://github.com/portapack-mayhem/mayhem-firmware/assets/86470699/84317aea-d40d-422b-97e7-888dfb6a04e4)
 
 When you select M4 debug 
 → you will need to update in the  launch.json file the proper .elf  file , according to the selected  proc_m4_file.ccp to be debug. (example :  "program": "${workspaceRoot}/build/firmware/baseband/baseband_weather.elf",)

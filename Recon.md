@@ -1,6 +1,6 @@
 # Recon App
 
-![Recon main](https://github.com/eried/portapack-mayhem/assets/3157857/bdd92d23-e8e0-4079-a0dc-ce638787123a)
+![Recon main](https://github.com/portapack-mayhem/mayhem-firmware/assets/3157857/bdd92d23-e8e0-4079-a0dc-ce638787123a)
 - [Recon App](#recon-app)
   * [Important note](#important-note)
   * [Introduction](#introduction)
@@ -94,9 +94,9 @@ More:
 * Check that 'input: load freqs' and 'input: load ranges' are checked
 
 # Main Screens
-![Recon Mode](https://github.com/eried/portapack-mayhem/assets/3157857/bc8e4fc4-2638-4ae9-b3e1-e0528dd7d722)
-![Scan Mode](https://github.com/eried/portapack-mayhem/assets/3157857/fc554fe9-ea1c-4dec-8018-cd6f320e2916)
-![Manual mode](https://github.com/eried/portapack-mayhem/assets/3157857/4af58a51-f163-435d-ac74-8070e069fcb4)
+![Recon Mode](https://github.com/portapack-mayhem/mayhem-firmware/assets/3157857/bc8e4fc4-2638-4ae9-b3e1-e0528dd7d722)
+![Scan Mode](https://github.com/portapack-mayhem/mayhem-firmware/assets/3157857/fc554fe9-ea1c-4dec-8018-cd6f320e2916)
+![Manual mode](https://github.com/portapack-mayhem/mayhem-firmware/assets/3157857/4af58a51-f163-435d-ac74-8070e069fcb4)
 
 Buttons and information description, from top to bottom, and left to right. [NAME] is used to mark a button / gui element that the user can change, else it's a description of an onscreen information.
 
@@ -130,7 +130,7 @@ Buttons and information description, from top to bottom, and left to right. [NAM
 
 # CONFIG 
 ## Main RECON settings page
-![Recon App Main CONFIG page](https://github.com/eried/portapack-mayhem/assets/3157857/3414842e-8ec7-47c0-8eb1-f8aba66ee0e8)
+![Recon App Main CONFIG page](https://github.com/portapack-mayhem/mayhem-firmware/assets/3157857/3414842e-8ec7-47c0-8eb1-f8aba66ee0e8)
 
 * input file => File from which we will load frequencies or ranges to search (default FREQMAN/RECON.TXT)
 * output file => File into which we will save frequency using STORE button or autosave mode (default FREQMAN/RECON_RESULTS.TXT)
@@ -141,7 +141,7 @@ Buttons and information description, from top to bottom, and left to right. [NAM
 * clear output at start => If checked then the output file is blanked at app start. If you're using that feature and want to keep one of your search results, do not forgot to go into filemanager to rename the file before starting the Recon app one more time
 
 ## More CONFIG settings page
-![Recon App More CONFIG page](https://github.com/eried/portapack-mayhem/assets/3157857/0f7b57dd-6c2d-4411-a0ce-3f1dc90122ec)
+![Recon App More CONFIG page](https://github.com/portapack-mayhem/mayhem-firmware/assets/3157857/0f7b57dd-6c2d-4411-a0ce-3f1dc90122ec)
 
 One of the first two options have to be checked else nothing will be loaded at all and only manual range search will be available
 * load freq => allow load of frequencies

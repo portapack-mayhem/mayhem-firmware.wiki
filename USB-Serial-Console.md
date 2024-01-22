@@ -10,12 +10,12 @@ Any serial terminal client can be used to connect like PuTTY, minicom, screen, [
 
 The terminal exposes the ChibiOS/RT Shell:
 
-![grafik](https://github.com/eried/portapack-mayhem/assets/13151053/0642485a-ff13-4386-a1f4-4516d654d8dc)
+![grafik](https://github.com/portapack-mayhem/mayhem-firmware/assets/13151053/0642485a-ff13-4386-a1f4-4516d654d8dc)
 
 # Available Commands
 * `help`: lists all available commands.
 
-  ![grafik](https://github.com/eried/portapack-mayhem/assets/13151053/80e42df3-3db7-4804-bdd7-5e33015781ee)
+  ![grafik](https://github.com/portapack-mayhem/mayhem-firmware/assets/13151053/80e42df3-3db7-4804-bdd7-5e33015781ee)
 * `info`: shows the ChibiOS/RT system details.
 * `systime`: shows the uptime in ms.
 * `reboot`: reboots the PortaPack. This will also work on devices where the reset button is not working.
@@ -25,7 +25,7 @@ The terminal exposes the ChibiOS/RT Shell:
 * `flash`: This is the [Flash Utility](Flash-Utility).
 * `screenshot`: Takes a screenshot.
 
-  ![grafik](https://github.com/eried/portapack-mayhem/assets/13151053/1c5278a9-3977-4bf7-8043-44cc524e8b83)
+  ![grafik](https://github.com/portapack-mayhem/mayhem-firmware/assets/13151053/1c5278a9-3977-4bf7-8043-44cc524e8b83)
 * `cmd_screenframe`: Replies with the screen's content. Format is 1 line / screen line, and for each pixel HEX (2 char) in the R,G,B order. So one line will be 720 + newline.
 * `cmd_screenframeshort`: Replies with the screen's content. Format is 1 line / screen line, and for each pixel you'll get 1 character. Format is '00RRGGBB' + 32. So for black you'll get 32 (' '). For white 95 ('_').
 * `gotgps`: You can send apps your current position. Format `gotgps lat lon <alt> <speed>`. Lat, lon is mandantory with '.' as a decimal separator.
@@ -34,7 +34,7 @@ The terminal exposes the ChibiOS/RT Shell:
 * `appstart`: You can start apps from the list given by the `applist` command. 1 paremeter needed, the app's short name. It'll stop any running apps.
 * `write_memory`: Writes arbitrary memory locations.
 
-  ![grafik](https://github.com/eried/portapack-mayhem/assets/13151053/6d655d31-8de4-4c70-aa30-e0540583c236)
+  ![grafik](https://github.com/portapack-mayhem/mayhem-firmware/assets/13151053/6d655d31-8de4-4c70-aa30-e0540583c236)
 * `read_memory`: Reads arbitrary memory locations. 
 * `button`: Simulates a button press
     * button 1: Right
@@ -62,7 +62,7 @@ The terminal exposes the ChibiOS/RT Shell:
 > there is a faster binary read option: `frb`
 * `fwrite`: Writes bytes from the currently opened file.
 
- ![291070841-9e4ecef9-89bb-4a47-be0c-710384a84a22](https://github.com/eried/portapack-mayhem/assets/13151053/b7156f62-537a-4a7b-9d76-0c197992a040)
+ ![291070841-9e4ecef9-89bb-4a47-be0c-710384a84a22](https://github.com/portapack-mayhem/mayhem-firmware/assets/13151053/b7156f62-537a-4a7b-9d76-0c197992a040)
 > [!TIP]
 > there is a faster binary write option: `fwb`
 * `pmemreset`: Sets all values in PMEM to default. Pass the "yes" as a parameter, that indicates you know what are you doing.

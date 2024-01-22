@@ -2,7 +2,7 @@ One of the main sources of problems while [updating the firmware](Update-firmwar
 
 ## Black or white screen?
 
-If you get a black or white screen after updating, please check the wiki here: [Won't boot](https://github.com/eried/portapack-mayhem/wiki/Won't-boot)
+If you get a black or white screen after updating, please check the wiki here: [Won't boot](https://github.com/portapack-mayhem/mayhem-firmware/wiki/Won't-boot)
 
 ## An application is not starting anymore?
 

@@ -2,7 +2,7 @@ Many PortaPacks on AliExpress come with a metal or plastic enclosure.  Enclosure
 
 You can 3D-print the following enclosure for your Portapack (click the pictures to get the design files):
 
-[<img src="https://raw.githubusercontent.com/eried/portapack-mayhem/master/docs/images/h2_front.jpg" height="300">
+[<img src="https://raw.githubusercontent.com/portapack-mayhem/mayhem-firmware/master/docs/images/h2_front.jpg" height="300">
 ](https://www.thingiverse.com/thing:4260973)
 
 Encoder knob:
@@ -11,7 +11,7 @@ Encoder knob:
 
 And the following magnetic cover (consider that most of the commercial cases that clone the design of the enclosure include plastic screws, hence this wont work):
 
-[<img src="https://raw.githubusercontent.com/eried/portapack-mayhem/master/docs/images/h2_cover.jpg" height="300">](https://www.thingiverse.com/thing:4278961)
+[<img src="https://raw.githubusercontent.com/portapack-mayhem/mayhem-firmware/master/docs/images/h2_cover.jpg" height="300">](https://www.thingiverse.com/thing:4278961)
 
 If you do not own a 3d printer, you have other options:
 

@@ -18,7 +18,7 @@ Selecting certain types of files launch a viewer for the content. Use the right 
 
 ## Buttons
 
-![Tools_File manager](https://github.com/eried/portapack-mayhem/assets/3761006/9a138517-c66b-4a4f-8456-b48b84f9ec85)
+![Tools_File manager](https://github.com/portapack-mayhem/mayhem-firmware/assets/3761006/9a138517-c66b-4a4f-8456-b48b84f9ec85)
 
 When an item has been selected, the following commands are available in the toolbar.
 - Rename - rename the file or folder.
@@ -53,8 +53,8 @@ When an item has been selected, the following commands are available in the tool
 - SETTINGS - holds saved App Settings (.ini files), PMEM_FILEFLAG and pmem_settings (only if persistent memory is being saved on the SD card), DATE_FILEFLAG (for incrementing pseudo-date only when coin cell battery is dead), and blacklist (list of apps to be disabled [1.8.0 firmware])
 - SPLASH - holds example splash screen files.  To select a new splash screen, open a BMP file with FileMan and press the Right button to copy it to the root directory as your new splash.bmp file ("Show Splash" also needs to be enabled on the Settings->User Interface page).
 
-   ![image](https://github.com/eried/portapack-mayhem/assets/86470699/bf09723e-3922-4b76-8d6f-f950f76f8b05) 
-   ![image](https://github.com/eried/portapack-mayhem/assets/86470699/15320f59-f8fb-4dcc-89f9-9b3faac50870)
+   ![image](https://github.com/portapack-mayhem/mayhem-firmware/assets/86470699/bf09723e-3922-4b76-8d6f-f950f76f8b05) 
+   ![image](https://github.com/portapack-mayhem/mayhem-firmware/assets/86470699/15320f59-f8fb-4dcc-89f9-9b3faac50870)
 
 
 ## Known Issues

@@ -3,7 +3,7 @@ Checking Portapack-Havoc repository , we can see , that this excellent app was i
 
 Later on , thanks to many other great sw developers , gradually it has been added many more nice functionalities (VOX control, Roger Beep,...) ,and improving it day by day ... 
 And from Sept -2020, it was also added the support of multi  analogue mic  Modulation types in half duplex TX / RX, highly appreciated specially by all ham amateur radio community.  Those mod types are widely used in LF, HF , VHF, 2m band ,  maritime communications ,airport airband communications,  UHF PMR446,... 
-And since them we are currently supporting those following ones  (valid from , [Nightly Release - 2022-10-17](https://github.com/eried/portapack-mayhem/releases/tag/nightly-tag-2022-10-17) onwards) :
+And since them we are currently supporting those following ones  (valid from , [Nightly Release - 2022-10-17](https://github.com/portapack-mayhem/mayhem-firmware/releases/tag/nightly-tag-2022-10-17) onwards) :
  
 * Narrow and normal band FM (NBFM/FM), 
 * Wide band FM (WBFM), 
@@ -22,7 +22,7 @@ Note, this feature is not working once we activate below "Rx audio listen" ; but
 ![image](https://user-images.githubusercontent.com/86470699/196540348-cbee30a7-b4fb-4ba5-8242-b65fec585a9e.png)
 ![image](https://user-images.githubusercontent.com/86470699/196541644-3fd9d7bd-7dfa-49c4-af0c-7be9ce7547d6.png)
 
-![IMG_4376](https://github.com/eried/portapack-mayhem/assets/86470699/7cd3ac45-d43d-454e-9ff0-4369414881cf)
+![IMG_4376](https://github.com/portapack-mayhem/mayhem-firmware/assets/86470699/7cd3ac45-d43d-454e-9ff0-4369414881cf)
 
 
 * **MIC. GAIN:** Cursor selection and use rotary encoder is used to select a fixed gain of x0.5, x1.0, x1.5, x2.0. The setting needs to be selected based, on the Microphone used which is connected via the Headset/ Microphone socket (standard smartphone 4 segment 3.5mm connector). 
@@ -82,7 +82,7 @@ We have added five user "**Boost**" options , activating on/off , the  mic-boost
 
 From latest [Nightly Release - 2023-10-21] onwards it has been added a new check box (next to Roger beep)  to the user to be able to select Separated (default) ) / Common freq. RX tuning control respect TX freq., and also another one "Hear Mic" (see attached new updated GUI pictures): 
 
-![image](https://github.com/eried/portapack-mayhem/assets/86470699/d9f5fdc9-45fb-47d6-838a-b3789132dd0c)
+![image](https://github.com/portapack-mayhem/mayhem-firmware/assets/86470699/d9f5fdc9-45fb-47d6-838a-b3789132dd0c)
 
 
 * **F:**  This field set the TX Frequency for the transmitter.	Use encoder dial to adjust by Step value (uses a default step value, or step value saved in SETTINGS\tx_mic.ini file if "Load App Settings" is enabled).  A long press of the Select button allows adjusting frequency digits individually.

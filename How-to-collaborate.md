@@ -26,7 +26,7 @@ So, setup the environment and compile the code as instructed below. Modify somet
 
 ### Fork the repository
 1. Download and install [Github desktop](https://desktop.github.com/)
-2. Log to Github, open the [repository](https://github.com/eried/portapack-mayhem) and click **Fork** on the top right
+2. Log to Github, open the [repository](https://github.com/portapack-mayhem/mayhem-firmware) and click **Fork** on the top right
 3. In your Fork, Click **Clone** and **Open in Desktop**
 4. Follow the rest of instructions in Github desktop
 

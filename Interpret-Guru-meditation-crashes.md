@@ -61,4 +61,4 @@ After a crash, pressing the DFU button will display the M0 core's stack contents
 ## More useful Information
 
 * [How to debug a HardFault on an ARM Cortex-M on interrupt.memfault.com](https://interrupt.memfault.com/blog/cortex-m-hardfault-debug)
-* You can read the related PR with instructions [here](https://github.com/eried/portapack-mayhem/pull/830)
+* You can read the related PR with instructions [here](https://github.com/portapack-mayhem/mayhem-firmware/pull/830)

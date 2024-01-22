@@ -1,4 +1,4 @@
-The **H1** is the [original](https://github.com/eried/portapack-mayhem/tree/master/hardware/portapack_h1) design, which is well documented and in the public domain. 
+The **H1** is the [original](https://github.com/portapack-mayhem/mayhem-firmware/tree/master/hardware/portapack_h1) design, which is well documented and in the public domain. 
 
 PortaPack **H2** is a modification based on the last (from an unknown origin, no public design documentation available) incorporating some enhancements:
 
@@ -40,14 +40,14 @@ This is a non trivial difference, compared against H1 design where the speaker o
 
 Since the firmware is shared between H1 and H2, on PortaPack H2 you end up powering TWO speaker amplifiers: The one inside AK4951 CODEC IC, and the extra 3W speaker amplifier.
 
-## H2+ [Variations](https://github.com/eried/portapack-mayhem/wiki/PortaPack-Versions)
+## H2+ [Variations](https://github.com/portapack-mayhem/mayhem-firmware/wiki/PortaPack-Versions)
 At least some of the PortaPack "H2+" variations have the following audio differences:
 
 A **WM8731** audio CODEC may be installed in place of the **AK4951**.  The WM8731 IC has no speaker amplifier, for one difference.
 
 An **INS8002E** or **LTK8002D** audio amplifier may be installed in place of the **CS8122S**.
 
-On some H2+ variations, audio volume is low, and inserting a headphone plug does not electrically disable the speaker output (without [additional hardware modifications](https://github.com/eried/portapack-mayhem/wiki/H2-Plus-speaker-modifications)).
+On some H2+ variations, audio volume is low, and inserting a headphone plug does not electrically disable the speaker output (without [additional hardware modifications](https://github.com/portapack-mayhem/mayhem-firmware/wiki/H2-Plus-speaker-modifications)).
 
 # Power Supply
 
