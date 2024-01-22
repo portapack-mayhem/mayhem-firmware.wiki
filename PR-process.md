@@ -11,5 +11,4 @@ If any of these steps are not complete or failed, then you will be blocked from 
 ### Usernames on the nightly change log
 A new build of 'next' is released every night. Your contribution will be added to the list of changes that were accepted that day.
 In order for your user account to display correctly you must either.
-1) Enable 'Keep my email addresses private' which will add a unique email address like '417283+YourGitHubUser@noreply...'. Your username will be extracted from the private no-reply email address.
-2) Set your GitHub profile name to be your GitHub username. Basically if your username is "foobar", then also set your public profile's name to "foobar".
+Enable 'Keep my email addresses private' which will add a unique email address like '417283+YourGitHubUser@noreply...'. Your username will be extracted from the private no-reply email address.
