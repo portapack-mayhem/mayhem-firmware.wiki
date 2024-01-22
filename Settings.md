@@ -42,7 +42,14 @@ The UI interface  setting for the following can be Enabled (tick) or Disabled (x
 * Back button in menu - Enables a "Back" button on all menu screens.
 * Show/Hide Status Icons - Select which status bar icons are visible or hidden.
 ## Date/Time
-Set the date and time.
+![SCR_0034](https://github.com/portapack-mayhem/mayhem-firmware/assets/129641948/22e1660a-ef1e-429b-af6d-81a8f612b893)
+
+Set the date and time which will appear on the home screen, in log entries, and file time stamps.  A coin cell is required to keep the time updated when the PortaPack is off.
+
+If Daylight Savings Time (DST) is enabled, the time is advanced by one hour during the indicated date range specified as the Nth Day-of-Week in Nth Month (note that the time displayed on this screen is assumed to already be corrected for DST).  To learn the Daylight Savings Time date range for your area, see [Wikipedia Daylight Savings Time By Country](https://en.wikipedia.org/wiki/Daylight_saving_time_by_country).
+
+Note that it takes about a second to save the time when the Save button is pressed.  Daylight Savings Time is supported in firmware versions 1.9.2 or higher.
+
 ## Calibration
 This provides an app for the calibration of the screen and alignment by following on screen instruction. 
 
