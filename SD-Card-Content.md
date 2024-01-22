@@ -16,8 +16,8 @@ The SD Card provides a memory resource that can be tailored to the specific user
 * **REMOTES:** Holds remote files (REM) used by the Remote and TouchTune apps.
 * **SAMPLES:** Holds an example of some settings for the use in OOK TX App
 * **SCREENSHOTS:** Holds screenshots (SCR) taken on the device.
-* **SETTINGS:** Holds settings for applications. If you're having a problem with an app, try deleting its settings file to restore defaults (the .ini file will be rewritten any time an app is exited).
-* **SPLASH:** Holds custom splash screen BMP files.
+* **SETTINGS:** Holds settings for applications. If you're having a problem with an app, try deleting its settings file to restore defaults (the .ini file will be rewritten any time an app is exited).  An optional "blacklist" file may also be stored in this directory (lists any unwanted apps).
+* **SPLASH:** Holds custom splash screen BMP files.  (Note however that the currently-active splash image file must be in the root directory and named "splash.bmp").
 * **SSTV:** Holds some Standard Images for the use in the SSTV app.
 * **WAV:** Holds sound files that are used in the SoundBoard app.
 * **WHIPCALC:** Holds information on the  Whip lengths that are used in the App calculation. Additional Whips can be added with their specific details.
