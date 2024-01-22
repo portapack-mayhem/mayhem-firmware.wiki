@@ -5,6 +5,9 @@ Gives the information on the memory used by  M0  core.
 
 ## SD Card 
 Gives information on the SD card and allows it to be tested.
+
+![SCR_0085](https://github.com/portapack-mayhem/mayhem-firmware/assets/129641948/a1276f7b-1e17-4d02-b49d-0ff63b08cf5f)
+
 ## Peripherals
 Gives information on the peripherals:
 * RFFC5072
