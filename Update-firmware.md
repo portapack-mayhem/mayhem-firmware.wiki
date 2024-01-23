@@ -18,8 +18,9 @@ The [Flash Utility](https://github.com/portapack-mayhem/mayhem-firmware/wiki/Fla
 
 ### Linux
 
-**For Ubuntu and Mint user: Ubuntu based distro never maintains their repo for hackrf package. You’ll face a lot of weird problems if your hackrf is R9.**
-**To resolve these, please compile hackrf package yourself, or use other distro.**
+> [!NOTE] 
+> To Ubuntu and Mint user: Ubuntu based distro never maintains their repo for hackrf host (cli client) package. You’ll face a lot of weird problems if your hackrf is R9.
+> To resolve these, please compile hackrf package yourself, or use other distro.
 
 1. Connect the device via USB
 2. Switch to HackRF mode via the on-screen option (in the PortaPack)
