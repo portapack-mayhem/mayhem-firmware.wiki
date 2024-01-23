@@ -47,6 +47,7 @@ Get the latest files from the [![GitHub release (latest by date)](https://img.sh
 > Extract the root directory of the 7z archive into the root directory of your sdcard. 
 >  - Don't directly put the 7z archive file into sdcard  
 >  - Don't extract into any sub-folder of sdcard  
+>  - Don't use unbranded sdcard.  
 > ![Screenshot_20240121_101958](https://github.com/portapack-mayhem/mayhem-firmware/assets/24917424/e14a2ef7-37bd-4a00-b19f-101235093e01)
 
 
