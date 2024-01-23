@@ -3,5 +3,5 @@
 
 > [!IMPORTANT]  
 > - This is a **public** wiki. *Everything* you write here will be public and *everyone* can see it. So please don't take your personal notes here.
-> - Unless it's necessary, don't attach links that redirect to pages/articles outside of this wiki. This is because the content could easily **out dated**, or the linked site could be a content farm providing false information.  
+> - Unless it's necessary, don't attach links that redirect to tutorials/articles outside of this wiki. This is because the content could easily **out dated**, or the linked site could be a content farm providing false information.  
 
