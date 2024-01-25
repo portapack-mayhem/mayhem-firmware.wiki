@@ -49,8 +49,8 @@ git submodule update --init --recursive
 
 # 4. Give permission to the repo directory in your local and compile it
 ```
-sudo chown -R my_user:my_usergroup ~/portapack-mayhem
-cd ~/portapack-mayhem
+sudo chown -R my_user:my_usergroup ~/mayhem-firmware
+cd ~/mayhem-firmware
 mkdir build
 cd build
 cmake ..
