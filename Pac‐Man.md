@@ -7,4 +7,4 @@ in demo (welcomme) page:
 - press OK: just play regularly   
 - press UP: infinite lives   
 - press Left and Right: select levels    
-- press Down: reset all cheatings  __
+- press Down: reset all cheating
