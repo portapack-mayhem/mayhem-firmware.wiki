@@ -84,7 +84,7 @@ From latest [Nightly Release - 2023-10-21] onwards it has been added a new check
 
 ![image](https://github.com/portapack-mayhem/mayhem-firmware/assets/86470699/d9f5fdc9-45fb-47d6-838a-b3789132dd0c)
 
-Recently ,from nightly-tag-2024-02-04, after discussing about that feature with another ham colleague,  we also added new GUI about IQ TX phase calibration adjustment . (It is in the bottom right part of the screen) : "TX-IQ-CAL"
+From last nightly-tag-2024-02-04 onwards, we also added small new TX feature, new GUI about IQ TX phase calibration adjustment . (It is in the bottom right part of the screen) : "TX-IQ-CAL", see detailed description below, 
  
 ![image](https://github.com/portapack-mayhem/mayhem-firmware/assets/86470699/f40c192b-ce66-478a-9769-1737c17eac2f)
 
