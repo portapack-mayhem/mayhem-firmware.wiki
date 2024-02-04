@@ -181,6 +181,7 @@ In Hackrf versions r1 to r8 , we are using max2837 , that has a calibration regi
 As example , see the attenuation of the residual SSB carrier effect, when adjusting that IQ Phase calibration value in an H1R1 with max2837,
 
 ![image](https://github.com/portapack-mayhem/mayhem-firmware/assets/86470699/ef8d4aba-9908-43a3-9177-c50c6c5ca155)
- 
+
+![image](https://github.com/portapack-mayhem/mayhem-firmware/assets/86470699/04db3b78-0c2c-4887-bf47-2acca08d3321)
 
 Note this Mic application while performing a transmit function  may well over deviate and generate unwanted harmonics.
