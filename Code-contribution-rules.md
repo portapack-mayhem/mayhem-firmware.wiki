@@ -26,6 +26,7 @@ It's important for everyone, be it contributors or reviewers, to have a clear co
 * `namespaceexample`
 * `ClassNameExample` (CamelCase)
 * `objectNameExample` (camelCase)
+* `func_arg_ex` (snake_case and abbreviation is allowed in small scope functions)
 
 # which license of code is safe to use   
  - MIT: It's safe to copy MIT license, as long as you keep original copyright info.   
