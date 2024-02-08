@@ -31,7 +31,7 @@ It's important for everyone, be it contributors or reviewers, to have a clear co
 # which license of code is safe to use   
  - MIT: It's safe to copy MIT license, as long as you keep original copyright info.   
  - MPL: It's safe to copy MPL license, as long as you follow Mozilla's agreement.
- - GNU: This project is under GPL which means it's safe to use GPL code here as long as you open source your the distro under GPL license.  
+ - GNU (GPL 2/3 / AGPL): This project is under GPL which means it's safe to use GPL code here as long as you open source your the distro under GPL license.  
  - The Unlicensed: safe to use.
  - BSD: safe to use.
  - WTFPL: Safe to use.  
