@@ -128,6 +128,7 @@
      * [Using ARM on Debian host](Compile-firmware#using-arm-on-debian)
      * [All in one script for ARM on Debian host](Compile-firmware#all-in-one-script-for-arm-on-debian-host)
      * [Compile on Arch based distro (exclude Asahi)](Compile-on-Arch-based-distro-(exclude-Asahi))
+     * [Dev build versions](Dev-build-versions)
   * [Create a custom map](Create-a-Custom-Map-with-Offline-Map-Maker)
   * [Code formatting](Code-formatting)
   * [PR process](PR-process) 
@@ -157,7 +158,6 @@
   * [Differences between H1 and H2](Differences-Between-H1-and-H2-models)
 * [UI Screenshots](UI-Screenshots)
 * Maintaining
-  * [Dev build versions](Dev-build-versions)
   * [Creating a prod/stable release](Creating-a-prod-stable-release) (Maintainers only)
   * [Maintaining rules](Maintaining-rules)
 * Development States Notes
