@@ -156,8 +156,10 @@
   * [Dissecting the Temperature Logger](Dissecting-the-Temperature-logger)
   * [Differences between H1 and H2](Differences-Between-H1-and-H2-models)
 * [UI Screenshots](UI-Screenshots)
-* [Dev build versions](Dev-build-versions)
-* [Creating a prod/stable release](Creating-a-prod-stable-release) (Maintainers only)
+* Maintaining
+  * [Dev build versions](Dev-build-versions)
+  * [Creating a prod/stable release](Creating-a-prod-stable-release) (Maintainers only)
+  * [Maintaining rules](Maintaining-rules)
 * Development States Notes
   * [Work Needed (Future Enhancement Suggestions)](Work-needed)
   * [External App Roadmap](External-App-Roadmap)
