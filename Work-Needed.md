@@ -11,8 +11,6 @@ Mayhem firmware is continually evolving.  If you have the time and skill, there 
 
 ## Audio
 * Add support for recording from Microphone to a WAV file.
-* Add support for playing back WAV files to the Speaker/Headphones.
-* Add support for transmitting a recorded WAV file.
 
 ## Capture Files
 * Add support for more advanced editing of capture files.
@@ -22,7 +20,6 @@ Mayhem firmware is continually evolving.  If you have the time and skill, there 
 
 ## External Apps
 * Move incomplete or infrequently-used apps external.
-* Reduce number of steps required to upgrade firmware and external apps (perhaps external apps should all be in one file, TBD).
 
 ## Port from Other Projects
 * Support for additional RF devices/features may be ported to Mayhem from other open-source projects including rtl_433, Flipper Zero, etc.
