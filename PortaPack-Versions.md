@@ -22,7 +22,7 @@ The current list is:
 |[H3 mini/ H2 Plus](#h3)|:shit:|3.2"|:heavy_check_mark:|||QFP100||||
 
 > [!NOTE]  
-> * **Any** versions of H3 are **incompatible**, do not buy them as they're scam.  
+> * **Any** versions of H3 are **incompatible** (we will never do support of this hardware), do not buy them as they're scam.  
 > * "H2+" and "H2 Plus" are different devices, even if their names sounds similar.
 
 # FAQ
