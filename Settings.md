@@ -143,6 +143,6 @@ Allows the sensitivity of the encoder dial to be adjusted between Low, Normal, a
 
 Enables higher speed access to the SD card (only works on higher-speed SD card models).  Use the Test button to try it before saving this setting in persistent memory.  Files may not be read or written properly if this is enabled on a slower SD card.
 
-## Fake brightness 
+## Brightness 
 It’s not really changing the voltage of led backlight, but use a “cover layout” like those brightness adjustments android app do (actually it’s changing all the rendering color but I was just make it sounds more clear)
 So don’t expect image quality but it indeed saves some eyesight in night.
