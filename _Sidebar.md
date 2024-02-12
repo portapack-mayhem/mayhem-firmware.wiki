@@ -105,6 +105,7 @@
     * [QR code](Settings#qr-code)
     * [Radio](Settings#radio)
     * [User Interface](Settings#user-interface)
+    * [Brightness](Settings#brightness)
   * [Debug](Debug)
     * [Buttons Test](Debug#buttons-test)
     * [Debug Dump](Debug#debug-dump)
