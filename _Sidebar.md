@@ -30,6 +30,7 @@
   * [Diagnose firmware update in Windows](Diagnose-firmware-update-in-Windows)
   * [Receive Quality Issues](Help!-Im-not-receiving-anything!---Receive-Quality-Issues)
   * [No TX/RX](preamplifier-ic-replacement)
+  * [TX Carrier Only](TX-Carrier-Only)
   * [H2+ speaker modifications](H2-Plus-speaker-modifications)
   * [Dead Coin Cell Battery](Dead-Coin-Cell-Battery)
   * [Factory Defaults](Factory-Defaults)
