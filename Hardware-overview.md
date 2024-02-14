@@ -34,7 +34,7 @@ Check [care of PortaPack/HackRF](Care) for general guidelines of how to take car
 8. USB charging circuitry (only the units with battery; this is a standard power bank chipset)
 9. Audio amp circuitry
 
-## Hardware Tips
-Adding a small bead of hot-glue on the top of the SD card slot, as shown here, will prevent the SD card from falling down inside the PortaPack case when it's being inserted.
-
-![SD-slot](https://github.com/portapack-mayhem/mayhem-firmware/assets/129641948/ef125782-51f7-4451-951a-126208307c69)
+> [!TIP]  
+>Adding a small bead of hot-glue on the top of the SD card slot, as shown here, will prevent the SD card from falling down inside the case when it's being inserted.
+>
+> <img src="https://github.com/portapack-mayhem/mayhem-firmware/assets/129641948/ef125782-51f7-4451-951a-126208307c69" height="200">
