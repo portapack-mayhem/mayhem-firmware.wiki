@@ -1,7 +1,7 @@
-* Freq manager
-* File manager
+* [Freq manager](Freq-manager)
+* [File manager](File-manager)
 * [Signal gen](https://github.com/portapack-mayhem/mayhem-firmware/wiki/Signal-Generator)
-* Wave viewer
+* [Wav viewer](Wav-viewer)
 * [Antenna Length](https://github.com/portapack-mayhem/mayhem-firmware/wiki/antennas)
 * [Wipe SD card](Wipe-SD-Card)  
 * [Flash Utility](Flash-Utility)
