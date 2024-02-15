@@ -60,13 +60,13 @@
     * [APRS](APRS-TX)
     * [BHT Xy/EP](BHT)
     * [BLE TX](Bluetooth-Low-Energy-Transmitter)
-    * Burger Pager
+    * [Burger Pager](Burger-Pager)
     * [GPS Sim](GPS-Sim)
     * [Jammer](Jammer)
     * [LGE Tool](LGE-Tool)
     * [Morse](Morse)
     * [OOK](OOK)
-    * POCSAG
+    * [POCSAG](POCSAG)
     * [RDS](RDS)
     * [Soundboard](Soundboard)
     * [Spectrum Painter](Spectrum-Painter)
@@ -88,7 +88,7 @@
     * [IQ Trim](IQ-trim)
     * [SD over USB](SD-Over-USB)
     * [Signal gen](Signal-Generator)
-    * Wave viewer
+    * [Wave viewer](Wave-viewer)
     * [Flash Utility](Flash-Utility)
     * [Wipe SD card](Wipe-SD-Card)  
     * [Pac-Man](Pac%E2%80%90Man)  
