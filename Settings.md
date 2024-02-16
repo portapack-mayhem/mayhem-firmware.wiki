@@ -133,7 +133,7 @@ Use the MHz RX and MHz TX field to set the correction in each mode.
 Settings are automatically saved in persistent memory.
 
 ## Encoder Dial
-Allows the sensitivity of the encoder dial position between Low, Normal, and High (this adjusts the number of steps for a full rotation), and the rotation rate multiplier (adjusts the number of steps that occur when the dial is rotated faster).
+Allows the sensitivity of the encoder dial position between Low, Normal, and High (this adjusts the number of steps for a full rotation).  The rotation rate multiplier adjusts the number of steps that occur when the dial is rotated faster, for faster scrolling through frequencies, file lists, volume setting, etc.
 
 ![SCR_0067](https://github.com/portapack-mayhem/mayhem-firmware/assets/129641948/fcfb7208-32ce-4e06-a2cb-07b238425f2b)
 
@@ -151,3 +151,9 @@ It’s not really changing the voltage of LED backlight, but use a “cover layo
 The brightness icon is the most top-right button on screen, thus you can: boot, press many times right and up arrow button, then press center button, so you can adjust the brightness even if you can’t see the screen.
 
 ![SCR_0068](https://github.com/portapack-mayhem/mayhem-firmware/assets/129641948/47d907fa-2bc4-44db-84de-a048e87dc857)
+
+## Menu Color
+The Menu Color app can be used to change the background color scheme of the app menu buttons from the default grey to suit your preference.
+
+![SCR_0080](https://github.com/portapack-mayhem/mayhem-firmware/assets/129641948/502ad48c-c6a5-40d7-ac06-ea6193303864)
+![SCR_0081](https://github.com/portapack-mayhem/mayhem-firmware/assets/129641948/45ceb64e-7dcc-40b1-b832-0d428ea02e42)
