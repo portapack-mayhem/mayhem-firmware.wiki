@@ -28,7 +28,7 @@ Main ADS-B View.  In the columns, the ICAO/Call column will show the Callsign if
 
 ![Main View of ADS-B](https://i.ibb.co/ZN5vhN1/SCR-0005.png)
 
-Aircraft View
+Aircraft View.  The altitude is in feet, and the speed is in mph.
 
 ![Aircraft View](https://i.ibb.co/pwzdgD0/SCR-0006.png)
 
