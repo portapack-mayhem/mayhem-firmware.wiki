@@ -107,6 +107,7 @@
     * [Radio](Settings#radio)
     * [User Interface](Settings#user-interface)
     * [Brightness](Settings#brightness)
+    * [Menu Color](Settings#menu-color)
   * [Debug](Debug)
     * [Buttons Test](Debug#buttons-test)
     * [Debug Dump](Debug#debug-dump)
