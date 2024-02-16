@@ -24,7 +24,7 @@ Example:
 `20171103100227 8DADBEEFDEADBEEFDEADBEEFDEADBEEF ICAO:nnnnnn callsign Alt:nnnnnn Latnnn.nn Lonnnn.nn`
 
 ## Screenshots
-Main ADS-B View
+Main ADS-B View.  In the columns, the ICAO/Call column will show the Callsign if known, otherwise the ICAO.  The Lvl field is the Altitude in 100's of feet.  Spd is the speed in mph.  Amp is the signal strength, which may be increasing/decreasing depending on whether the plane is getting closer.  Hit is the number of packets received from the same plane, and age is the number of seconds since the last packet was received.
 
 ![Main View of ADS-B](https://i.ibb.co/ZN5vhN1/SCR-0005.png)
 
@@ -32,7 +32,7 @@ Aircraft View
 
 ![Aircraft View](https://i.ibb.co/pwzdgD0/SCR-0006.png)
 
-Map View
+Map View.  The map can be zoomed in or out by moving the cursor down to the map area and then turning the encoder dial.
 
 ![Map View](https://i.ibb.co/SrD1gbv/SCR-0007.png)
 
