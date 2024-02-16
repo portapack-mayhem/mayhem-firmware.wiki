@@ -147,4 +147,7 @@ Use the Test button to try it before saving this setting in persistent memory.  
 ## Brightness 
 It’s not really changing the voltage of LED backlight, but use a “cover layout” like those brightness adjustments android app do (actually it’s changing all the rendering color but I was just make it sounds more clear).  So don’t expect image quality but it indeed saves some eyesight in night.  Brightness may also be adjusted by clicking the brightness icon on the status bar.  Since it's changing the colors, a screen-shot taken with a dimmed screen will be dimmed in the screen-shot as well.
 
+### what if you enabled dark brightness and now in sunlight and can’t see the screen?
+The brightness icon is the most top-eighth button on screen, thus you can: boot, press many times right and up arrow button, then press center button, so you can adjust the brightness even if you can’t see the screen.
+
 ![SCR_0068](https://github.com/portapack-mayhem/mayhem-firmware/assets/129641948/47d907fa-2bc4-44db-84de-a048e87dc857)
