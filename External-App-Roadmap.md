@@ -23,7 +23,7 @@ More apps need to be moved from internal to external to make room for new featur
 
 # Apps Currently in SPI Flash
 
-||(THE TABLES BELOW ARE VERY INCOMPLETE)|||||
+(THE TABLES BELOW ARE VERY INCOMPLETE)
 |Catlog|App Name|Can work without sdcard?|Can work without correctly put sdcard content?|Importance|Current Suggest|
 | ---------| ----------------------------------------| ---------------------| ---------------------| -------------| ---------------------|
 |Home|Capture|🚫|✅|✅ Core app|Stay in SPI flash|
