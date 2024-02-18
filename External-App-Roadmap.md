@@ -42,7 +42,7 @@ More apps need to be moved from internal to external to make room for new featur
 |/|POCSAG|✅|✅|||
 |/|Radiosnde|✅|✔️|||
 |/|Recon|✅|✔️|||
-|/|Search|I'm not sure @zxkmm|I'm not sure @zxkmm|||
+|/|Search|||||
 |/|TPMS|✅|✅|||
 |/|Weather|✅|✅|||
 |/|SubGhzD|✅|✅|||
