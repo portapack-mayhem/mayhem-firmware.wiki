@@ -51,6 +51,6 @@ More apps need to be moved from internal to external to make room for new featur
 
 |Catlog|App Name|Can work without sdcard if moved to SPI flash?|Can work without correctly put sdcard content if moved to SPI flash?|Importance|Current Suggest|
 | ------------------------| ---------------------| ------------------------------------------------| ----------------------------------------------------------------------| -----------------| -------------------------------|
-|Receive|AFSK|I'm not sure @zxkmm|I'm not sure @zxkmm||Stay in sdcard|
+|Receive|AFSK||||Stay in sdcard|
 |Utilities|Pac-Man|✅|✅|Game|Stay in sdcard|
 |Transmit|GPSSim|🚫|🚫||Stay in sdcard|
