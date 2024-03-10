@@ -17,6 +17,7 @@ The level app is as simple as possible and allow you to monitor available level 
 
 * RSSI: min, average, max values, [CTCSS tone if NFM is selected]
 * POWER: current db power level
+* RxSat: Receiver Saturation in percent. Ideal value around 80%. Color gradient between (0,blue),(80,green),(100,red)
 
 # Right level meter
 
