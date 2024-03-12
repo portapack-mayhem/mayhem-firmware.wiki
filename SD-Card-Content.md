@@ -27,3 +27,5 @@ The SD Card provides a memory resource that can be tailored to the specific user
 * **WHIPCALC:** Holds information on the  Whip lengths that are used in the App calculation. Additional Whips can be added with their specific details.
 
 SD card contents can be viewed/edited using the File Manager application, or via USB from a computer using the "SD over USB" app, or the physical SD card can be removed from PortaPack and plugged into a computer.  Use caution when reinstalling the SD card into the PortaPack as it may fall into the device and require case disassembly to fetch it.
+
+NOTE:  The File Manager app currently has a memory limitation; an "out of memory" fault may occur with a large number of files in a single folder (more than about 80, depending on firmware version).
