@@ -2,6 +2,10 @@ In theory, it is impossible to brick the device, since you can always try the DF
 
 # Normal procedure
 
+## Video guide
+If you prefer watching a video guide, you should watch this one:
+[click here](https://www.youtube.com/watch?v=qM7Q9IidK2o)
+
 ## Firmware
 Get the latest firmware from the [![GitHub release (latest by date)](https://img.shields.io/github/v/release/portapack-mayhem/mayhem-firmware?label=Releases&style=social)](https://github.com/portapack-mayhem/mayhem-firmware/releases/latest) page. Please check the [FAQ](https://github.com/portapack-mayhem/mayhem-firmware#frequently-asked-questions) if you have any additional question.
 
