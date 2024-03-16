@@ -286,7 +286,7 @@ The frequency_a (l=) is the Repeater listening frequency, and frequency_b (t=) i
 **!! WARNING: These functions are activating TX in Recon. You have to know what you do !!**
 
 If you want to use the Repeater functionality:
-- in CONFIG, 'auto record locked' and 'repeater' have to be checked
+- in CONFIG, 'record locked period' and 'repeat' have to be checked
 - while you're at it, set the number of reps and the delay before each TX
 - the modulation type have to be SPEC and use the target relay signal bandwidth
 
