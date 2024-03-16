@@ -82,8 +82,7 @@ In some cases a PortaPack may start up intermittently in Config Menu mode, such 
 
 ## Converter
 Set up convert or down convert mode.
-
-![PortapackConverter](https://www.nilorea.net/wp-content/uploads/2023/03/PORTAPACK_CONVERTER.png)
+![image](https://github.com/portapack-mayhem/mayhem-firmware/assets/3157857/d64cb3b2-a9f1-4f1d-bde8-9cab3f0c8b34)
 
 Widgets:
  * show / hide icon, hiding will also disable any up / down conversion
