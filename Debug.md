@@ -90,3 +90,5 @@ Displays the 5x8 and 8x16 font character sets.
 
 ![SCR_0055](https://github.com/portapack-mayhem/mayhem-firmware/assets/129641948/3772de42-41af-4c5d-815d-390a7a43a4da)
 
+## Audio Test
+Generates a sine wave beep of the specified frequency and duration (0 means an infinite duration) to test the audio output and speaker/headphones frequency response.
