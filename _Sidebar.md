@@ -109,6 +109,7 @@
     * [Brightness](Settings#brightness)
     * [Menu Color](Settings#menu-color)
   * [Debug](Debug)
+    * [Audio Test](Debug#audio-test)
     * [Buttons Test](Debug#buttons-test)
     * [Debug Dump](Debug#debug-dump)
     * [Fonts Viewer](Debug#fonts-viewer)
