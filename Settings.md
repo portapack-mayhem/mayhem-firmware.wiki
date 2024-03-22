@@ -103,7 +103,7 @@ You can turn it on and off using the checkbox while in Radio menu, or using the 
 Note:  This has the same effect as using the top bar 'Freq' icon. While in the radio menu, the synchronisation of the top bar 'Freq' status and the checkbox is not implemented when toggling the top bar 'up' icon. The status is saved, and the last to talk is setting the status.
 
 ## QR code
-Set the size of the displayed QR code in the RadioSonde app.
+Set the size of the displayed QR code in the RadioSonde app. (As of the n_240322 build, the regular QR code is displayed larger and this settings screen is no longer available)
 
 ![SCR_0042](https://github.com/portapack-mayhem/mayhem-firmware/assets/129641948/735bf4c0-24fa-4c2d-b84b-6551ff8d15b9)
 
