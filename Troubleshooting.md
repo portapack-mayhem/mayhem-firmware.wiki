@@ -12,5 +12,6 @@
 | Fail / freeze when recording| Make sure your sdcard is FAT32 format, and make sure it’s a branded one with acceptable quality |
 | My GPS-Simulation Doesn't work. / My bluetooth doesn't work.                                                                                     | Most modern devices use cellular to verify GPS. Make sure your devicce is vuln to gps-sim.<br />Go to Settings - Radio, and make sure the "Reference Source" says "External". If not, then check the last checkbox and see if it's getting better.<br /> |
 |Charging is very slow|Check the following things:<br /> - Try at least 5 cables. <br /> - Use a good adapter, for example a 5V1A **branded** adapter<br /> - Don't use computer or laptop or similar thing to charge.|
+|How to turn on/off|One of these may turn on and another may turn off:<br />- Single press the knob<br />- Double press the knob<br />- Long press the knob<br />- Plug in USB cable<br />- Unplug USB cable|
 | Something else | Check more _Troubleshooting_ topics on the sidebar |
 
