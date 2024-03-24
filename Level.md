@@ -1,6 +1,5 @@
 # Level App
-![image](https://github.com/portapack-mayhem/mayhem-firmware/assets/3157857/39be7404-7de8-4126-94a9-fcb99b907c89)![image](https://github.com/portapack-mayhem/mayhem-firmware/assets/3157857/e1844064-fc08-44ab-be28-fe4c3d612f70)
-![image](https://github.com/portapack-mayhem/mayhem-firmware/assets/3157857/6d1f1336-100f-4e93-84df-3da4a2a760b9)
+![image](https://github.com/portapack-mayhem/mayhem-firmware/assets/3157857/42ff454a-7b7e-451f-9474-58b57b1e1937)
 
 
 # Introduction
@@ -17,9 +16,9 @@ The level app is as simple as possible and allow you to monitor available level 
 
 # Informations on screen
 
-* RSSI: min, average, max values, [CTCSS tone if NFM is selected]
+* RSSI: min, average, max values, beep squelch value in db (adjustable)
 * POWER: current db power level
-* RxSat: Receiver Saturation in percent. Ideal value around 80%. Color gradient between (0,blue),(80,green),(100,red)
+* RxSat: Receiver Saturation in percent. Ideal value around 80%. Color gradient between (0,blue),(80,green),(100,red) [CTCSS tone if NFM is selected]
 
 # Right level meter
 
