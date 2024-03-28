@@ -50,3 +50,6 @@ Depending on the tuned frequency, (mainly visible in 25k, 32k, 50k and 75k)  we 
 Please check the video below for HackRF PortaPack Capture/Replay functionality.
 
   [![HackRF PortaPack Capture/Replay functionality](http://img.youtube.com/vi/Pe30Jvyhmzk/0.jpg)](http://www.youtube.com/watch?v=Pe30Jvyhmzk "HackRF PortaPack Capture/Replay functionality")
+
+> [!NOTE]  
+> If you have an external GPS module attached, and after starting the Capture app you receive a valid GPS signal the CAPTURE will contain GPS meta data too. The filename will get _GEO appended. If you share this recording, it could contain sensitive info. You can remove it by editing the TXT, and removing the GPS data. 
