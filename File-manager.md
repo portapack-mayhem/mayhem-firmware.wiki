@@ -63,8 +63,8 @@ When an item has been selected, the following commands are available in the tool
 
 ## Known Issues
 - Only the first 100 items in a directory can be shown (sometimes less; an "out of memory" error may occur if too many).
-- Cut/Copy/Paste does not work on folders.
-- Folders must be empty in order to be deleted.
+- Copy/Paste does not work on folders.
+- Folders must be empty in order to be deleted (use the Clean button to empty a folder first).
 - Cut/Copy/Paste does not work with "partner" files.
 
 Tip: Use the SD-over-USB utility for more advanced file and folder editing via an attached computer.
