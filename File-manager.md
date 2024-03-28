@@ -22,11 +22,11 @@ Selecting certain types of files launch a viewer for the content. Use the right 
 
 When an item has been selected, the following commands are available in the toolbar.
 - Rename - rename the file or folder.
-- Rename to Date - rename the file or folder with the date appended.
-- Cut - add the selected item to the clipboard to be moved.
+- Timestamp Rename - rename the file or folder with the date appended.
+- Cut - add the selected file or folder to the clipboard to be moved (by using Paste).
 - Copy - add the selected item to the clipboard to be copied.
 - Paste - move/copy the content of the clipboard into the current folder.
-- New Dir - create a new folder in the current folder.
+- New Folder - create a new folder in the current folder.
 - New File - create an empty file in the current folder.
 - Notepad - open the file in the text editor.
 - Trim - open a capture file in the IQ Trim app.
