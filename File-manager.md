@@ -63,7 +63,7 @@ When an item has been selected, the following commands are available in the tool
 
 ## Known Issues
 - Only the first 100 items in a directory can be shown (sometimes less; an "out of memory" error may occur if too many).
-- Copy/Paste does not work on folders.
+- Copy & Paste does not work on folders. (Note that Cut & Paste _is_ now supported on folders.)
 - Folders must be empty in order to be deleted (use the Clean button to empty a folder first).
 - Cut/Copy/Paste does not work with "partner" files.
 
