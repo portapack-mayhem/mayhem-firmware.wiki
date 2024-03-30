@@ -1,8 +1,11 @@
 This section provides a set of utilities that can be used to configure some aspects of the PortaPack and are described below.  Settings are saved in persistent memory.
 ## Audio
-This setting allows adjustment of the Tone Key (CTCSS) mixer setting when transmitting as a percent of the audio level.
+This setting allows adjustment of the following audio parameters:
+* Tone Key (CTCSS) mixer setting when transmitting, as a percent of the audio level.
+* Audio Beep on speaker/headphone in certain apps when receiving a data packet.
 
-![SCR_0035](https://github.com/portapack-mayhem/mayhem-firmware/assets/129641948/a614b3dd-8ae7-4ba6-8702-09ac05ebf758)
+![SCR_0092](https://github.com/portapack-mayhem/mayhem-firmware/assets/129641948/9ba259a4-ed18-4083-8c04-ec96fa7edda7)
+
 
 ## Radio
 In the radio section there are three options, 
