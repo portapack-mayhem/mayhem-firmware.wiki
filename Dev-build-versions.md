@@ -11,4 +11,4 @@ Note that higher GCC versions contain larger libraries that consume more of our 
 | @u-foka | 13.2.1       | M1 Mac | File size too big |
 | @notherngineer | 9.3.1       | Debian 11 | None |
 | @bernd-herzog | 9.2.1 | ubuntu:22 | None |
-| @zxkmm |13.2.0|Arch Linux on X86_64 PC|None|
+| @zxkmm |13.2.0|Arch Linux on X86_64 PC|None that I can find|
