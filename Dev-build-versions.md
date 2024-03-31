@@ -11,5 +11,5 @@ Note that higher GCC versions contain larger libraries that consume more of our 
 | @u-foka | 13.2.1       | M1 Mac | File size too big |
 | @notherngineer | 9.3.1       | Debian 11 | None |
 | @bernd-herzog | 9.2.1 | ubuntu:22 | None |
-| @zxkmm |13.2.0|Arch Linux on X86_64 PC (Inter Core i7-8Gen*h)|None that I can find|
-| @zxkmm |13.2.0|Manjaro Linux on X86_64 PC (Inter Core i3-3Gen)|None that I can find|
+| @zxkmm |13.2.0|Arch Linux on X86_64 PC (Intel Core i7-8Gen*h)|None that I can find|
+| @zxkmm |13.2.0|Manjaro Linux on X86_64 PC (Intel Core i3-3Gen)|None that I can find|
