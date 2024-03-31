@@ -13,3 +13,4 @@ Note that higher GCC versions contain larger libraries that consume more of our 
 | @bernd-herzog | 9.2.1 | ubuntu:22 | None |
 | @zxkmm |13.2.0|Arch Linux on X86_64 PC (Intel Core i7-8Gen*h)|None that I can find|
 | @zxkmm |13.2.0|Manjaro Linux on X86_64 PC (Intel Core i3-3Gen)|None that I can find|
+| @zxkmm |10.3-2021.10-aarch64|Armbian on Amlogic S905D Cortex-A53 microchip|None that I can find|
