@@ -11,6 +11,6 @@ Note that higher GCC versions contain larger libraries that consume more of our 
 | @u-foka | 13.2.1       | M1 Mac | File size too big |
 | @notherngineer | 9.3.1       | Debian 11 | None |
 | @bernd-herzog | 9.2.1 | ubuntu:22 | None |
-| @zxkmm |13.2.0|Arch Linux on X86_64 PC (Intel Core i7-8Gen*h)|None that I can find <br/>(It colored the commit hash to red, giving a Warning says I'm using gcc13 instead of gcc9, but maybe in some part it is still using gcc9?)|
-| @zxkmm |13.2.0|Manjaro Linux on X86_64 PC (Intel Core i3-3Gen)|None that I can find <br/>(It colored the commit hash to red, giving a Warning says I'm using gcc13 instead of gcc9, but maybe in some part it is still using gcc9?)|
+| @zxkmm |13.2.0|Arch Linux on X86_64 PC (Intel Core i7-8Gen*h)| Image size too big |
+| @zxkmm |13.2.0|Manjaro Linux on X86_64 PC (Intel Core i3-3Gen)| Image size too big|
 | @zxkmm |10.3-2021.10-aarch64|Armbian on Amlogic S905D Cortex-A53 microchip|Image size too big|
