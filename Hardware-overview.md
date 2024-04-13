@@ -3,8 +3,8 @@
 <img src="img/hw_overview_h2_front.png" height="500"> <img src="img/hw_overview_h2_back.png" height="500">
 
 1. [Antenna](https://github.com/portapack-mayhem/mayhem-firmware/wiki/Antennas#types-of-antenna) (the connector is a _female SMA_, so the antenna needs to be _male SMA_, and not _RPSMA_)
-2. Encoder thumb wheel (on the H1 has a different layout, but the same functionality), notice that pushing the wheel down has the same effect as pressing the center push button
-3. Directional pushbuttons and Enter/ON/OFF in the center
+2. Encoder thumb wheel (on the H1 has a different layout, but the same functionality). Pushing the wheel down once to turn ON, or twice quickly to turn OFF.
+3. Directional pushbuttons and Enter/Select in the center
 4. [CLK IN](https://hackrf.readthedocs.io/en/latest/external_clock_interface.html)
 5. [CLK OUT](https://hackrf.readthedocs.io/en/latest/external_clock_interface.html)
 6. Micro usb port and next to it, charging led indicator (in the H2, this might flicker while charging but will _mostly_ turn off when the battery is full)
