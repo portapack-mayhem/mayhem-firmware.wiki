@@ -1,5 +1,5 @@
 You can only print things to debug for this.
-If you wanna set break point etc, use another debug method.
+If you wanna set break point, checking registers etc, use another debug method.
 
 # usage
 1. Include the async msg header in your file
