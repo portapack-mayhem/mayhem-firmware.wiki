@@ -1,6 +1,8 @@
 You can only print things to debug for this.
 If you wanna set break point, checking registers etc, use another debug method.
 
+ref. and code: https://github.com/portapack-mayhem/mayhem-firmware/pull/2111/files
+
 # usage
 1. Include the async msg header in your file
 ``` 
