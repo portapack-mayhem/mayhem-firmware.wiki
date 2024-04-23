@@ -1,3 +1,5 @@
+> If you just wanna do general simple debugging (just printing var/vec/label/symbol etc instead of setting break point, checking register etc), you may also use [Debug with serial guide](https://github.com/portapack-mayhem/mayhem-firmware/wiki/Debug-with-serial), which is _maybe_ easier for beginners. [ref.](https://github.com/portapack-mayhem/mayhem-firmware/pull/2111)
+
 ## (1) Debug via SWD
 Coding without the possibility of debugging can be quite time consuming because you are mostly blind. The portapack is an embedded system and requires some work for the comfort.
 
