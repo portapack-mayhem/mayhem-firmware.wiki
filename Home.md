@@ -2,6 +2,7 @@ Thanks for buying your HackRF+PortaPack device. _That_ is what I would say if I 
 
 The following documentation is split in two parts. The User manual intends to emulate a typical instruction manual for the end user, while the Developer manual documents all the apis available in order to write custom apps.  
 
+> [!IMPORTANT]  
 Before really play with it, please carefully read [First step](https://github.com/portapack-mayhem/mayhem-firmware/wiki/First-steps), [Intended use and Legality](https://github.com/portapack-mayhem/mayhem-firmware/wiki/Intended-Use-and-Legality), and [Usage cautions](https://github.com/portapack-mayhem/mayhem-firmware/wiki/Usage-cautions), to prevent damage your device, or get you into troubles.
 
 **Problems? Won't boot?** Check [Troubleshooting](Troubleshooting).
