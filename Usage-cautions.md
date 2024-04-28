@@ -10,4 +10,4 @@ The LNA of HackRF is extremely sensitive, thus you need to notice the following 
 
 # I suspect I damaged the LNA, how do i check?
 - Try listen local radio. Try with AMP on and off both. 
-- Try capture and replay a **non**-rolling-code <sub>(to prevent break the rolling sync)</sub> fob(radio remote <sub>not IR remote which is more common</sub>). Try with AMP on and off both. 
+- Try capture and replay a **non**-rolling-code <sub>(to prevent break the rolling sync)</sub> fob (radio remote <sub>not IR remote which is more common</sub>). Try with AMP on and off both. 
