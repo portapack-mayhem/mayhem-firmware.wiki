@@ -148,7 +148,7 @@ Enables higher speed access to the SD card (only works on higher-speed SD card m
 Use the Test button to try it before saving this setting in persistent memory.  Files may not be read or written properly if this is enabled on a slower SD card.
 
 ## Brightness 
-It’s not really changing the voltage of LED backlight, but use a “cover layout” like those brightness adjustments android app do (actually it’s changing all the rendering color but I was just make it sounds more clear).  So don’t expect image quality but it indeed saves some eyesight in night.  Brightness may also be adjusted by clicking the brightness icon on the status bar.  Since it's changing the colors, a screen-shot taken with a dimmed screen will be dimmed in the screen-shot as well.
+It’s not really changing the voltage of LED backlight, but use a “cover layout” like those brightness adjustments android app do (actually it’s changing all the rendering color but I was just make it sounds more clear).  So don’t expect image quality but it indeed saves some eyesight in night.  Brightness may also be adjusted by clicking the brightness icon on the status bar. 
 
 ### what if you enabled dark brightness and now in sunlight and can’t see the screen?
 The brightness icon is the most top-right button on screen, thus you can: boot, press many times right and up arrow button, then press center button, so you can adjust the brightness even if you can’t see the screen.
