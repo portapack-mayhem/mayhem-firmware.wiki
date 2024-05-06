@@ -3,6 +3,8 @@
 [**How to collaborate**](How-to-collaborate)
 ## User manual
 * [First steps](First-steps)
+  * [About firmwares](About-firmwares)
+  * [Redirections on this manual/project](Redirections)
 * [Usage cautions](Usage-cautions)
 * [Intended use and Legality](Intended-Use-and-Legality)
 * [Features](Features)
