@@ -13,3 +13,4 @@ The LNA of HackRF is sensitive and can get damaged
 - Try capture and replay a **non**-rolling-code <sub>(to prevent break the rolling sync)</sub> fob (radio remote <sub>not IR remote which is more common</sub>). Try with AMP on and off both. 
 
 # Repair
+[How to replace the broken component](https://github.com/portapack-mayhem/mayhem-firmware/wiki/preamplifier-ic-replacement)
