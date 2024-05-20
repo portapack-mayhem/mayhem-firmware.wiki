@@ -4,7 +4,7 @@ The HackRF is the board with 3 SMA ports, designed by [Great Scott Gadgets](http
 
 ## modification versions (not official)
 ### var 1
-A version that claim added RF fronted protections, regarding the issue that the official design has a easy-to-broken LNA ([ref.](https://github.com/portapack-mayhem/mayhem-firmware/wiki/Usage-cautions))
+A version that claim added RF fronted protections, regarding the issue that the official design has a easy-to-broken LNA ([ref.](https://github.com/portapack-mayhem/mayhem-firmware/wiki/Usage-cautions))   
 Note that we saw several users ([ref.](https://discord.com/channels/719669764804444213/737376558754300081/1241932352217939989)) and GSG official claim this modification weaken the signals (150 times as max) to become even not acceptable. ([ref.](https://greatscottgadgets.com/2021/12-07-testing-a-hackrf-clone/))
 
 # PortaPack
