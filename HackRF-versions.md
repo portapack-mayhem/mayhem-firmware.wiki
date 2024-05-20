@@ -1,6 +1,6 @@
 # HackRF
 ## Official design (genuine and clones)
-The HackRF is the board under your screen (unless you are using it standalone) designed by [Great Scott Gadgets](https://greatscottgadgets.com/). Check the versions on the official [HackRF documentation](https://hackrf.readthedocs.io/en/latest/list_of_hardware_revisions.html).
+The HackRF is the board with 3 SMA ports, designed by [Great Scott Gadgets](https://greatscottgadgets.com/). Check the versions on the official [HackRF documentation](https://hackrf.readthedocs.io/en/latest/list_of_hardware_revisions.html).
 
 ## modification versions (not official)
 ### var 1
