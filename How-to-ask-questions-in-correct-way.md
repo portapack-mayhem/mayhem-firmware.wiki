@@ -25,7 +25,13 @@ I have xxxxx problem, I have followed the xxxx guide, but it doesn’t work. Bec
 
 * can anyone help me? I need help. Please.
 * hello, anybody here?
-* Help me! <a screenshot without any explanation>
+* Help me! <a screenshot without any explanation>   
+
+### ask too wide-ranging questions
+* xxxx app not work, please help
+* my device not working, please help
+* Please tell me how to write an app for this device
+
 
 ### no detail
 
