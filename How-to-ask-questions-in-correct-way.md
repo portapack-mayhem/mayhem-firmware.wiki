@@ -11,7 +11,7 @@ To prevent wasting your own time and other’s time, you should ask questions in
 ## good question
 I have xxxxx problem, I have followed the xxxx guide, but it doesn’t work. Because it failed at step x, when it fail, it shows xxxxxxx, and here’s the screenshot, also my computer environment is xxxxxx.
 
-# bad question 
+## bad question 
 - can anyone help me? I need help. Please.
 - any expert here? I need help, it’s emergency!
 - Help me! <a screenshot without any explanation> 
