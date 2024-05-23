@@ -1,6 +1,7 @@
 [Start here](Home)
 
-[**How to collaborate**](How-to-collaborate)
+[**How to collaborate**](How-to-collaborate)  
+[**How to ask questions in correct way**](How-to-ask-questions-in-correct-way)  
 ## User manual
 * [First steps](First-steps)
   * [About firmwares](About-firmwares)
