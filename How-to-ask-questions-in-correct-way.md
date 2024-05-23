@@ -8,6 +8,7 @@ To prevent wasting your own time and other’s time, you should ask questions in
 * Describe details.
 * Follow the guide.
 * Ask smart.
+* Don't cross posts discord channels
 
 # Examples
 
@@ -20,7 +21,7 @@ I have xxxxx problem, I have followed the xxxx guide, but it doesn’t work. Bec
 ### ask for ask
 
 * can anyone help me? I need help. Please.
-* any expert here? I need help, it’s emergency!
+* hello, anybody here?
 * Help me! <a screenshot without any explanation>
 
 ### no detail
