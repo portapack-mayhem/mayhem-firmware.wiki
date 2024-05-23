@@ -28,16 +28,15 @@ I have xxxxx problem, I have followed the xxxx guide, but it doesn’t work. Bec
 * Help me! < a screenshot without any explanation >   
 
 ### ask too wide-ranging questions
-* xxxx app not work, please help
-* my device not working, please help
 * Please tell me how to write an app for this device
+* How do I attack xxx, jam xxx
 
 
 ### no detail
+* xxxx not work, please help
+* my device not working, please help
+* I can't update firmware
 
-| A: Can anybody help? My hackrf not working<br /><A screen capture of phone camera full of moiré pattern><br /> |                                                                                                            |
-| --------------------------------------------------------------------------------------------------------- | ------------------------------------------------------------------------------------------------------------ |
-|                                                                                                         | B: Please read xxx and xxx and tell me which step you stuck, what's the error message, what's the behavior |
-| A: <Another screen capture of phone camera full of moiré pattern>                                      |                                                                                                            |
-|                                                                                                         | B: Please read xxx, you didn’t read them                                                                  |
-| A: <More screen capture of phone camera full of moiré pattern>                                         |                                                                                                            |
+
+### asking questions that can be googled
+* What is xxx?
