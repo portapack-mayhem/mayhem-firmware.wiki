@@ -9,7 +9,7 @@ To prevent wasting your own time and other’s time, you should ask questions in
 * Follow the guide.
 * Ask smart.
 * Don't cross posts discord channels
-* Don't capture screen with phone camera, use screenshots. If you have to, zoom your camera lens and far to screen to prevent moiré pattern
+* Don't capture screen with phone camera, use screenshots instead. If you have to, zoom your camera lens and far to screen to prevent moiré pattern
 * Take clear photos, focus the object, zoom if needed, make sure it's bright enough.
 * If you post code or error message, ``use markdown syntax to surround them``
 
