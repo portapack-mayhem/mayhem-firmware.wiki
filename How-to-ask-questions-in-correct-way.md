@@ -4,15 +4,30 @@ If you are sure you are facing an issue that not documented in wiki, please ask 
 
 To prevent wasting your own time and other’s time, you should ask questions in correct way:
 
-- Don’t ask for ask, just ask.
-- Always follow the guide to resolve problems, and tell which step you failed. 
+* Don’t ask for ask, just ask.
+* Describe details.
+* Follow the guide.
+* Ask smart.
 
 # Examples
+
 ## good question
+
 I have xxxxx problem, I have followed the xxxx guide, but it doesn’t work. Because it failed at step x, when it fail, it shows xxxxxxx, and here’s the screenshot, also my computer environment is xxxxxx.
 
-## bad question 
-- can anyone help me? I need help. Please.
-- any expert here? I need help, it’s emergency!
-- Help me! <a screenshot without any explanation> 
-- <keep repeating your question and ignore other’s messages.>
+## bad questions
+
+### ask for ask
+
+* can anyone help me? I need help. Please.
+* any expert here? I need help, it’s emergency!
+* Help me! <a screenshot without any explanation>
+
+### no detail
+
+| A: Can anybody help? My hackrf not working<br /><A screen capture of phone camera full of moiré pattern><br /> |                                                                                                            |
+| --------------------------------------------------------------------------------------------------------- | ------------------------------------------------------------------------------------------------------------ |
+|                                                                                                         | B: Please read xxx and xxx and tell me which step you stuck, what's the error message, what's the behavior |
+| A: <Another screen capture of phone camera full of moiré pattern>                                      |                                                                                                            |
+|                                                                                                         | B: Please read xxx, you didn’t read them                                                                  |
+| A: <More screen capture of phone camera full of moiré pattern>                                         |                                                                                                            |
