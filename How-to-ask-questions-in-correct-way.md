@@ -2,7 +2,7 @@
 
 If you are sure you are facing an issue that not documented in wiki, please ask in our GitHub issue or our discord server.
 
-To prevent wasting your own time and other’s time, you should ask questions in correct way:
+To prevent wasting your own time and others' time, you should ask questions in correct way:
 
 * Don’t ask for ask, just ask.
 * Describe details.
