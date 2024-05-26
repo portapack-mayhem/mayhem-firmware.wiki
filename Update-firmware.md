@@ -18,7 +18,7 @@ The basic updating procedure can be simply done by following two steps:
 
 - Updating steps order doesn't matter, as long as you finish all of them at the end.
 
-- Mayhem firmware contains hackrf firmware. You DO NOT need to flash hackrf firmware.
+- Mayhem firmware contains hackrf firmware. You DO NOT need to flash hackrf firmware. In another word, there are only one firmware on your device that you can manually control.
 
 - In theory, it is impossible to brick the device, since you can always try the DFU recovery procedure. However, the updating might become fiddly in certain conditions. So you probably need basic computer usage knowledge (running/installing software, read documents, knowing USB ports, adjust system settings, reading English, etc.) if you don't, you probably should ask your friends or someone who knows these to do for you.
 # Detail guide
