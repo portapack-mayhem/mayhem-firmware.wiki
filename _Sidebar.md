@@ -159,6 +159,7 @@
   * [Access Radio Hardware](Access-Radio-Hardware)
   * [Interpret Guru meditation crashes](Interpret-Guru-meditation-crashes)
   * Create a Complex App
+  * [Theme-system](Theme-system)
   * [Debug via SWD & JTAG](Debug-via-SWD-&-JTAG)
   * [Debug with serial](Debug-with-serial)
 * Tools
