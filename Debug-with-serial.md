@@ -60,3 +60,6 @@ asyncmsg enable
 help
 ``` 
 * MayhemHub currently not support real-time serial command communication. Use others.
+
+# linking error
+It’s possible that the object you are printing isn’t implemented yet (e.g. color obj). If you would like, feel free to implement it by editing usb_serial_asyncsg.cpp and hpp files.
