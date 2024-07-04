@@ -16,6 +16,6 @@
 |How to turn on/off|One of these may turn on and another may turn off:<br />- Single press the knob<br />- Double press the knob<br />- Long press the knob<br />- Plug in USB cable<br />- Unplug USB cable|
 | Replay app show empty list | You didn't press correct button. Check wiki |
 |Issues related to sdcard|<br />- use BRANDED sdcard from reliable seller. <br />- Use FAT32 format <br />- correctly put sdcard content which matches your firmware versions|
-|DFU suffix CRC doesn’t match/Cannot open DFU device| If you are on Windows, try to install drivers in release package. Also try your luck with [Zadig](https://zadig.akeo.ie/). If not working, try on a Linux machine (exclude Ubuntu) |
+|DFU suffix CRC doesn’t match / Cannot open DFU device| If you are on Windows, try to install drivers in release package. Also try your luck with [Zadig](https://zadig.akeo.ie/). If not working, try on a Linux machine (exclude Ubuntu) |
 | Something else | Check more _Troubleshooting_ topics on the sidebar |
 
