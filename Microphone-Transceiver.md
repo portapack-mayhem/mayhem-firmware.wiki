@@ -80,19 +80,18 @@ We have added five user "**Boost**" options , activating on/off , the  mic-boost
 * ![image](https://user-images.githubusercontent.com/86470699/196534083-4bdb19f8-4c8c-40e8-a587-d328b2d8c8c4.png)
 ![image](https://user-images.githubusercontent.com/86470699/196281105-12c56760-a1d9-4fe2-a775-6fefcc5fccbc.png)
 
-From latest [Nightly Release - 2023-10-21] onwards it has been added a new check box (next to Roger beep)  to the user to be able to select Separated (default) ) / Common freq. RX tuning control respect TX freq., and also another one "Hear Mic" (see attached new updated GUI pictures): 
+We also added several new features :  a new check box (next to Roger beep)  to the user to be able to select Separated (default) ) / Common freq. RX tuning control respect TX freq., another one "Hear Mic" (see attached new updated GUI pictures), and small new TX feature, new GUI about IQ TX phase calibration adjustment . (It is in the bottom right part of the screen) : "TX-IQ-CAL", and a TXBW selection in SSB mode : 
 
-![image](https://github.com/portapack-mayhem/mayhem-firmware/assets/86470699/d9f5fdc9-45fb-47d6-838a-b3789132dd0c)
-
-From last nightly-tag-2024-02-04 onwards, we also added small new TX feature, new GUI about IQ TX phase calibration adjustment . (It is in the bottom right part of the screen) : "TX-IQ-CAL", see detailed description below, 
- 
-![image](https://github.com/portapack-mayhem/mayhem-firmware/assets/86470699/f40c192b-ce66-478a-9769-1737c17eac2f)
+![image](https://github.com/portapack-mayhem/mayhem-firmware/assets/86470699/f5e0d4bd-b21e-492e-8660-fe7ce8b8f653)
 
 * **F:**  This field set the TX Frequency for the transmitter.	Use encoder dial to adjust by Step value (uses a default step value, or step value saved in SETTINGS\tx_mic.ini file if "Load App Settings" is enabled).  A long press of the Select button allows adjusting frequency digits individually.
 
 * **F_RX:**  This field set the RX Frequency for the receiver.
 
-* **FM TXBW:** This field sets the FM Band Width of the transmission under normal conditions from 0-150 kHz. (In fact, it is the +/- FM deviation in Khz.)
+* **TXBW:** This field sets the FM BandWidth of the transmission under normal conditions from 0-150 kHz. (In fact,in FM mode  it is the +/- FM deviation in Khz that we will apply to the modulator.). Recently , also in SSB mode (USB or LSB) , we allow to the user to set up audio baseband BW to be transmitted (2KHz, 3kHz). (sse annexed example spectrum) 
+
+![image](https://github.com/portapack-mayhem/mayhem-firmware/assets/86470699/4948f3cf-ec00-46d0-ae3a-03cbf7abc8ed)
+
 
 * **GAIN:** Is set for TX LNA(IF) and (0-47) 
 
