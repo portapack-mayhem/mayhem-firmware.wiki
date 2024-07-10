@@ -27,7 +27,7 @@ It's important for everyone, be it contributors or reviewers, to have a clear co
 * `ClassNameExample` (CamelCase)
 * `objectNameExample` (camelCase)
 * `func_arg_ex` (snake_case and abbreviation is allowed in small scope functions)
-* Don’t use “typedef” keyword in C++ code  
+* Don’t use `typedef` keyword in C++ code  
 * `goto` is not allowed
 
 # which license of code is safe to use   
