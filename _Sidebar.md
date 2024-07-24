@@ -80,6 +80,7 @@
     * [SSTV](SSTV)
     * [TEDI/LCR](LCR)
     * [TouchTunes](TouchTunes)
+    * [BLESpam](BLESpam)
   * [Capture](Capture)
     * [C16 Format](C16-format)
   * [Replay](Replay)
