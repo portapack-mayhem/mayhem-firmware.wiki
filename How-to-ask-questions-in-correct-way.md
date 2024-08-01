@@ -6,7 +6,7 @@ If your problem isn't documented, ask in our [GitHub issues](https://github.com/
 * Be specific.
 * Provide detailed descriptions.
 * Avoid cross-posting in Discord channels.
-* Use screenshots, not phone camera photos. If you must use a camera, zoom out to avoid moiré patterns.
+* Use screenshots, not phone camera photos. If you must use a camera, zoom in to avoid moiré patterns.
 * For hardware issues, take clear, well-lit photos.
 * Use markdown syntax for code or error messages.
 
