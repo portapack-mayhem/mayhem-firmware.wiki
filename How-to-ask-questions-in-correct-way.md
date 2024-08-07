@@ -16,6 +16,8 @@ If your problem isn't documented, ask in our [GitHub issues](https://github.com/
 
 I have **{specific problem}**. I followed the **{guide}**, but it failed at **{step}**. The error message is **{error}**. Here’s a screenshot. My computer environment is **{details}**, and my device is **{details}**. Here are some clear photos that might help.
 
+I did **{detailed steps of what you did}** and it caused **{details of your ploblem}**. I followed the **{guide}**, but it failed at **{step}**. The error message is **{error}**. Here’s a screenshot. My computer environment is **{details}**, and my device is **{details}**. Here are some clear photos that might help.
+
 ## Bad Questions
 
 ### Asking Vaguely
