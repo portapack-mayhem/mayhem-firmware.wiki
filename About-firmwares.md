@@ -7,4 +7,4 @@ When buying pre-assembled HackRF + PortaPack bundles, they typically come with s
 
 Although the Mayhem firmware allows you to directly use many functions in the field, standalone without a computer, it also provides a “HackRF mode,” which enables the user to start a version of the original GSG firmware and use your HackRF via USB, controlled by a computer. However, if you separate the two boards, you won’t be able to use the menu GUI and enable “HackRF mode.” So, if you want to use your HackRF board alone (detached), you’ll need to flash it with the GSG firmware.
 
-In case you bought a PortaPack separately or want to upgrade your firmware, check out our Update Firmware [Update firmware](https://github.com/portapack-mayhem/mayhem-firmware/wiki/Update-firmware) page!
+In case you bought a PortaPack separately or want to upgrade your firmware, check out our Update Firmware page! [Update firmware](https://github.com/portapack-mayhem/mayhem-firmware/wiki/Update-firmware)
