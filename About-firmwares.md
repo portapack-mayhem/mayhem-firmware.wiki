@@ -1,6 +1,4 @@
 
-Here’s a corrected version of your text with grammatical errors addressed:
-
 If you bought a standalone HackRF, it probably came with the GSG firmware flashed onto it. This enables usage over USB from a computer.
 
 When buying pre-assembled HackRF + PortaPack bundles, they typically come with some version of the Mayhem firmware. One important thing to understand is that the firmware is always flashed onto the HackRF board; the PortaPack has no flash nor CPU. It is basically an interface module that enables standalone usage without a computer. It provides an LCD screen, buttons, an audio codec IC, an SD card slot, a coin cell battery to preserve settings and time between uses, and in some versions, a high-precision clock signal and a battery.
