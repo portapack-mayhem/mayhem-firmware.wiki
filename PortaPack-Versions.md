@@ -25,6 +25,13 @@ The current list is:
 > * **Any** versions of H3 are **incompatible** (we will never do support of this hardware), do not buy them as they're scam.  
 > * "H2+" and "H2 Plus" are different devices, even if their names sounds similar.
 
+# HackRF
+If you want to support the original creators of the HackRF, we would highly recommend purchasing a GSG HackRF though one of their resellers listed here.
+https://greatscottgadgets.com/hackrf/one/
+
+![image](https://github.com/user-attachments/assets/a8c4dfe7-6a24-4b9d-beed-34ee9acfd298)
+
+
 # FAQ
 Q: which one should I buy?  
 A: Please refer to the table above.  
