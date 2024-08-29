@@ -11,7 +11,7 @@
 * [Features](Features)
 * [PortaPack Versions (which one to buy)](PortaPack-Versions)
 * HackRF Versions
-  * [Original GSG Version](GSG-hackrf)
+  * [Original GSG HackRF](GSG-hackrf)
   * [Clifford's-version](Clifford's-version)
 * [Firmware update procedure](Update-firmware)
   * [Updating the Xilinx CPLD on hackrf board](Updating-the-Xilinx-CPLD-on-hackrf-board)
