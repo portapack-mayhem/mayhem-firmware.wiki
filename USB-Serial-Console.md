@@ -107,6 +107,6 @@ The Pocsag TX app will start, set the desired options, and send the message.
 ```
 * `setfreq`: Set the radio frequency. 1 parameter needed the desired frequency in HZ. 
 
-Only works in the following RX apps: Audio, Capture, ERT, Pocsag, APRS, Level, Looking Glass, Sonde, SubGHZd, Weather. 
+Only works in the following RX apps: [ Audio, Capture, ERT, Pocsag, APRS, Level, Looking Glass, Sonde, SubGHZd, Weather ] 
 
-It's not supported in other apps that are using frequency range, or automatically set / hopping frequencies.
+- Not supported in other apps that are using frequency range, or automatically set / hopping frequencies.
