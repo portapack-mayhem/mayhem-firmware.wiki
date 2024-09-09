@@ -105,7 +105,9 @@ addr and msglen is mandatory, other parameters has a default value.
 After you send this message, there will be a prompt `send <mgslen> bytes`. then you need to send JUST that amount of bytes that will be the message.
 The Pocsag TX app will start, set the desired options, and send the message.
 ```
-* `setfreq`: Set the radio frequency. parameter: target frequency in HZ. 
+* `setfreq`: Set the radio frequency. 
+
+Parameter: target frequency in HZ. 
 
 Only works in the following RX apps: Audio, Capture, ERT, Pocsag, APRS, Level, Looking Glass, Sonde, SubGHZd, Weather.
 
