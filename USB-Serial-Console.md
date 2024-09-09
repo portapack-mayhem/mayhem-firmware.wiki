@@ -109,4 +109,4 @@ The Pocsag TX app will start, set the desired options, and send the message.
 
 Only works in the following RX apps: [ Audio, Capture, ERT, Pocsag, APRS, Level, Looking Glass, Sonde, SubGHZd, Weather ] 
 
-- Not supported in other apps that are using frequency range, or automatically set / hopping frequencies.
+Not supported in other apps that are using frequency range, or automatically set / hopping frequencies.
