@@ -6,7 +6,7 @@ This app allows captured signals to be replayed.
 
 Top controls
 * The top line is the name of the currently selected capture file to play (*.C8 or *.C16) .
-* The second line has the Frequency (which can be modified) and the capure's sample rate.
+* The second line has the Frequency (which can be modified) and the capture's sample rate.
 * At the end of the second line, there are two progress bars. The top indicates the progress in playlist, and the bottom indicates the transmit progress of the current item.
 * The third line indicates the length in seconds of the current item. You can set the TX gain (0-47), TX amp (0|14), loop mode, and toggle playback.
 * The fourth line indicates in the left part , the current item number / from total items in that list , (example 1/2) , and in the right ,  the current playlist file name (could be new if we want to save later , or existing one if we are pre-loading it ).
