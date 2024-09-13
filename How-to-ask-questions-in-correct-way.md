@@ -29,7 +29,7 @@ I did **{detailed steps of what you did}** and it caused **{details of your plob
 ### Too Wide-Ranging
 
 * How do I write an app for this device?
-* How do I attack/jam **{device}**?
+* How do I attack/jam/copy/clone **{device/station/fob/remote}**?
 
 ### Lacking Detail
 
