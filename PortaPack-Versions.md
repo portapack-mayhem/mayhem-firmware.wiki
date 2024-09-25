@@ -21,7 +21,7 @@ The current list is:
 |[H3](#h3)|:shit:|2.4"|:heavy_check_mark:|||QFP64||||
 |[H3 mini/ H2 Plus](#h3)|:shit:|3.2"|:heavy_check_mark:|||QFP100||||
 |[H4](#h4)|:+1:|3.2"|||:heavy_check_mark:|QFP100||||
-|[H4M (Mayhem edition)](#h4m-mayhem-edition)|:heart::+1:|3.2"|||:heavy_check_mark:|QFP100||||
+|[H4M (Mayhem edition)](#new-h4m-mayhem-edition)|:heart::+1:|3.2"|||:heavy_check_mark:|QFP100||||
 
 > [!NOTE]  
 > * **Any** versions of H3 are **incompatible** (we will never do support of this hardware), do not buy them as they're scam.  
