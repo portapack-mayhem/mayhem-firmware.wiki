@@ -147,16 +147,16 @@ This also exists as H2 Plus. Uses custom close source firmware ([Ref.](https://u
 > *Click the images to see them on their full glory*
 
 ### Differences:
-* GPIO port! 💻 This one adds a GPIO port so users can make their own add-ons for the H4M, just like the flipper.
-* Advanced battery management IC (battery %, voltage, current/draw, etc...)
+* 🔌 GPIO port! The H4M adds a GPIO port so users can make their own add-ons for the H4M, just like the flipper.
+* 🔋 Advanced battery management IC (battery %, voltage, current/draw, etc...)
 * Single power on/off switch.
 * When powered off, the battery will no longer phantom drain.
 * flat design, going back to the ipod style click wheel. (so no more broken buttons and encoders!)
-* Improved charge speeds.
-* Built in mic (and mic switch between internal and external).
+* ⚡ Improved charge speeds.
+* 🎙️ Built in mic (and mic switch between internal and external).
 * Matte screen.
-* This usually comes with a new crystal clear case so you can see all the beautiful silkscreen art.
-* Custom PCB built specifically for Mayhem with all the top contributors names silkscreened on the back of it and the Mayhem logo on the front.
+* 💎 This usually comes with a new crystal clear case so you can see all the beautiful silkscreen art.
+* 🛠️ Custom PCB built specifically for Mayhem with all the top contributors names silkscreened on the back of it and the Mayhem logo on the front.
 
 ### Where to buy?
 
