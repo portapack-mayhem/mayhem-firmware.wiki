@@ -157,3 +157,13 @@ This also exists as H2 Plus. Uses custom close source firmware ([Ref.](https://u
 * Matte screen.
 * This usually comes with a new crystal clear case so you can see all the beautiful silkscreen art.
 * Custom PCB built specifically for Mayhem with all the top contributors names silkscreened on the back of it and the Mayhem logo on the front.
+
+### Where to buy?
+
+**Worldwide**
+* [H4M & HackRF With Type C (R10C)](https://www.aliexpress.com/item/1005007745092504.html)
+* [H4M (with case, speaker and battery)](https://www.aliexpress.com/item/1005007772107437.html)
+
+**US and EU**
+* [H4M & HackRF With Type C (R10C)](https://www.aliexpress.com/item/3256807562586195.html)
+* [H4M (with case, speaker and battery)](https://www.aliexpress.com/item/3256807588773465.html)
