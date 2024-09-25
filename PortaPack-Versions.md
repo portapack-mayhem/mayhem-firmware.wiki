@@ -24,23 +24,22 @@ Asking which one to buy in the community is welcomed, however it could be not he
     
 The current list is:
 
- Version|Compatible|Screen Size|Onboard Mic|Battery IC| AK4951 Codec| WM8731 SSOP Codec| WM8731L QFN Codec| CPLD| INS 8002E Audio Amp| LTK 8002D Audio Amp| CS 8122S Audio Amp|
-|-------|----------|-----------|-----------|----------|-------------|-------------------|-------------------|------|---------------------|---------------------|-------------------|
-|[H1 R1](#h1r1r2)|:+1:|2.4"|:x:|:x:||:heavy_check_mark:||QFP64||||
-|[H1 R2](#h1r1r2)|:+1:|2.4"|:x:|:x:|:heavy_check_mark:|||QFP64||||
-|[H2M (Mayhem edition)](#h2m-mayhem-edition)|:heart::+1:|3.2"|:heavy_check_mark:|:x:|||:heavy_check_mark:|QFP100||||
-|[H2 (H2 R1)](#h2)|:+1:|3.2"|:x:|:x:|:heavy_check_mark:|||QFP64||||
-|[H2 (maxgeek)](#maxgeek-h2)|:question:|3.2"|:x:|:x:||||QFP64||||
-|[H2 (old OpenSource SDRLab version)](#h2)|:+1:|3.2"|:x:|:x:|:heavy_check_mark:|||QFP64|||:heavy_check_mark:|
-|[H2+ R2](#h2r2)|:+1:|3.2"|:x:|:x:||:heavy_check_mark:||QFP64||||
-|[H2+ R3](#h2r3)|:+1:|3.2"|:x:|:x:||:heavy_check_mark:||QFP100|:heavy_check_mark:|||
-|[H2+ R4](#h2r4)|:+1:|3.2"|:x:|:x:|||:heavy_check_mark:|QFP100||:heavy_check_mark:||
-|[H2+ R5](#h2-r5)|:+1:|3.2"|:x:|:x:||||||||
-|[H3](#h3)|:shit:|2.4"|:question:|:x:|:heavy_check_mark:|||QFP64||||
-|[H3 mini/ H2 Plus](#h3)|:shit:|3.2"|:question:|:x:|:heavy_check_mark:|||QFP100||||
-|[H4](#h4)|:+1:|3.2"|:heavy_check_mark:|:heavy_check_mark:|||:heavy_check_mark:|QFP100||||
-|[H4M (Mayhem edition)](#new-h4m-mayhem-edition)|:heart::+1:|3.2"|:heavy_check_mark:|:heavy_check_mark:|||:heavy_check_mark:|QFP100||||
-
+ Version|Compatible|Screen Size|Onboard Mic|Battery IC|GPIO Port| AK4951 Codec| WM8731 SSOP Codec| WM8731L QFN Codec| CPLD| INS 8002E Audio Amp| LTK 8002D Audio Amp| CS 8122S Audio Amp|
+|-------|----------|-----------|-----------|----------|----------|-------------|-------------------|-------------------|------|---------------------|---------------------|-------------------|
+|[H1 R1](#h1r1r2)|:+1:|2.4"|:x:|:x:|:x:||:heavy_check_mark:||QFP64||||
+|[H1 R2](#h1r1r2)|:+1:|2.4"|:x:|:x:|:x:|:heavy_check_mark:|||QFP64||||
+|[H2M (Mayhem edition)](#h2m-mayhem-edition)|:heart::+1:|3.2"|:heavy_check_mark:|:x:|:x:|||:heavy_check_mark:|QFP100||||
+|[H2 (H2 R1)](#h2)|:+1:|3.2"|:x:|:x:|:x:|:heavy_check_mark:|||QFP64||||
+|[H2 (maxgeek)](#maxgeek-h2)|:question:|3.2"|:x:|:x:|:x:||||QFP64||||
+|[H2 (old OpenSource SDRLab version)](#h2)|:+1:|3.2"|:x:|:x:|:x:|:heavy_check_mark:|||QFP64|||:heavy_check_mark:|
+|[H2+ R2](#h2r2)|:+1:|3.2"|:x:|:x:|:x:||:heavy_check_mark:||QFP64||||
+|[H2+ R3](#h2r3)|:+1:|3.2"|:x:|:x:|:x:||:heavy_check_mark:||QFP100|:heavy_check_mark:|||
+|[H2+ R4](#h2r4)|:+1:|3.2"|:x:|:x:|:x:|||:heavy_check_mark:|QFP100||:heavy_check_mark:||
+|[H2+ R5](#h2-r5)|:+1:|3.2"|:x:|:x:|:x:||||||||
+|[H3](#h3)|:shit:|2.4"|:question:|:x:|:x:|:heavy_check_mark:|||QFP64||||
+|[H3 mini/ H2 Plus](#h3)|:shit:|3.2"|:question:|:x:|:x:|:heavy_check_mark:|||QFP100||||
+|[H4](#h4)|:+1:|3.2"|:heavy_check_mark:|:heavy_check_mark:|:heavy_check_mark:|||:heavy_check_mark:|QFP100||||
+|[H4M (Mayhem edition)](#new-h4m-mayhem-edition)|:heart::+1:|3.2"|:heavy_check_mark:|:heavy_check_mark:|:heavy_check_mark:|||:heavy_check_mark:|QFP100||||
 
 
 > [!NOTE]  
