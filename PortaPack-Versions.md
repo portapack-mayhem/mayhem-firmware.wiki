@@ -149,7 +149,7 @@ This also exists as H2 Plus. Uses custom close source firmware ([Ref.](https://u
 ### Differences:
 * 🔌 GPIO port! The H4M adds a GPIO port so users can make their own add-ons for the H4M, just like the flipper.
 * 🔋 Advanced battery management IC (battery %, voltage, current/draw, etc...)
-* Single power on/off switch.
+* 𓐟 Single power on/off switch.
 * 🚫 When powered off, the battery will no longer phantom drain.
 * 📱 flat design, going back to the iPod style click wheel. (so no more broken buttons and encoders!)
 * ⚡ Improved charge speeds.
