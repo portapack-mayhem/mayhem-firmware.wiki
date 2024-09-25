@@ -7,11 +7,14 @@ This guide provides an overview of various PortaPack versions, their compatibili
 ## Table of Contents
 
 1. [PortaPack Versions Comparison](#portapack-versions-comparison)
-2. [HackRF Information](#hackrf-information)
+2. [HackRF Information](#hackrf)
 3. [Frequently Asked Questions](#faq)
-4. [Detailed PortaPack Version Descriptions](#detailed-descriptions)
-5. [Contributing](#contributing)
-6. [References](#references)
+4. [Detailed PortaPack Version Descriptions](#detailed-portapack-version-descriptions)
+
+
+***
+
+# Portapack Versions Comparison
 
 There are many different versions of PortaPack, mainly due to Chinese companies putting their own take of the design such as adding a larger screen, adding charging or changing the main chip due to price and availability.  
 
@@ -69,6 +72,10 @@ A: It depends on your skills. If it’s your first time assembling a device, the
 A: Check the hints at the top of this page and always verify compatibility with the vendor. 
 
 
+***
+
+## Detailed PortaPack Version Descriptions 
+Below are a more detailed look at the different variations of PortaPacks
 
 ## H1(R1/R2)
 <img src="https://user-images.githubusercontent.com/4393979/162888735-083d4fb5-dfd5-499c-94b1-c0fbbec0fda2.png" height="300">
