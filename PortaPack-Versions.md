@@ -28,7 +28,7 @@ The current list is:
 |-------|----------|-----------|-----------|----------|----------|-------------|-------------------|-------------------|------|---------------------|---------------------|-------------------|
 |[H1 R1](#h1r1r2)|:+1:|2.4"|:x:|:x:|:x:||:heavy_check_mark:||QFP64||||
 |[H1 R2](#h1r1r2)|:+1:|2.4"|:x:|:x:|:x:|:heavy_check_mark:|||QFP64||||
-|[H2M (Mayhem edition)](#h2m-mayhem-edition)|:heart::+1:|3.2"|:heavy_check_mark:|:x:|:x:|||:heavy_check_mark:|QFP100||||
+|[H2M (Mayhem edition)](#h2m-mayhem-edition)|:+1:|3.2"|:heavy_check_mark:|:x:|:x:|||:heavy_check_mark:|QFP100||||
 |[H2 (H2 R1)](#h2)|:+1:|3.2"|:x:|:x:|:x:|:heavy_check_mark:|||QFP64||||
 |[H2 (maxgeek)](#maxgeek-h2)|:question:|3.2"|:x:|:x:|:x:||||QFP64||||
 |[H2 (old OpenSource SDRLab version)](#h2)|:+1:|3.2"|:x:|:x:|:x:|:heavy_check_mark:|||QFP64|||:heavy_check_mark:|
@@ -97,7 +97,7 @@ Below are a more detailed look at the different variations of PortaPacks
 * Different control/button layout
 * Built in battery
 
-## [H2M (Mayhem Edition)](https://grabify.link/5CL1IP)
+## H2M (Mayhem Edition)
 [<img src="https://github-production-user-asset-6210df.s3.amazonaws.com/4393979/295532718-8e5b661c-f946-4cee-8b2d-0a615f7715f4.png" height="300">](https://github.com/portapack-mayhem/mayhem-firmware/assets/4393979/8e5b661c-f946-4cee-8b2d-0a615f7715f4)
 [<img src="https://github-production-user-asset-6210df.s3.amazonaws.com/4393979/295532482-c4366743-d46a-4155-9758-e99bef734ed6.png" height="300">](https://github.com/portapack-mayhem/mayhem-firmware/assets/4393979/c4366743-d46a-4155-9758-e99bef734ed6)
 
