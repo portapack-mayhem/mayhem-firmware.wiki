@@ -90,5 +90,3 @@ If the device runs Android, follow your attempts with [GPS Test](https://play.go
 | Laptop     | Apple   | MacBookPro M1| No                    | No                 | Doesn't seem to do anything|
 
 
-## References
-https://blog.csdn.net/shukebeta008/article/details/103270214
