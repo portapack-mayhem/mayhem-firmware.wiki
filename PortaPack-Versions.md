@@ -193,11 +193,12 @@ This also exists as H2 Plus. Uses custom close source firmware ([Ref.](https://u
 * 🛠️ Custom PCB built specifically for Mayhem with all the top contributors names silkscreened on the back of it and the Mayhem logo on the front.
 
 ### Where to buy?
+[Directly from the manufacturer OpenSourcesSDRLab](https://opensourcesdrlab.com/search/?Keyword=h4m)
 
-**Worldwide**
+**Worldwide - Aliexpress**
 * [H4M & HackRF With Type C (R10C)](https://grabify.link/80OD1K)
 * [H4M (with case, speaker and battery)](https://grabify.link/R3DROK)
 
-**US and EU**
-* [H4M & HackRF With Type C (R10C)](https://grabify.link/U4P11W)
+**US and EU - Aliexpress**
+* [H4M & HackRF With Type C (R10C)](https://opensourcesdrlab.com/products/h4m-receiver-and-spectrum-analyzer)
 * [H4M (with case, speaker and battery)](https://grabify.link/W38X9V)
