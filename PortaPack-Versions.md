@@ -199,10 +199,10 @@ This also exists as H2 Plus. Uses custom close source firmware ([Ref.](https://u
 * [H4M & HackRF With Type C (R10C)](https://opensourcesdrlab.com/products/h4m-receiver-and-spectrum-analyzer)
 * [H4M (with case, speaker and battery)](https://opensourcesdrlab.com/products/mayhem-signature-edition-h4m-portapack-and-transparent-shell-with-speaker-and-2500-mah-lithium-battery)
 
-**Worldwide - Aliexpress**
+**Worldwide - AliExpress**
 * [H4M & HackRF With Type C (R10C)](https://grabify.link/80OD1K)
 * [H4M (with case, speaker and battery)](https://grabify.link/R3DROK)
 
-**US and EU - Aliexpress**
+**US and EU - AliExpress**
 * [H4M & HackRF With Type C (R10C)](https://opensourcesdrlab.com/products/h4m-receiver-and-spectrum-analyzer)
 * [H4M (with case, speaker and battery)](https://grabify.link/W38X9V)
