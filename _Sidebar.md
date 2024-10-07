@@ -165,6 +165,7 @@
   * [Theme-system](Theme-system)
   * [Debug via SWD & JTAG](Debug-via-SWD-&-JTAG)
   * [Debug with serial](Debug-with-serial)
+  * [I2C drivers](I2C-external-device-driver-integration)
 * Tools
   * [make_airlines_db.py](Make-airlines-db)
   * [make_icao24_db.py](Make-icao24-db)
