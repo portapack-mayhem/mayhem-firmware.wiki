@@ -9,3 +9,5 @@ The ProtoView application is pretty simple:
 - use the pause button to stop refreshing the view
 - use the reset button to reset the view
 - use the zoom to zoom in and out the displayed signal
+
+When in pause mode, a 'shift' field appears. Go over the shift value, use the rotary encoder, and shift trough the signal.
