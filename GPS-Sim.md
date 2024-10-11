@@ -71,7 +71,11 @@ Depending on several factors, results may vary. A modern device will use several
 
 If the device runs Android, follow your attempts with [GPS Test](https://play.google.com/store/apps/details?id=com.chartcross.gpstest).
 
-### Known results
+### Some known results
+
+> [!NOTE]  
+> This table contains only few examples, since newer phones use many ways to ensure the position is accurate, becomes harder to spoof GPS
+
 | Type       | Make    | Model        | Locks on spoofed GPS? | GPS acts "jammed"? | Comments                   |
 |------------|---------|--------------|-----------------------|--------------------|----------------------------|
 | Tablet     | Samsung | Note 7       | No                    | Yes                |                            |
