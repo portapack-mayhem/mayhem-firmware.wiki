@@ -1,7 +1,7 @@
 > [!NOTE]  
 > This section is mostly talking about H2
 
-Encoder for H2/H2+ uses a 30-step EC11 encoder with push button.
+Encoder for H2/H2+ uses a [30-step EC11 encoder](https://www.aliexpress.com/i/1005002905424756.html) with push button.
 
 A short press of the push button turns on the PortaPack; a long press or two short presses turns off the PortaPack.  If no click is felt when the knob is pressed, there may be insufficient clearance between the knob and the case, in which case some padding may be added inside the knob shaft.
 
@@ -11,8 +11,7 @@ To replace a defective rotary encoder without damaging the PortaPack PCB traces,
 
 ## Plastic knob
 
-Depending on the shaft of your encoder, you can use diverse knobs:
+Depending on the shaft of your encoder, you can use [diverse knobs](https://www.aliexpress.com/item/1652540985.html):
 
 ![image](https://github.com/user-attachments/assets/cd117b4e-ba62-4515-8b44-4b492b917e67)
 
-https://www.aliexpress.com/item/1652540985.html
