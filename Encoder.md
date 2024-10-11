@@ -16,7 +16,3 @@ Depending on the shaft of your encoder, you can use diverse knobs:
 ![image](https://github.com/user-attachments/assets/cd117b4e-ba62-4515-8b44-4b492b917e67)
 
 https://www.aliexpress.com/item/1652540985.html
-
-https://s.click.aliexpress.com/e/_DdL4WYn
-
-https://www.aliexpress.com/item/32974785075.html?channel=
