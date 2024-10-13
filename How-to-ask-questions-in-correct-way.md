@@ -16,7 +16,7 @@ If your problem isn't documented, ask in our [GitHub issues](https://github.com/
 
 I have **{specific problem}**. I followed the **{guide}**, but it failed at **{step}**. The error message is **{error}**. Here’s a screenshot. My computer environment is **{details}**, and my device is **{details}**. Here are some clear photos that might help.
 
-I did **{detailed steps of what you did}** and it caused **{details of your ploblem}**. I followed the **{guide}**, but it failed at **{step}**. The error message is **{error}**. Here’s a screenshot. My computer environment is **{details}**, and my device is **{details}**. Here are some clear photos that might help.
+I did **{detailed steps of what you did}** and it caused **{details of your ploblem}**. I followed the **{guide}**, but it failed at **{step}**. The error message is **{error}**. Here’s a screenshot. My computer environment is **{details}**, and my device is **{details}** with **{firmware version}**. Here are some clear photos that might help.
 
 ## Bad Questions
 
@@ -33,9 +33,11 @@ I did **{detailed steps of what you did}** and it caused **{details of your plob
 
 ### Lacking Detail
 
-* **{Feature}** not working, please help.
+* **{Feature}** not working.
 * My device is not working, please help.
 * I can't update firmware.
+* I can't receive.
+* I can't transmit.
 
 ### Easily Googled Questions
 
