@@ -396,6 +396,15 @@ I used a bridge Hackrf female cable connector PCB , to make those easy connectio
 ![image](https://github.com/portapack-mayhem/mayhem-firmware/assets/86470699/d5458f98-bd65-4d22-85ab-477a2382944b)
 
 
+Alternatively the following pcb can be used to connect the FT232H to the HackRF.
+![IMG_8519](https://github.com/user-attachments/assets/4090d819-cf3c-45d6-a053-c998fd990c54)
+
+You can have them made by jlcpcb with these files: 
+[hackrf_jtag_adapter_v01.zip](https://github.com/user-attachments/files/17378212/hackrf_jtag_adapter_v01.zip)
+
+Or here is the source kicad project:
+[HackRF Jtag Adapter.zip](https://github.com/user-attachments/files/17378215/HackRF.Jtag.Adapter.zip)
+
 (3) Make sure to have installed the OpenOCD package.
 
 At this point , if you want to confirm that the FT232H has the correct  5 wires connection to the Hackrf cable JTAG and that you have a correct OpenOCD installation , please power up the Hackrf and connect the FT232H module to the USB , and send the following linux command from  terminal :
