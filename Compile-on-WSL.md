@@ -14,9 +14,9 @@
 3. Install pip and pyyaml:
 
 ```sh
-   curl https://bootstrap.pypa.io/get-pip.py -o get-pip.py
+   curl https://bootstrap.pypa.io/get-pip.py -o get-pip.py --break-system-packages
    sudo python3 get-pip.py
-   pip install pyyaml
+   pip install pyyaml --break-system-packages
 ```
 
 4. Set up environment variables:
