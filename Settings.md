@@ -67,7 +67,7 @@ This provides an app for the calibration of the touch screen and alignment by fo
 You have to keep pressed for at least a second on each target for the app to guess the touch area correctly and show next target on release.
 
 # Touchscreen Threshold 
-The touchscreen’s resistance detection layer can be eventually worm out (it’s inside the soft layer so use screen protector won’t slow it down) by using it, or it’s originally bad quality, so you maybe need to tune the threshold if you are having issue touch an area, or some region are kept pressing even if you are not pressing it (which causes the black light keeps on forever because the device think you are keep touching the screen)
+The touchscreen’s resistance detection layer can be eventually wore out (it’s inside the soft layer so use screen protector won’t slow it down) by using it, or it’s originally bad quality, so you maybe need to tune the threshold if you can’t touch an area, or some region are kept pressing even if you are not pressing it (which causes the back light keeps on forever because the device think you are keep touching the screen)
 
 In the best case the threshold should be 1, but considering the most case that the layer already kind of damaged, we default it to 32.
 
