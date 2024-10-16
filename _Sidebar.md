@@ -109,6 +109,7 @@
     * [Audio](Settings#audio)
     * [Blacklist](Settings#blacklist)
     * [Calibration](Settings#calibration)
+    * [Touchscreen Threshold](touchscreen-threshold)
     * [Config Mode](Settings#config-mode)
     * [Converter](Settings#converter)
     * [Date/time](Settings#datetime)
