@@ -136,6 +136,7 @@
   * [USB Serial Console](usb-serial-console)
 ## Developer Manual
   * [Compilation of the firmware](Compile-firmware)
+     * [Compile on WSL with ninja](Compile-on-WSL-with-ninja)
      * [How to compile on Windows faster with WSL 2](How-to-compile-faster-with-WSL-2)
      * [Using Docker and Kitematic](Compile-firmware#using-docker-hub-and-kitematic)
      * [Docker command-line reference](Compile-firmware#docker---command-line-reference)
