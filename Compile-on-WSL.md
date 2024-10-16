@@ -56,11 +56,11 @@
 ```sh
    mkdir build
    cd build
-   cmake ..
+   cmake -G Ninja ..
 ```
 
 9. Build the firmware:
 
 ```sh
-   make
+   ninja
 ```
