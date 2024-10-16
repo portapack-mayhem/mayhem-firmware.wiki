@@ -48,6 +48,7 @@
 ```sh
    sudo git clone --recurse-submodules https://github.com/portapack-mayhem/mayhem-firmware.git
    cd mayhem-firmware
+   sudo chmod -R 777 ~/mayhem-firmware
 ```
 
 8. Create a build directory and run CMake:
