@@ -1,4 +1,9 @@
-_This page not works on Asahi, please make sure you are on x86_64 platform_
+> [!NOTE]  
+> ccache is default disabled because it creats issues in particular situation.  
+> If you are aware its pros and cons and you insist enable it, following this guide: https://github.com/portapack-mayhem/mayhem-firmware/wiki/Notes-About-ccache  
+> If you don't know what's this, just use default.
+
+_This guide not works on Asahi, please make sure you are on x86_64 platform_
 ---
 
 # 1. Install dependence
