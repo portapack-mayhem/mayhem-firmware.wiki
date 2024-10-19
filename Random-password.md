@@ -9,10 +9,10 @@ Flood mode is from streaming generated code, this will always streaming into ser
 # Each shuffle algo and what it can bring you
 | Algo / Source                                                            | Bring Entropy ? | Bring Randomization ? | Bring difficult to reverse calculation ? | Made it harder to Brute-Force ? |
 | -------------------------------------------------------------------------- | ----------------- | ----------------------- | ------------------------------------------ | --------------------------------- |
-| Use time as seeds to pick a random frequency with LCG to fetch AFSK data | 🚫              | ✅                    | 🚫                                       | ✅                              |
+| Use time as seeds to pick a random frequency with LCG to fetch AFSK data | 🚫              | ✅                    | 🚫                                       | 🚫                              |
 | The original demodulated AFSK data as seeds                              | ✅              | 🚫                    | 🚫                                       | 🚫                              |
 | Each digits using different seed in the buffer                           | ✅              | 🚫                    | 🚫                                       | ✅                              |
 | The LCG PRNG algo inside of cpp STL                                      | 🚫              | ✅                    | 🚫                                       | 🚫                              |
 | Shuffle with two groups of seeds                                         | 🚫              | ✅                    | 🚫                                       | ✅                              |
 | The SHA-512 hash algo                                                    | 🚫              | ✅                    | ✅                                       | 🚫                              |
-| Result                                                                   | ✅ x 2          | ✅ * 4                | ✅ * 1                                   | ✅ * 3                          |
+| Result                                                                   | ✅ x 2          | ✅ * 4                | ✅ * 1                                   | ✅ * 2                          |
