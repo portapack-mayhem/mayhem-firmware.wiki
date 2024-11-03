@@ -2,8 +2,8 @@ With this app you can spam various BLE packets.
 You can choose from the above list:
 
 * **Android**: this creates a FastPair attack that pop ups around 10 devices with a 15 min cooldown on all nearby (and supported) Android phones.
-* **iOs**: same as above, but for iOs, and the limits are depends on the version of the iOs.
-* **iOs crash**: can pop up nearby device dialogs, and after around a minute the UNPATCHED iOs devices will crash. Power cycle will recover it.
+* **iOS**: same as above, but for iOS, and the limits are depends on the version of the iOS.
+* **iOS crash**: can pop up nearby device dialogs, and after around a minute the UNPATCHED iOS devices will crash. Power cycle will recover it.
 * **Windows**: same as the Android version, but for Windows. Limits are unknown, based on patch levels. Needs a supported and enabled HW.
 * **Samsung**: same as the Android but for Samsung specific "EasySetup" protocol.
 * **NameSpam**: just shows a lot of pre defined names in the BT device list.
