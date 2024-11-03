@@ -10,6 +10,7 @@ You can choose from the above list:
 * **NameRandom**: shows a lot of BT devices on the list, with names crafted from random characters.
 * **All-safe**: shuffles the attack types except iOs crash.
 * **All**: shuffles all the attack types.
+NOTE : A lot of this attack don't work today (patched)
 
 
 There is a check box: **Rnd devices**.
