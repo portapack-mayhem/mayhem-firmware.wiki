@@ -46,4 +46,4 @@ The jamming effect is very dependent on the configuration of the above settings.
 * Sle3p: 2Secs 
 * Jitter: 20/60. 
 
-This signal unless very is very close to the device will not jam the signals even though the average power across the band is +7dBm. If the target in a narrower frequency range, then it has a greater affect, in terms of jamming due to the increase of Spectral density of thre jamming signal.
+This signal, unless it is very close to the device, will not jam the target signals even though the average power across the band is +7dBm. If the target is in a narrower frequency range, then it has a greater affect, in terms of jamming due to the increase of Spectral density of the jamming signal.
