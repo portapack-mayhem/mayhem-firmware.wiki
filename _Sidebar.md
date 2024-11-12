@@ -122,7 +122,7 @@
     * [Brightness](Settings#brightness)
     * [Menu Color](Settings#menu-color)
   * [Debug](Debug)
-    * [Memory](Debug#memory)
+    * [Memory Usage](Debug#memory-usage)
     * [SD Card](Debug#sd-card)
     * [Peripherals](Debug#peripherals)
     * [Temperature](Debug#temperature)
