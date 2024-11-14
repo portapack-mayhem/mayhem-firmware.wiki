@@ -65,11 +65,9 @@ Get the latest files from the [![GitHub release (latest by date)](https://img.sh
 
 - Please check [this guide](Update-firmware-troubleshooting)
 - External apps (.ppma files in the APPS folder) will only function if their version matches the firmware version
-
-> [!Note] 
->- Please check the [FAQ](https://github.com/portapack-mayhem/mayhem-firmware#frequently-asked-questions)
->- If your fimware version is lower or equal to v2.0.0 or nightly n_240114, you can only update firmware in HackRF mode with classic procedure
->- Updating using the hackrf.app website is only working for stable version bigger or equal to v2.0.1, nightly version newer than n_240114
->- When downgrading, please make sure SD card content versions match.
->- Mayhem firmware contains HackRF firmware. You DO NOT need to flash HackRF firmware.
->- In theory, it is impossible to brick the device, since you can always try the DFU recovery procedure. However, the updating might become fiddly in certain conditions. So you probably need basic computer usage knowledge (running/installing software, read documents, knowing USB ports, adjust system settings, reading English, etc.) if you don't, you probably should ask your friends or someone who knows these things to do it for you.
+- Please check the [FAQ](https://github.com/portapack-mayhem/mayhem-firmware#frequently-asked-questions)
+- If your fimware version is lower or equal to v2.0.0 or nightly n_240114, you can only update firmware in HackRF mode with classic procedure
+- Updating using the hackrf.app website is only working for stable version bigger or equal to v2.0.1, nightly version newer than n_240114
+- When downgrading, please make sure SD card content versions match.
+- Mayhem firmware contains HackRF firmware. You DO NOT need to flash HackRF firmware.
+- In theory, it is impossible to brick the device, since you can always try the DFU recovery procedure. However, the updating might become fiddly in certain conditions. So you probably need basic computer usage knowledge (running/installing software, read documents, knowing USB ports, adjust system settings, reading English, etc.) if you don't, you probably should ask your friends or someone who knows these things to do it for you.
