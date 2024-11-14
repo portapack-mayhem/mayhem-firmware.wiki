@@ -1,5 +1,3 @@
-# Update firmware
-
 ## Common workflow
 
 1. Update your SD card content 
