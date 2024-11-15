@@ -17,7 +17,7 @@
   * [Updating the Xilinx CPLD on hackrf board](Updating-the-Xilinx-CPLD-on-hackrf-board)
 * [Description of the hardware](Hardware-overview)
   * Enclosure/cases
-     * [3d printed enclosure](H2-Enclosure)
+     * [3d printed enclosure](3d-printed-enclosure)
   * [Internal speaker](Internal-speaker)
   * [SMD buttons and caps](Push-buttons-and-button-caps)
   * [Encoder knob](Encoder)
