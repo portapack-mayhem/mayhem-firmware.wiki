@@ -18,3 +18,4 @@ Finally the rest of the individual sides get another pass of details. A lip and 
 
 <img src="https://github.com/user-attachments/assets/0d440d0a-d564-4aa9-bd7e-0c2af9093f64" height=300 />
 
+Check the downloadable files and other resources [here](3d-printed-enclosure).
