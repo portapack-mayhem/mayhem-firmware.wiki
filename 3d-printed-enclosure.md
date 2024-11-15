@@ -1,5 +1,3 @@
-# Design
-
 The first enclosure was made around march 2020, combined with the first versions of this firmware. For technical information about this check [here](H2-Enclosure).
 
 <img src="https://github.com/user-attachments/assets/102c88ff-5a13-42cc-8c60-110ea417e959" height="300">
