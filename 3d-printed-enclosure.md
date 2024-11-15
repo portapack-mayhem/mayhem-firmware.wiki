@@ -33,3 +33,9 @@ You can easily place a small speaker inside. There is no holes in the case but i
 https://www.youtube.com/watch?v=XkaGV9muvbg
 
 Check more details about the speaker (details and wiring) [here](Internal-speaker).
+
+# H4M version of the enclosure
+
+[<img src="https://github.com/user-attachments/assets/12daecf6-d014-429b-b5c5-b12f9fd1f891" height=300/>](https://www.printables.com/model/1019145-official-hackrf-portapack-h4h4m-case)
+
+
