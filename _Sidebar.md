@@ -75,6 +75,7 @@
     * [LGE Tool](LGE-Tool)
     * [Morse](Morse)
     * [OOK](OOK)
+    * [OOK Remote](OOK-Remote)
     * [POCSAG](POCSAG)
     * [RDS](RDS)
     * [Soundboard](Soundboard)
