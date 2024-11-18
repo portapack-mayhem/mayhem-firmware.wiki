@@ -1,5 +1,6 @@
 # On-Off Keying Remote
-![image](https://github.com/user-attachments/assets/219a7077-bb97-454e-82cd-693267bf7c2c)
+
+![image](https://github.com/user-attachments/assets/21a33f25-3bf2-4c4c-941e-7fb4e5313fe2)
 
 # Introduction
 
