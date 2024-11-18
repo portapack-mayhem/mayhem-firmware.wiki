@@ -1,8 +1,17 @@
 # On-Off Keying Remote
+![image](https://github.com/user-attachments/assets/accf1444-9f21-4760-8325-a5844de2f0f4)
 
-This application allows you to send OOK signals decoded at bit level, parameterizing several important variables for OOK transmission.
+# Introduction
 
-## Functionality
+That application is a lightly enhanced version of the ROOK application by @sasaga.
+
+It was first published in [his blog](https://blog.hawktesters.com/rookremote-on-off-keying-for-to-portapack-hackrf/), then it made it's way to our repository, and finally it got a bit of tuning, ending up like is is now.
+
+The original author also made a nice presentation video, that you should also watch and like. [See it here !](https://www.youtube.com/watch?v=8TZzeFMEzXE)
+
+The application allows you to control and utilize On-Off Keying (OOK) modulation. OOK is a simple modulation technique where binary data is transmitted by turning a signal on (1) or off (0). The app provides an interface to easily configure for transmitting OOK signals, enabling you to interact with basic wireless communication systems such as remote controls, RFID devices, toys, or simple telemetry applications.
+
+# Functionality
 The application has several cursors that will allow you to modify the signal before it is transmitted and to configure the PP for the transmission such as frequencies and gains.
 It also allows you to choose between two options to load the OOK signal at bit level, either by writing it manually or by loading the configuration from an .OOK configuration file. 
 
