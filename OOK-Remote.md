@@ -46,6 +46,7 @@ What should you keep in mind if you decide to either create your own configurati
 
 you must comply with the following structure:
 - The file must have the extension .OOK
+- It should be placed in a directory named "OOKFILES" at the root of the sdcard
 - Each parameter must be separated by a space.
 - The order of the data is as follows:
    
