@@ -25,10 +25,10 @@ The application has the following cursors:
 
 2. Sample Rate(S/Rate), BitTimeStep, Repeat, BitTime, Pause Symbols(Pause/Sym)
     - **S/Rate:** Defines the sample rate of your signal analysis, this cursor takes values such as 250k, 1M, 2M, 5M , 10M ,20M
-    - **BitTimeStep:** When you need to modify the value of **BitTime** and they are very high values this will help you to give high numerical jumps in BitTime for example BitTimeStep takes values of 1, 10,100, which indicates that if you have BitTimeStep in 100 the BitTime courses will go from 100 to 100.
+    - **Fields Step:** When you need to modify the value of **BitTime** or **Pause** and they are very high values this will help you to give high numerical jumps in BitTime for example BitTimeStep takes values of 1, 10,100, which indicates that if you have BitTimeStep in 100 the BitTime courses will go from 100 to 100.
     - **Repeat:** Numerical courses that define the number of repetitions of the signal.
     - **BitTime:** The number of symbols of the signal you analyzed and synthesized defined in microseconds.
-    - **Pause/Sym:** Pause between symbols of the signal you analyzed and want to synthesize
+    - **Pause:** Pause between repetitions 
    ![Sample Rate(S/Rate), BitTimeStep, Repeat, BitTime, Pause Symbols(Pause/Sym)](https://blog.hawktesters.com/wp-content/uploads/2024/11/cursors_2.png)
 
     - **Payload:** It is a label that shows your defined payload for the OOK transmission.
@@ -50,7 +50,7 @@ you must comply with the following structure:
 - Each parameter must be separated by a space.
 - The order of the data is as follows:
    
-    `frequency SampleRate SymbolsRate Repeat Pause/Symbols Payload`
+    `frequency SampleRate SymbolsRate Repeat PauseBetweenReps Payload`
     
     Here is an example
 
