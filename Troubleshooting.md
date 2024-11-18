@@ -1,3 +1,21 @@
+# Troubleshooting articles
+  * [Won't boot](Won't-boot)
+  * [Config Menu](Config-Menu)
+  * [Firmware upgrade](Update-firmware-troubleshooting)
+  * [Diagnose firmware update in Windows](Diagnose-firmware-update-in-Windows)
+  * [Receive Quality Issues](Help!-Im-not-receiving-anything!---Receive-Quality-Issues)
+  * [No TX/RX](preamplifier-ic-replacement)
+  * [TX Carrier Only](TX-Carrier-Only)
+  * [H2+ speaker modifications](H2-Plus-speaker-modifications)
+  * [Dead Coin Cell Battery](Dead-Coin-Cell-Battery)
+  * [Factory Defaults](Factory-Defaults)
+  * [SD card not recognized by PC with the SD-card over USB selected](SD-card-not-recognized-by-PC-with-the-SD-card-over-USB-selected)
+  * [DFU overlay](DFU-overlay)
+  * [Full reset](Full-reset)
+  * [WEB USB Serial](Web-USB-Serial)
+
+# SolveBoard
+
 | Problem                                            | Solution                                                                                                     |
 |----------------------------------------------------|--------------------------------------------------------------------------------------------------------------|
 | Does not boot / white screen / black screen | Check [Won't boot](Won't-boot) and [Config Menu](Config-Menu).                                              |
