@@ -44,7 +44,7 @@
   * [SD card not recognized by PC with the SD-card over USB selected](SD-card-not-recognized-by-PC-with-the-SD-card-over-USB-selected)
   * [DFU overlay](DFU-overlay)
   * [Full reset](Full-reset)
-  * [SolveBoard](#SolveBoard)
+  * [SolveBoard](Troubleshooting#solveboard)
 * [Applications](Applications)
   * [Receivers](Receivers)
     * [ADS-B](Automatic-dependent-surveillance–broadcast-(ADS-B))
