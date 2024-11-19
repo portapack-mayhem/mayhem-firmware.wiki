@@ -1,6 +1,6 @@
 # On-Off Keying Editor
 
-![image](https://github.com/user-attachments/assets/21a33f25-3bf2-4c4c-941e-7fb4e5313fe2)
+![image](https://github.com/user-attachments/assets/91354bb1-99a1-4756-840d-ac0fb503f317)
 
 # Introduction
 
