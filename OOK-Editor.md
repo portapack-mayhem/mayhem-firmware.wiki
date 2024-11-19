@@ -1,4 +1,4 @@
-# On-Off Keying Remote
+# On-Off Keying Editor
 
 ![image](https://github.com/user-attachments/assets/21a33f25-3bf2-4c4c-941e-7fb4e5313fe2)
 
@@ -34,7 +34,7 @@ The application has the following cursors:
 
     - **Payload:** It is a label that shows your defined payload for the OOK transmission.
     - **Button Set:** The Set button will open a modal window so that you can insert your payload from the PP keyboard.
-    - **Button Open File:** This button will allow to load the **RemoteOOK** settings from a configuration file in extension **.OOK** from the SD of the PP.
+    - **Button Open File:** This button will allow to load the **OOKEditor** settings from a configuration file in extension **.OOK** from the SD of the PP.
     - **Save  File:** It will allow you to save your configurations in a file.
     - **Loaded:** If you decided to load your settings from a file this tag will show the name from where it was made.
     - **Waveform:** It will display the waveform of your OOK signal.
@@ -43,7 +43,7 @@ The application has the following cursors:
         ![](https://blog.hawktesters.com/wp-content/uploads/2024/11/cursor_3.png)
 
 ## Structure of .OOK configuration files 
-What should you keep in mind if you decide to either create your own configuration files or load one into the RemoteOOk application of the PP.
+What should you keep in mind if you decide to either create your own configuration files or load one into the OOKEDitor application of the PP.
 
 you must comply with the following structure:
 - The file must have the extension .OOK
