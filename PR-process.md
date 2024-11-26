@@ -12,7 +12,31 @@ If you synced your changes with the fork in your repository, on the top of of th
 Click on `[7 commits ahead of]` and the green Button `Create Pull Request` will appear.  
 
 Now you are working in the PortaPack-Mayhem repository. Just follow the instructions and give a meaningful description in your PR.  
-The approval/merge process starts.  
+The approval/merge process starts.
+
+### Option for expert
+We’ve simplified the process in guide above. It usually works good and harmless if you just want to do small changes.
+However if you want to make it more clear, you should do code change in a new branch, instead of the default branch “next”, follow this:
+1. Fork the repo, clone the fork into local, settle submodules.
+2. In the local repo dir:
+```
+git checkout next
+git pull
+git checkout -b branch_name
+```
+3. Do code change, do test
+4. When ready to make PR:
+```
+git add -A
+# or only add those that you wanted it to append into PR.
+git commit -m “what you changed”
+git push -u origin branch_name
+```
+5. Do PR on GitHub website.
+
+> [!NOTE]
+Q: What if I already did change in next branch but now I want to go “expert” way?  
+A: cherry-pick your commute from next to your new branch, then push your new branch, after all done, reset your next or sync your next on GitHub webpage.
 
 ## Merge Process
 
