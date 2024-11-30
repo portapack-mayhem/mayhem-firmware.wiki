@@ -26,3 +26,11 @@ From left to right:
 - VGA
 ### Volume
 - audio volume level is placed after the colored signal strength bars. When focus is over it, use rotary encoder
+
+# Important notes
+- APRS RX and the hackrf are a bit deaf. They may need AMP on to have correct reception. 
+
+:warning: Be careful not to toast your unit with too strong signals
+
+- Some stations may have a bandwidth larger than the default 8,5khz. You can try to increase your reception bandwidth in the APRS RX setting file named rx_aprs.ini , in the SETTINGS folder. Browse to it using fileman, edit it by clicking on it, press down to select the pen icon, press OK. Once notepad is started, go to the line starting with 'nbfm_config_index', and change the value. It should be 0 for 8.5kHz, 1 for 11kHz and 2 for 16kHz. you can try to change the 0 to 1.
+
