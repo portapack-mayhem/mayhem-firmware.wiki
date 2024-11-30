@@ -9,6 +9,8 @@ If your problem isn't documented, ask in our [GitHub issues](https://github.com/
 * Use screenshots, not phone camera photos. If you must use a camera, zoom in to avoid moiré patterns.
 * For hardware issues, take clear, well-lit photos.
 * Use markdown syntax for code or error messages.
+* Be gentle and use a polite tone.
+* Avoid unnecessary criticisms. 
 
 # Examples
 
