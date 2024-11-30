@@ -178,6 +178,8 @@
   * [world_map.bin](World-map-generation)
   * [converter](Splash-and-other-images)
   * [Bitmap reverse decode](Bitmap-reverse-decode)
+* Hardware
+  * [Replace AMP](Preamplifier-IC-replacement)
 * Research
   * [Dissecting the Temperature Logger](Dissecting-the-Temperature-logger)
   * [Differences between H1 and H2](Differences-Between-H1-and-H2-models)
