@@ -34,7 +34,7 @@ _DFU Utils CLI tools for MacOS available through MacPorts or Homebrew_
 2. Connect the device via USB
 3. Switch to DFU mode as per the section above: *DFU*
 4. Upload the firmware with `dfu-util --device 1fc9:000c --download hackrf_one_usb.dfu --reset` 
-5. Reboot the device
+5. Do not disconnect or reset your PortaPack after that procedure, continue in the step 3 of the [normal procedure](https://github.com/portapack-mayhem/mayhem-firmware/wiki/Update-firmware-troubleshooting/Update-firmware#normal-procedure).
 
 ### Linux
 _DFU Utils CLI tools for Linux available in standard repositories_
@@ -43,7 +43,7 @@ _DFU Utils CLI tools for Linux available in standard repositories_
 2. Connect the device via USB
 3. Switch to DFU mode as per the section above: *DFU*
 4. Upload the firmware with `dfu-util --device 1fc9:000c --download hackrf_one_usb.dfu --reset` 
-5. Reboot the device
+5. Do not disconnect or reset your PortaPack after that procedure, continue in the step 3 of the [normal procedure](https://github.com/portapack-mayhem/mayhem-firmware/wiki/Update-firmware-troubleshooting/Update-firmware#normal-procedure).
 
 ### Alternative environment
 
