@@ -75,7 +75,7 @@ If you are inclined for using the command line, you can try the following:
 * Clone the repository and submodules:
 ```
 git clone https://github.com/portapack-mayhem/mayhem-firmware.git
-cd portapack-mayhem
+cd mayhem-firmware
 git submodule update --init --recursive
 ```
 * For building the docker image:
