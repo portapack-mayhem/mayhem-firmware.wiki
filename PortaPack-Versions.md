@@ -169,7 +169,7 @@ Uses custom close source firmware. **Not compatible with Mayhem. Do not buy or s
 
 This also exists as H2 Plus. Uses custom close source firmware ([Ref.](https://user-images.githubusercontent.com/24917424/198536040-e573b98c-e327-4e69-9448-83cea52b02e3.jpg)). **Not compatible with Mayhem([Ref.](https://user-images.githubusercontent.com/24917424/198536040-e573b98c-e327-4e69-9448-83cea52b02e3.jpg)).
 
-## _(NEW)_ [H4M (Mayhem Edition)](https://grabify.link/3OFS3N)
+## _(NEW)_ [H4M (Mayhem Edition)](https://share.hackrf.app/3OFS3N)
 
 [<img src="https://github.com/user-attachments/assets/b393c64a-932b-4e33-818b-3927900c2c71" height="300">](https://github.com/user-attachments/assets/857ba4c0-558b-4f21-bce2-144a4c3bf66d)
 [<img src="https://github.com/user-attachments/assets/3ef88b57-28e9-493d-a27f-457746a45e81" height="300">](https://github.com/user-attachments/assets/3ef88b57-28e9-493d-a27f-457746a45e81)
@@ -200,9 +200,9 @@ This also exists as H2 Plus. Uses custom close source firmware ([Ref.](https://u
 * [H4M (with case, speaker and battery)](https://opensourcesdrlab.com/products/mayhem-signature-edition-h4m-portapack-and-transparent-shell-with-speaker-and-2500-mah-lithium-battery)
 
 **Worldwide - AliExpress**
-* [H4M & HackRF With Type C (R10C)](https://grabify.link/80OD1K)
-* [H4M (with case, speaker and battery)](https://grabify.link/R3DROK)
+* [H4M & HackRF With Type C (R10C)](https://share.hackrf.app/80OD1K)
+* [H4M (with case, speaker and battery)](https://share.hackrf.app/R3DROK)
 
 **US and EU - AliExpress**
 * [H4M & HackRF With Type C (R10C)](https://opensourcesdrlab.com/products/h4m-receiver-and-spectrum-analyzer)
-* [H4M (with case, speaker and battery)](https://grabify.link/W38X9V)
+* [H4M (with case, speaker and battery)](https://share.hackrf.app/W38X9V)
