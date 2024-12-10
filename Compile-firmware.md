@@ -79,7 +79,8 @@ cd mayhem-firmware
 git submodule update --init --recursive
 ```
 * For building the docker image:
-`docker build -t portapackccache -f dockerfile-nogit .`
+`docker build -t portapackccache -f dockerfile-nogit .`  
+On an system with an ARM processor: `docker build --platform linux/amd64 -t portapack-dev -f dockerfile-nogit .`
 
 * For running the image to build firmware (in the root of the repo):
 `docker run -it --rm -v ${PWD}:/havoc portapackccache` \
