@@ -22,6 +22,11 @@
 ### TO BUILD
 (still on command line): `docker build -t portapackccache -f dockerfile-nogit .`
 
+If you have an M2 processor or newer: `docker build --platform linux/amd64 -t portapackccache -f dockerfile-nogit .`  
+Without the `--platform linux/amd64` running the container will fail with errors such as:  
+`qemu-x86_64: Could not open '/lib64/ld-linux-x86-64.so.2': No such file or directory`  
+See [here](https://stackoverflow.com/questions/71040681/qemu-x86-64-could-not-open-lib64-ld-linux-x86-64-so-2-no-such-file-or-direc) for more info.
+
 (took in my machine about 2 minutes, i7 2.6mhz quad, with tons of verbose about the building process. Finally: )
 
 `Step 13/13 : CMD cd .. && cd build &&     cmake .. && make firmware`
