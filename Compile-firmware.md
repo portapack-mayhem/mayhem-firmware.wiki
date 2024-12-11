@@ -63,7 +63,8 @@ _Note: Come across a `/usr/bin/env: ‘python\r’: No such file or directory` e
 
 ## Step 4: Compile!
 
-Everytime you run the container you prepared in the previous step, it will compile the source and (if successful) leave the results in `build/firmware/`
+Everytime you run the container you prepared in the previous step, it will compile the source and (if successful) leave the results in `build/firmware/`  
+Note: The *.bin file is just the firmware. The *.ppfw.tar file also contains the apps.
 
 [[img/Kitematic_uvIvGXRbFR.png|600px]]
 
