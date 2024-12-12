@@ -119,8 +119,22 @@ Below are a more detailed look at the different variations of PortaPacks
 * AK4951 with 3W CS8122S Amplifier chip (INS8002e clone) -- speaker shuts off automatically when headphones plugged in
 * NOTE:  Do not enable AK4951 Speaker Output icon on title bar on this model or the AK4951 IC may overheat (CS8122S and AK4951 speaker outputs seem to be tied together on PCB)
 
+## H2+ Unbranded board (circa 2020)
+
+
+<img src="https://lh3.googleusercontent.com/pw/AP1GczMTY3h3jl70jM_maDYd9bqYAG2PIwyV0TTyHeYI6qf2NILrJOOSzBowBTZQF4xTjsJhweX-dmFsXMRmMuJactgSobWHyz1Ze9s3VWlP3c-g1CxCBzGWSvxXbUXyGeHmqTAKnNWzaLfFh5egdkqJ-jUT_g=w562-h911-s-no-gm?authuser=0" height="300">
+
+
+<img src="https://lh3.googleusercontent.com/pw/AP1GczP_IAfd4ldbVOOyaeggmbMTRjbzYh7TkSWJH7IEbXJwBfTnbXsHwtvPsKmAlUJ33gekXkIOzYS5czL5HDZOG2rIHlB882J80meLAuzOcfNM7eL0osvw4a6AW4vzDlHQnCj5LC4aNBAdHI8qFqp31lKxIQ=w564-h911-s-no-gm?authuser=0" height="300">
+
+### Differences:
+
+* Different encoder and button layout in front side
+* Encoder works in opposite direction
+* Other differences yet to be established after further investigation
 
 ## H2+ R1
+
 
 <img src="https://user-images.githubusercontent.com/4393979/162888499-4d780cd0-2ddd-47f0-b465-2c29238af6ad.png" height="300">
 
