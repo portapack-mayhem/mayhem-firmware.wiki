@@ -179,10 +179,6 @@
   * [world_map.bin](World-map-generation)
   * [converter](Splash-and-other-images)
   * [Bitmap reverse decode](Bitmap-reverse-decode)
-* Hardware
-  * [Replace AMP](Preamplifier-IC-replacement)
-  * [Add GPIO TO H2](Add-GPIO-to-H2)
-  * [USB‐C charging modification for older HackRF boards](https://github.com/portapack-mayhem/mayhem-firmware/wiki/USB‐C-charging-modification-for-older-HackRF-boards)
 * Research
   * [Dissecting the Temperature Logger](Dissecting-the-Temperature-logger)
   * [Differences between H1 and H2](Differences-Between-H1-and-H2-models)
@@ -194,3 +190,9 @@
   * [Work Needed (Future Enhancement Suggestions)](Work-needed)
   * [External App Roadmap](External-App-Roadmap)
   * [SD card](SD-card)
+## Hardware
+* Repairs
+  * [Replace AMP](Preamplifier-IC-replacement)
+* Mods
+  * [Add GPIO TO H2](Add-GPIO-to-H2)
+  * [USB‐C charging modification for older HackRF boards](https://github.com/portapack-mayhem/mayhem-firmware/wiki/USB‐C-charging-modification-for-older-HackRF-boards)
