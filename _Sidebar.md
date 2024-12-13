@@ -45,6 +45,7 @@
   * [DFU overlay](DFU-overlay)
   * [Full reset](Full-reset)
   * [SolveBoard](Troubleshooting#solveboard)
+  * [How to Format SDCard](How-to-Format-SDCard)
 * [Applications](Applications)
   * [Receivers](Receivers)
     * [ADS-B](Automatic-dependent-surveillance–broadcast-(ADS-B))
