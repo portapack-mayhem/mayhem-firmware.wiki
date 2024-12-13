@@ -21,7 +21,7 @@
   * [Internal speaker](Internal-speaker)
   * [SMD buttons and caps](Push-buttons-and-button-caps)
   * [Encoder knob](Encoder)
-  * [SMA Antenna connector](SMA-Antenna-connector)
+  * [SMA Connector replacement or removal](https://github.com/portapack-mayhem/mayhem-firmware/wiki/SMA-connector-replacement-or-removal)
 * [User interface](User-interface)
   * [Splash screen](Create-a-custom-splash-screen)
   * [Title bar](title-bar)
