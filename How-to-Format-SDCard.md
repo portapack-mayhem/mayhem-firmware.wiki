@@ -1,3 +1,4 @@
+PortaPack NEEDS FAT32 format for SDCard! Here's how you can format them with your PC.
 # Linux
 Usually all the Desktop Environment provide it's own GUI partition tool. for example GPartition or KDE Partition Manager. If you wanna use CLI way:
 1. Identify the SD card device with `sudo fdisk -l`.
