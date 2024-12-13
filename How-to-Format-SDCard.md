@@ -18,5 +18,5 @@ Just use Disk Utility app.
 - If your sdcard capacity is smaller or equal than/to 32G, just right-click the sdcard driver in Explorer
 - If your sdcard capacity is greater than 32G, Download a free partition manager (for example Disk Genius) and format with it.
 
-# I DON'T KNOW WHAT IS WINDOWS/Linux/macOS
+# I DON'T KNOW WHAT ARE Windows/Linux/macOS
 Just follow the Windows chapter.
