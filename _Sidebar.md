@@ -190,7 +190,7 @@
   * [Work Needed (Future Enhancement Suggestions)](Work-needed)
   * [External App Roadmap](External-App-Roadmap)
   * [SD card](SD-card)
-## Hardware
+## Hardware Hacks
 * Repairs
   * [Replace AMP](Preamplifier-IC-replacement)
 * Mods
