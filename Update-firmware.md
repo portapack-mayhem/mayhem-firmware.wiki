@@ -49,7 +49,7 @@ If you prefer watching a video guide, check [this](https://www.youtube.com/watch
 5. Reboot the device
 
 ### Update SDCARD files
-You need to provide a MicroSD with enough space (16GB is recommended, over 32GB will be omitted due the limits of the FAT32). This is necessary for certain functionality, like the world map, GPS simulator, external apps, and others. 
+You need to provide a MicroSD with enough space (16GB is recommended, over 32GB will be omitted due the limits of the SD reader supporting only SDHC). This is necessary for certain functionality, like the world map, GPS simulator, external apps, and others. 
 
 Get the latest files from the [![GitHub release (latest by date)](https://img.shields.io/github/v/release/portapack-mayhem/mayhem-firmware?label=Releases&style=social)](https://github.com/portapack-mayhem/mayhem-firmware/releases/latest) page. You need to uncompress (using [7-zip](https://www.7-zip.org/download.html)) the files from `mayhem_vX.Y.Z_COPY_TO_SDCARD.7z` to a FAT32 formatted MicroSD card. 
 
