@@ -1,3 +1,6 @@
+> [!IMPORTANT]  
+Mayhem does not manufacture or sell any devices, nor does it profit from designing the software and hardware. No contributors got paid writing codes or desiging hardware. Please be cautious of those who steal code from here and profit from it.
+
 ## Introduction
 
 PortaPack is an add-on for the HackRF Software Defined Radio (SDR) platform that adds a touchscreen display, buttons, and additional functionality to transform it into a portable SDR device. There are many versions of PortaPack available on the market, created by different manufacturers, often with varying features such as larger screens, added charging capabilities, or different main chips due to price and availability.
