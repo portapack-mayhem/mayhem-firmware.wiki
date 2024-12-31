@@ -1,5 +1,5 @@
 > [!IMPORTANT]  
-Mayhem does not manufacture or sell any devices, nor does it profit from designing the software and hardware. No contributors got paid writing codes or desiging hardware. Please be cautious of those who steal code from here and profit from it.
+Mayhem does not manufacture or sell any devices, nor does it profit from designing the software and hardware. No contributors got paid writing codes or desiging hardware. Please be cautious of those who steal code or steal hardware design from here and profit from it by selling modified versions.
 
 ## Introduction
 
