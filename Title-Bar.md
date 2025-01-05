@@ -1,4 +1,4 @@
-[[img/title-bar.png]]
+![title-bar](https://github.com/user-attachments/assets/bb6afed7-7b87-4c68-8516-085f1725ee6a)
 
 The PortaPack Mayhem title bar consists of a number of icons, some of which trigger actions and some of which are used to indicate the status of certain subsystems. In some older versions, the title bar also contained either the application name or firmware name and version in the form **MAYHEM vX.Y.Z** where the versioning is consistent with the standard semantic versioning (major.minor.release) format. This was moved to the footer in latest versions.
 
