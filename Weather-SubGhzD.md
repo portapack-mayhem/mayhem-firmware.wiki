@@ -15,3 +15,4 @@ Common frequencies:
 - 433.92 MHz (EU)
 - 315 MHz (US, Japan)
 - 868 MHz (EU + others)
+- 915 MHz (US, Japan)
