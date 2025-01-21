@@ -4,8 +4,8 @@
 2. Connect USB cable
 3. Use one of the following methods:
     * Enter HackRF mode, flash with hackrf_spiflash
-    * Stay in Mayhem mode, use [hackrf.app](https://hackrf.app/) website (this automatically update external sdcard apps corresponding to the firmware version)
-    * Copy firmware all in one tar package into SD card, and offline update with Flash Utility app in portapack (this automatically update external sdcard apps corresponding to the firmware version)
+    * Stay in Mayhem mode, use [hackrf.app](https://hackrf.app/) website (this automatically update external sdcard apps corresponding to the firmware version) (YOU WILL NEED A WORKING DEVICE WITH MAYHEM FIRMWARE TO USE THIS METHOD)
+    * Copy firmware all in one tar package into SD card, and offline update with Flash Utility app in portapack (this automatically update external sdcard apps corresponding to the firmware version) (YOU WILL NEED A WORKING DEVICE WITH MAYHEM FIRMWARE TO USE THIS METHOD)
 
 ### Detailed video guide
 
