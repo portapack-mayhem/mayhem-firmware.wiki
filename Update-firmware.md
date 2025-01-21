@@ -1,4 +1,4 @@
-## TLDR
+## Common workflow
 > Note: The TLDR guide is for experts. Please try to read the full guide before asking in the community, if you are having trouble understanding the TLDR guide.
 
 1. Update your SD card content 
