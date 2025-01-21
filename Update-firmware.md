@@ -1,11 +1,19 @@
-## Common workflow
+## TLDR
+> Note: The TLDR guide is for experts. Please try to read the full guide before asking in the community, if you are having trouble understanding the TLDR guide.
 
 1. Update your SD card content 
 2. Connect USB cable
-3. Use one of the following methods:
-    * Enter HackRF mode, flash with hackrf_spiflash
-    * Stay in Mayhem mode, use [hackrf.app](https://hackrf.app/) website (this automatically update external sdcard apps corresponding to the firmware version) (YOU WILL NEED A WORKING DEVICE WITH MAYHEM FIRMWARE TO USE THIS METHOD)
-    * Copy firmware all in one tar package into SD card, and offline update with Flash Utility app in portapack (this automatically update external sdcard apps corresponding to the firmware version) (YOU WILL NEED A WORKING DEVICE WITH MAYHEM FIRMWARE TO USE THIS METHOD)
+3. Use **ONE OF** the following methods:
+    * (Method1) Enter HackRF mode, flash with hackrf_spiflash
+    * (Method2) Stay in Mayhem mode, use [hackrf.app](https://hackrf.app/) website 
+    * (Method3) Copy firmware all in one tar package into SD card, and offline update with Flash Utility app in portapack 
+
+```
+citations:
+- method 2 and 3 would automatically update external apps too;
+- you don't have to update the entire sdcard content everytime, however it is recommended to do so, since every update mostly have new sdcard content;
+- YOU WILL NEED A WORKING DEVICE WITH MAYHEM FIRMWARE TO USE METHOD 2 and 3.
+```
 
 ### Detailed video guide
 
