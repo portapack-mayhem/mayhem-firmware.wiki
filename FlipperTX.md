@@ -1,5 +1,3 @@
-# Flipper TX 
-
 ![image](https://github.com/user-attachments/assets/ca6b0359-6e42-4930-b2d0-cd0b0a183ee8)
 
 This application allows you to transmit Flipper subs file.
