@@ -10,3 +10,5 @@ This application allows you to transmit Flipper subs file.
 
 ## Limitation
 :warning: RAW+BINRAW, AND ONLY OOK ! :warning: 
+- OOK_SAMPLERATE is fixed to 2280000
+- Bandwidth is fixed to 1750000 Hz
