@@ -84,6 +84,7 @@
     * [Spectrum Painter](Spectrum-Painter)
     * [SSTV](SSTV)
     * [TEDI/LCR](LCR)
+    * [FlipperTX](FlipperTX)
     * [TouchTunes](TouchTunes)
     * [BLESpam](BLESpam)
   * [Capture](Capture)
