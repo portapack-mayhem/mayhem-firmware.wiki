@@ -155,7 +155,7 @@
   * [Create a custom map](Create-a-Custom-Map-with-Offline-Map-Maker)
   * [Code formatting](Code-formatting)
   * [PR process](PR-process) 
-* Description of the Structure
+* [Description of the Structure](Description-of-the-Structure)
   * [At First Glance](At-first-glance)
   * [Boot Process](Boot-Process)
   * [Firmware Architecture](Firmware-Architecture)
