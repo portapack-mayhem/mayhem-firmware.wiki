@@ -2,6 +2,12 @@
 ![image](https://github.com/user-attachments/assets/02b06812-d872-4272-8775-15eab2ebe8b1)
 
 
+# Side notes
+Note that it's not a real Vinn plot, which means:
+![image](https://github.com/user-attachments/assets/29350148-ad4b-442c-a247-2116df264831)
+
+
+
 # DrawIO xml file
 ```xml
 <mxfile host="app.diagrams.net" agent="Mozilla/5.0 (X11; Linux x86_64; rv:134.0) Gecko/20100101 Firefox/134.0" version="26.0.10">
