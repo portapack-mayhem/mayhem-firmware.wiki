@@ -53,6 +53,8 @@ l=430150000,t=430150000,m=SPEC,bw=1000k,d=1000k repeat
 l=430150000,t=431150000,m=SPEC,bw=1000k,d=1000k repeat txoffset 1MHz
 ```
 
+Other (also regional) examples can be found at: https://github.com/portapack-mayhem/mayhem-freqman-files
+
 ## Possible values for modulation/bandwidth
 
 * AM  ( DSB 9k, DSB 6k, USB+3k, LSB-3k, CW )
