@@ -20,9 +20,13 @@ The **SD card** is an essential component of the **Portapack Mayhem** firmware, 
 
 # Downloading and Installing SD Card Files for Portapack Mayhem
 
-To fully utilize the Portapack Mayhem firmware, you need to prepare your SD card with the necessary files. This guide explains where to download the required content and how to install it properly.
+To fully utilize the Portapack Mayhem firmware, you need to prepare your SD card with the necessary files. 
+
+You can refer to the quick procedure below to know where to download the required content and how to install it properly, or have a look at the detailed SD card content update in the [Update firmware](https://github.com/portapack-mayhem/mayhem-firmware/wiki/Update-firmware#update-sdcard-file) article.
 
 The standard SD card image is provided as part of the firmware download in the assets list of [each release](https://github.com/portapack-mayhem/mayhem-firmware/releases).  
+
+
 
 ## Procedure
 
