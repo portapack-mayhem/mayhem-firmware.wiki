@@ -1,31 +1,87 @@
-The SD Card provides a memory resource that can be tailored to the specific user. Technical details of the card are given [here.](https://github.com/portapack-mayhem/mayhem-firmware/wiki/SD-Card-(DEV)) The SD Card Standard image is supplied as part of the standard firmware download. Instructions for its use are supplied elsewhere. The following folders on the SD Card contains various app-specific information (some of these folders are included in the SD Card image file, and some may be created afterwards either by firmware or by the user):
+# SD Card Content in Portapack Mayhem
 
-* **ADSB:** The ADBS Folder has databases of Airlines, IACO and is where the world map is located. See separate page on how to generate the map.
-* **AIS:** Holds the AIS database.
-* **APPS:** Holds "external" apps. Several apps have been moved from firmware flash ROM to external files (with .ppma extension) stored on the SD card, to make room in the Mayhem ROM for new apps and features.
-* **APRS:** Holds log files from the APRS-RX app.
-* **AUDIO:** Holds audio recordings (WAV) from the Audio app.
-* **BLERX:** Holds log files from the BLE-RX app.
-* **BLETX:** Holds files for the BLE-TX app.
-* **CAPTURES:** Holds IQ capture files (C16/C8 and their metadata TXT files) from the Capture app.
-* **DEBUG:** Holds various debugging log files.
-* **FIRMWARE:** bin files can be placed here and used to update the PortaPack firmware without a computer.
-* **FREQMAN:** Holds FreqMan DB files which are lists of frequencies that can be loaded by various apps. They can be viewed and edited using the FreqMan app.
-     *  **Fixed frequencies in Apps:** It should be noted that in some Apps that the frequency ranges are fixed in the App and are not selectable in from FREQMAN lists. Example of this are "AIS" and TPMS.  (In some cases the .ini settings file may be modified manually to change the frequency and other settings that aren't configurable when running the app itself.)
-* **GPS:** This file holds information on how to generate GPS-Simulation files.
-* **LOGS:** Holds log files for various apps like ADSB, POCSAG, ERT, etc.
-* **LOOKINGGLASS:** This folder holds a text file that is used in the LOOKINGGLASS App and is a list of the frequency scan ranges  and a description. It should be noted that this APP can have only have ranges that are a minimum of 240MHz in size.In addition the range must start form 10MHz. the nominal Minimum operational frequency of HackRF. Therefore you need to consider this in planning the frequency range listed. For example you could not have a range for  VHF amature band , You can only have a range from 10-250 MHz. These are very wide ranges  in keeping with the Ap concept of Wide Scan of the spectrum.
-* **PLAYLIST:** Holds playlist files (PPL) for the Replay app.
-* **REMOTES:** Holds remote files (REM) used by the Remote and TouchTune apps.
-* **SAMPLES:** Holds an example of some settings for the use in OOK TX App
-* **SCREENSHOTS:** Holds screenshots (SCR) taken on the device.
-* **SETTINGS:** Holds settings for applications. If you're having a problem with an app, try deleting its settings file to restore defaults (the .ini file will be rewritten any time an app is exited).  An optional "blacklist" file may also be stored in this directory (lists any unwanted apps).
-* **SPECTRUM:** Holds BMP images for the Spectrum Painter app.
-* **SPLASH:** Holds custom splash screen BMP files.  (Note however that the currently-active splash image file must be in the root directory and named "splash.bmp").
-* **SSTV:** Holds some Standard Images for the use in the SSTV app.
-* **WAV:** Holds sound files that are used in the SoundBoard app.
-* **WHIPCALC:** Holds information on the  Whip lengths that are used in the App calculation. Additional Whips can be added with their specific details.
+The **SD card** is an essential component of the **Portapack Mayhem** firmware, extending the capabilities of the device by providing additional storage for files, configurations, and user-generated data. While the Portapack itself contains built-in functionality, many features rely on an SD card to function optimally.  
 
-SD card contents can be viewed/edited using the File Manager application, or via USB from a computer using the "SD over USB" app, or the physical SD card can be removed from PortaPack and plugged into a computer.  Use caution when reinstalling the SD card into the PortaPack as it may fall into the device and require case disassembly to fetch it.
+## Key Uses of the SD Card
 
-NOTE:  The File Manager app currently has a memory limitation; an "out of memory" fault may occur with a large number of files in a single folder (more than about 80, depending on firmware version).
+- **Records** – Custom **IQ recordings** and pre-generated waveforms for replay attacks or signal analysis.  
+- **External Apps** – Applications stored in the `APPS` directory of the SD card.  
+- **Configuration Files** – User preferences, profiles, and settings that persist across sessions.  
+- **Firmware Updates** – Bootloader and firmware upgrade files stored and loaded from the SD card.  
+- **Captured Data** – Logs, frequency sweeps, and captured transmissions saved for later analysis.  
+
+## File System & Organization
+
+- The SD card should be formatted in **FAT32** or **exFAT**.  
+- Specific folders and naming conventions are required for certain features.  
+- Maintaining a well-structured file hierarchy ensures seamless operation.  
+- Proper management of SD card content unlocks the full potential of the Portapack Mayhem firmware, enabling advanced signal processing, automation, and enhanced usability in the field.  
+- The SD card provides a flexible storage resource that can be tailored to the user's needs.  
+
+# Downloading and Installing SD Card Files for Portapack Mayhem
+
+To fully utilize the Portapack Mayhem firmware, you need to prepare your SD card with the necessary files. This guide explains where to download the required content and how to install it properly.
+
+The standard SD card image is provided as part of the firmware download in the assets list of [each release](https://github.com/portapack-mayhem/mayhem-firmware/releases).  
+
+## Procedure
+
+1. Navigate to the [releases page](https://github.com/portapack-mayhem/mayhem-firmware/releases).  
+2. Select the version you want (nightly or stable).  
+3. Under assets, find the two files ending with `...COPY_TO_SDCARD.zip` and `...COPY_TO_SDCARD-no-world-map.zip`.  
+4. Download the appropriate file:
+   - If you have already installed the SD card content once, you do not need the larger version containing the ADS-B world map.  
+5. Extract the contents of the ZIP **to the root of the SD card**.  
+
+The data structure **at the root of your SD card** must match the following example:
+
+![image](https://github.com/user-attachments/assets/fa5a79b5-6083-42a5-8ad2-7ab1ebd8d515)
+
+> [!IMPORTANT]  
+> The ZIP file **must** be extracted.  
+
+> [!IMPORTANT]  
+> The directories shown in the screenshot **must be at the root of your SD card**.  
+
+# SD Card Details
+
+## SD Card Contents
+
+The following folders on the SD card store various app-specific data. Some of these folders are included in the SD card image, while others may be created later by the firmware or the user:
+
+- **ADSB** – Contains databases for airlines and ICAO. The world map is also stored here. See the documentation for generating a custom map.  
+- **AIS** – Stores the AIS database.  
+- **APPS** – Stores external applications (`.ppma` files) offloaded from the firmware flash ROM.  
+- **APRS** – Logs from the APRS-RX app.  
+- **AUDIO** – WAV audio recordings from the Audio app.  
+- **BLERX** – Logs from the BLE-RX app.  
+- **BLETX** – Files for the BLE-TX app.  
+- **CAPTURES** – IQ capture files (`.C16`, `.C8`, and metadata `.TXT`) from the Capture app.  
+- **DEBUG** – Various debugging logs.  
+- **FIRMWARE** – Contains `.bin` files used to update the PortaPack firmware.  
+- **FREQMAN** – Stores frequency database files for loading in various apps. Some apps (e.g., AIS, TPMS) have fixed frequency ranges, requiring manual `.ini` file modifications.  
+- **GPS** – Stores information for generating GPS simulation files.  
+- **LOGS** – Logs for apps such as ADS-B, POCSAG, and ERT.  
+- **LOOKINGGLASS** – Holds a text file defining scan ranges and descriptions for the LOOKINGGLASS app. Frequency ranges must be at least 240 MHz wide and start from 10 MHz.  
+- **PLAYLIST** – Stores `.PPL` playlist files for the Replay app.  
+- **REMOTES** – Stores `.REM` files for the Remote and TouchTune apps.  
+- **SAMPLES** – Contains example settings for the OOK TX app.  
+- **SCREENSHOTS** – Stores `.SCR` screenshot files.  
+- **SETTINGS** – Stores application settings (`.ini` files). If an app malfunctions, deleting its settings file resets it. A blacklist file for disabling apps may also be stored here.  
+- **SPECTRUM** – Stores `.BMP` images for the Spectrum Painter app.  
+- **SPLASH** – Stores custom splash screen `.BMP` files (active splash screens must be in the root directory as `splash.bmp`).  
+- **SSTV** – Contains standard images for the SSTV app.  
+- **WAV** – Stores sound files for the SoundBoard app.  
+- **WHIPCALC** – Stores whip length calculation data. Additional whips can be added with specific details.  
+
+SD card contents can be managed using the File Manager application, the "SD over USB" app, or by removing the SD card and accessing it via a computer. 
+
+> [!WARNING] 
+> Improper reinsertion may cause the SD card to fall into the device, requiring disassembly to retrieve it.  
+
+## Technical Details
+
+- Detailed technical specifications are available [here](https://github.com/portapack-mayhem/mayhem-firmware/wiki/SD-Card-(DEV)).  
+
+> [!WARNING]  
+> The File Manager app has a memory limitation: an "out of memory" error may occur if a folder contains too many files.
