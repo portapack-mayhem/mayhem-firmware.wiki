@@ -69,6 +69,9 @@ Get the latest files from the [![GitHub release (latest by date)](https://img.sh
 >  - Don't use unbranded SD card.  
 > ![Screenshot_20240121_101958](https://github.com/portapack-mayhem/mayhem-firmware/assets/24917424/e14a2ef7-37bd-4a00-b19f-101235093e01)
 
+### Details about the SD card contents
+Please go and read the [SD card Content](https://github.com/portapack-mayhem/mayhem-firmware/wiki/SD-Card-Content) article.
+
 ## Using the hackrf.app website
 - You need to use a browser compatible with Web USB Serial
 - The update using the website is only updating the firmware and external apps on the sdcard. If you want/need a full sdcard content update, please follow first the [Update SDCARD files](#update-sdcard-files) article, then update using the website
