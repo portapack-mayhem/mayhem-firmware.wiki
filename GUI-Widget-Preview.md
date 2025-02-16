@@ -3,7 +3,7 @@
 
 # Introduction
 
-With this tool you can preview the widget easily without compiling.
+With this tool you can preview the widgets easily without compiling.
 
 The framework is mostly done, and only a few widgets are missing. If you are willing to implement the missing ones, you're welcome.
 
