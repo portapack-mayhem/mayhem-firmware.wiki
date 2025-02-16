@@ -108,6 +108,7 @@
     * [Pac-Man](Pac%E2%80%90Man)
     * [WardriveMap](WardriveMap) 
     * [Random password](Random-password)
+    * [Playlist Editor](Playlist-Editor)
   * [Settings](Settings)
     * [App Settings](Settings#app-settings)
     * [Audio](Settings#audio)
