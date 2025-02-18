@@ -1,15 +1,19 @@
-This is a work in progress
+![image](https://github.com/user-attachments/assets/5430e8c6-e3fd-49ad-8469-9d0a6fe3f211)
+![image](https://github.com/user-attachments/assets/31662aa3-99d7-442a-89a4-1453e33d92b1)
+![image](https://github.com/user-attachments/assets/8be23c38-156f-4d87-bd30-13f66c0b5e1e)
 
-![image](https://github.com/user-attachments/assets/fcba1990-f096-44b7-92e0-32be5e0a156c)![image](https://github.com/user-attachments/assets/0bb912bc-dc83-4ae7-a25a-9333b457aa05)
+# Introduction
 
-# Introduction
+That application allows you to create/modify playlists.
 
-That application allows you to modify playlists.
+# How to use
 
-# How to use
-
-- Open an existing playlist
-- Edit items 
-- Insert some new ones 
+- Open an existing playlist, or create a new playlist from scratch
+- Edit items and/or insert some new ones
 - Save playlist
 
+# Edit/Insert fields
+
+- Delay: use rotary encoder to adjust delay
+- Browse: select capture file to replay
+- Input Delay: set a custom delay using the keyboard instead of using the rotary encoder 
