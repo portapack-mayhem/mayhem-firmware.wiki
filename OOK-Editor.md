@@ -1,6 +1,8 @@
 # On-Off Keying Editor
 
-![image](https://github.com/user-attachments/assets/91354bb1-99a1-4756-840d-ac0fb503f317)
+![image](https://github.com/user-attachments/assets/b1cfb099-ef6e-456a-8456-c91df88e55a4)
+![image](https://github.com/user-attachments/assets/88715817-7f37-4cbe-b771-89873a61517c)
+![image](https://github.com/user-attachments/assets/9af89119-cf14-469c-8b00-e79e0bcd1dff)
 
 # Introduction
 
@@ -36,9 +38,15 @@ The application has the following cursors:
     - **Button Set:** The Set button will open a modal window so that you can insert your payload from the PP keyboard.
     - **Button Open File:** This button will allow to load the **OOKEditor** settings from a configuration file in extension **.OOK** from the SD of the PP.
     - **Save File:** It will allow you to save your configurations in a file.
-    - **Text Info:** display loaded/saved file name, status messages, errors
+    - **Bug Key:** quick OOK compositor with basic customizable patterns
     - **Waveform:** It will display the waveform of your OOK signal.
     - **Button Send:** Starts OOK signal transmission
+
+## Bug Key
+- **short step:** set the lower buttons number of repetitions 
+- **long step:** set the upper buttons number of repetitions
+- **Left column buttons with '.' :** add '0' as the number of '.'
+- **Right column buttons with '-' :** add '1' as the number of '-'
 
 ## Structure of .OOK configuration files 
 If you decide to either create your own configuration files or load some into the OOKEDitor application of the PP, you must comply with the following structure:
