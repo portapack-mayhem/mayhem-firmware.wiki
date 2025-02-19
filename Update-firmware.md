@@ -7,6 +7,11 @@
     * (Method1) Enter HackRF mode, flash with hackrf_spiflash
     * (Method2) Stay in Mayhem mode, use [hackrf.app](https://hackrf.app/) website 
     * (Method3) Copy firmware all in one tar package into SD card, and offline update with Flash Utility app in portapack 
+        * (Method3-1) Use the filename that ends with `.bin` => only update flash
+        * (Method3-2) Use the filename that ends with `.ppfw.tar` => update both flash and external SD card apps
+        * The `.bin` is useful when you need to make a first flash or a recovery flash because you lost mayhem. If possible, you always want to update using the `.ppfw.tar`
+
+
 
 ```
 citations:
