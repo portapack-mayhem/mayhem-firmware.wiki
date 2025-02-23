@@ -1,3 +1,9 @@
+# Important
+
+**This App Does not work**.While it is marked as beta the Receiver has a constant stream of random characters regardless of the frequency or Modem Setting. In the code it referes to the Settings used for LCR. This app need detailled study to determine why the relative simple App that has components in many other Apps does not work.
+
+## Context
+
 AFSK stands for **A**udio **F**requency-**S**hift **K**eying, and is a protocol for encoding digital information into audio for transmission over radio frequencies. Its use exists within many technologies, including in a few apps in the mayhem-firmware such as [APRS-RX](../APRS-RX).
 
 This app was (until now) poorly documented and has remained in _beta_ for a significant amount of time, relegating it to an external app to free up space in the core firmware. It is believed by most to not work at all, and some to not work as well as it should.
