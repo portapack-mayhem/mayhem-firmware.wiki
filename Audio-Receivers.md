@@ -10,7 +10,10 @@ The Audio App is the main way that signals can be heard and seen in detail. Thre
 * **WFFM:** The Wide FM Receiver is a Sub-Application of the Audio Receiver Application. Its purpose is to Demodulate and Record RF Signals modulated using the Frequency Modulation scheme. It can demodulate mono and stereo Wide FM signals of 200KHz bandwidth. Such signals are commonly used for VHF FM Broadcast services.
 
 * **AMFM:** Wefax (HF Weather Fax demodulation) . It demodulates the weather fax maps , and  sends the demodulated  low scan map  APT signal to the speaker (just for our audio tuning reference ) and it can be RECORD into audio.wav contents file with our portapack-mayhem . (SR =12KHZ, audio mono track). The signal is broadcasted in USB mode , but the fax map , is transmitted as low scan data (white / black dot pixel ) , inside audio baseband spectrum , through a sub-carrier audio tone , modulated in FM with the low scan APT map signal .
-Hackrf has poor sensitivity to receive directly those HF Wefax signals, (mainly broadcasted in HF : 3 Mhz to 16 Mhz)
+(Audio Baseband with fsc (1900Hz) FM mod +-400Hz ; Shift  White pixel  +400 Hz = 2.300 Hz , Shift  Black pixel -400 Hz  = 1.500 Hz) 
+
+
+Hackrf has poor sensitivity to receive directly those HF Wefax signals, (mainly broadcasted in HF band : 3 Mhz to 16 Mhz)
 Normally we should better add a front up-converter with better HF pre-amplifiers and a reasonable small HF antenna.
 WEFAX's format is a derivative of the [Automatic Picture Transmission (APT)](https://www.sigidwiki.com/wiki/Automatic_Picture_Transmission_(APT)) originally developed for transmission from the polar satellites of the USA.
 WEFAX has 60, 90, 100, 120, 180 and 240 LPM (Lines per minute) speeds, and two IOC (Index of Cooperation) modes, IOC 576 and IOC 288. Most weather forecasts are sent in IOC 576. Our initial target would be , WEFAX-IOC576 standard. https://www.sigidwiki.com/wiki/WEFAX
