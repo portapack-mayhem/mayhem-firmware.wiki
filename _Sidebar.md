@@ -66,6 +66,8 @@
     * [Weather/SubGhzD](Weather-SubGhzD)
     * [Fox-Hunt](Fox-Hunt)
     * [ProtoView](ProtoView)
+    * [Random password](Random-password)
+
   * [Transmitters](Transmitters)
     * [ADS-B(S)](ADS-B(S))
     * [APRS](APRS-TX)
@@ -107,7 +109,6 @@
     * [Wipe SD card](Wipe-SD-Card)  
     * [Pac-Man](Pac%E2%80%90Man)
     * [WardriveMap](WardriveMap) 
-    * [Random password](Random-password)
     * [Playlist Editor](Playlist-Editor)
   * [Settings](Settings)
     * [App Settings](Settings#app-settings)
