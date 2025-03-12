@@ -7,7 +7,7 @@ The Audio App is the main way that signals can be heard and seen in detail. Thre
 
 * **NFM:** The Narrow Band Frequency Modulation decoding ITU Classification: FM3
 
-* **WFFM:** The Wide FM Receiver is a Sub-Application of the Audio Receiver Application. Its purpose is to Demodulate and Record RF Signals modulated using the Frequency Modulation scheme. It can demodulate mono and stereo Wide FM signals of 200KHz bandwidth. Such signals are commonly used for VHF FM Broadcast services.
+* **WFM:** The Wide FM Receiver is a Sub-Application of the Audio Receiver Application. Its purpose is to Demodulate and Record RF Signals modulated using the Frequency Modulation scheme. It can demodulate mono and stereo Wide FM signals of 200KHz bandwidth. Such signals are commonly used for VHF FM Broadcast services.
 
 * **AMFM:** We are combining in that demodulation , two consecutive demodulations. First RF USB audio baseband demodulation , and later demodulating the FM subcarrier audio baseband  tones.That modulation , it is commonly used in Wefax (HF Weather Fax transmissions) . It demodulates APT signal of the HF weather fax maps.  , and  sends the demodulated  low scan map  APT signal in parallel to the speaker (just for our audio tuning reference ) and it can be also  RECORDED to the SD card , through audio.wav file (SR =12KHZ, audio mono track). 
 Inside audio baseband spectrum , there is a sub-carrier audio tone , modulated in FM with the low scan APT image map signal .
