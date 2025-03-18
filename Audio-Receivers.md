@@ -53,7 +53,8 @@ For a correct demodulation ,currently  we need to tune that published frequency 
 Here in that Audio App we can tune , and RECORD the APT signal ,mainly to check signal strenght , and for investigation and debugging .
 But soon , we will have also another external receiver Wefax App , that combines both things : (that demodulate  and display  map to the LCD or records it into bmp file.) 
 
-     ![image](https://github.com/user-attachments/assets/3b76e009-d64f-495f-8976-1858502248ec)
+      
+         ![image](https://github.com/user-attachments/assets/de140ed5-bbc9-4aa4-b775-4e7cae36ead0)
          ![image](https://github.com/user-attachments/assets/58acad5c-5abe-4b2b-858f-eb8aed06a228)
 
 
