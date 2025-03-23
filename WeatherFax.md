@@ -16,9 +16,14 @@ It demodulates APT signal of the HF weather fax maps. , and sends the demodulate
 Hackrf has poor sensitivity to receive directly those HF Wefax signals, (mainly broadcasted in HF band : 3 Mhz to 16 Mhz) Normally we should better add a front up-converter with better HF pre-amplifiers and a reasonable small HF antenna. WEFAX's format is a derivative of the [Automatic Picture Transmission (APT)] originally developed for transmission from the polar satellites of the USA. WEFAX has 60, 90, 100, 120, 180 and 240 LPM (Lines per minute) speeds, and two IOC (Index of Cooperation) modes, IOC 576 and IOC 288. Most weather forecasts are sent in IOC 576. Our initial target would be , WEFAX-IOC576 standard.
 
 
-You can tune , inputting directly the Wefax broadcast frequency Station or pressing LOAD WeatherFax pre-setting stations , in the (tune menu). The application is in continuous display mode (trying to plot 2 lines / sec - if you select 120 lpm IOC 576 -the most common-) , and once you input the correct station frequency , you need to adjust the gain reception to the best point (through LNA :0/1, AMP , VGA) , to  not saturate and not get too weak signal. If you don't amplify enough  it could be darker image, or if you amplify too much, there could be much more whites. So it needs some tweaking too. Looking the screen and hearing the sound you should be able to find a good compromise tuning reception. In good setting conditions , you will start to recognise some part of the map in the screen , 
+You can tune , inputting directly the Wefax broadcast frequency Station or pressing LOAD WeatherFax pre-setting stations , in the (tune menu). 
 
-![image](https://github.com/user-attachments/assets/50c2ebf6-8621-4b10-9698-806720f65ef3)
+![image](https://github.com/user-attachments/assets/42b7e157-0d0b-4d95-abd2-6108f98cc365)
+
+
+
+The application is in continuous display mode (trying to plot 2 lines / sec - if you select 120 lpm IOC 576 -the most common-) , and once you input the correct station frequency , you need to adjust the gain reception to the best point (through LNA :0/1, AMP , VGA) , to  not saturate and not get too weak signal. If you don't amplify enough  it could be darker image, or if you amplify too much, there could be much more whites. So it needs some tweaking too. Looking the screen and hearing the sound you should be able to find a good compromise tuning reception. In good setting conditions , you will start to recognise some part of the map in the screen , 
+
 
 Once you adjust the best gain levels, you can press START ,and it will record into SD/BMP , related decoded maps , in high resolution.
 ![image](https://github.com/user-attachments/assets/8d2fa901-5095-4aca-8b81-af5483d5d3bf)
