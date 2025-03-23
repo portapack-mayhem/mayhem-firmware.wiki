@@ -1,3 +1,11 @@
-
+![image](https://github.com/user-attachments/assets/1badef4b-c458-4bab-b98e-9545270bf556)
+![image](https://github.com/user-attachments/assets/04d9403f-e3be-4d52-8bc6-c34cf15970a9)
 
 # Introduction
+
+Very simple Doom game, but it's already hard for our tiny device :-)
+
+# Controls
+- 'select' to start the game
+- arrow keys to move
+- 'select' to shoot
