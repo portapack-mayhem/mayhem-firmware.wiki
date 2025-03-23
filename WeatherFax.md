@@ -22,8 +22,9 @@ You can tune , inputting directly the Wefax broadcast frequency Station or press
 
 
 
-The application is in continuous display mode (trying to plot 2 lines / sec - if you select 120 lpm IOC 576 -the most common-) , and once you input the correct station frequency , you need to adjust the gain reception to the best point (through LNA :0/1, AMP , VGA) , to  not saturate and not get too weak signal. If you don't amplify enough  it could be darker image, or if you amplify too much, there could be much more whites. So it needs some tweaking too. Looking the screen and hearing the sound you should be able to find a good compromise tuning reception. In good setting conditions , you will start to recognise some part of the map in the screen , 
+The application is in continuous display mode (trying to plot 2 lines / sec - if you select 120 lpm IOC 576 -the most common-) , and once you input the correct station frequency , you need to adjust the gain reception to the best point (through LNA :0/1, AMP , VGA) , to  not saturate and not get too weak signal. If you don't amplify enough  it could be darker image, or if you amplify too much, there could be much more whites. So it needs some tweaking too. Looking the screen and hearing the sound you should be able to find a good compromise tuning reception. In good setting conditions , you will start to recognise some part of the map in the screen , (like this below one)
 
+![image](https://github.com/user-attachments/assets/8b3806c1-5979-4948-ac80-bc98b24815b3)
 
 Once you adjust the best gain levels, you can press START ,and it will record into SD/BMP , related decoded maps , in high resolution.
 ![image](https://github.com/user-attachments/assets/8d2fa901-5095-4aca-8b81-af5483d5d3bf)
