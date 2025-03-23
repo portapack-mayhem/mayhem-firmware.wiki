@@ -9,7 +9,10 @@
 
 - First get into Audio or Capture app and tune to the desired frequency
 - Get back into CVS Spam
-- Select one of the desired sounds, click on it to start playing it. Click on it to play it
+- Select one of the desired sounds, click on it to start playing it. 
+
+or
+
 - Click on chaos to continuously play random ones. Click on stop to stop
 
 # Known limitations
