@@ -1,6 +1,7 @@
 ![image](https://github.com/user-attachments/assets/53b41443-fe95-45c7-bea3-371268e618a1)
+![image](https://github.com/user-attachments/assets/729b6f5d-95c9-450c-a9bd-815bdec32547)
 
-# Introduction
+# Introduction
 
 Breakout game
 
