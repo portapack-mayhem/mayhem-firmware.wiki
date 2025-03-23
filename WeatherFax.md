@@ -18,10 +18,7 @@ Hackrf has poor sensitivity to receive directly those HF Wefax signals, (mainly 
 
 You can tune , inputting directly the Wefax broadcast frequency Station or pressing LOAD WeatherFax pre-setting stations , in the (tune menu). The application is in continuous display mode (trying to plot 2 lines / sec - if you select 120 lpm IOC 576 -the most common-) , and once you input the correct station frequency , you need to adjust the gain reception to the best point (through LNA :0/1, AMP , VGA) , to  not saturate and not get too weak signal. If you don't amplify enough  it could be darker image, or if you amplify too much, there could be much more whites. So it needs some tweaking too. Looking the screen and hearing the sound you should be able to find a good compromise tuning reception. In good setting conditions , you will start to recognise some part of the map in the screen , 
 
-![image](https://github.com/user-attachments/assets/f252f666-9ad5-46c4-a157-95064ed6c67a)
-
-![image](https://github.com/user-attachments/assets/515fbec2-742c-45c4-9bfb-54a97b4e084b)
-
+![image](https://github.com/user-attachments/assets/50c2ebf6-8621-4b10-9698-806720f65ef3)
 
 Once you adjust the best gain levels, you can press START ,and it will record into SD/BMP , related decoded maps , in high resolution.
 ![image](https://github.com/user-attachments/assets/8d2fa901-5095-4aca-8b81-af5483d5d3bf)
