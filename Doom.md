@@ -5,7 +5,7 @@
 
 Very simple Doom game, but it's already hard for our tiny device :-)
 
-# Controls
+# Controls
 - 'select' to start the game
 - arrow keys to move
 - 'select' to shoot
