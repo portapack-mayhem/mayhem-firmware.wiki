@@ -149,6 +149,7 @@
     * [Pac-Man](Pac%E2%80%90Man)
     * [Snake](Snake)
     * [Tetris](Tetris)   
+    * [Doom](Doom)   
   * [Debug](Debug)
     * [Audio Test](Debug#audio-test)
     * [Buttons Test](Debug#buttons-test)
