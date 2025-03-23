@@ -5,7 +5,7 @@ Here is the list of current Wefax stations and its frequencies,and the exact GMT
 To save RF spectrum , and optimize the range , all those broadcasting are transmitting in USB .
 Some example of the spectrum frequencies are the following ones , 
 
-![image](https://github.com/user-attachments/assets/db512eea-c1e6-4b0a-8c55-5db5b0885464)
+![image](https://github.com/user-attachments/assets/a47935e7-c08c-4d05-9137-a006764b894d)
 
 For better usability , we are internally applying that tune-offset . Therefore you just need to tune the official published WeatherFax frequency transmitter. (3.855 Khz in that example)  
 
