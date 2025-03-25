@@ -33,10 +33,10 @@ The application is in continuous display mode (trying to plot 2 lines / sec - if
 
 ![image](https://github.com/user-attachments/assets/8b3806c1-5979-4948-ac80-bc98b24815b3)
 
-If needed , you can also check the signal using the other Audio App , AMFM mode ,and you can confirm ,  
-* that the frequency is the correct one (well tuned when top FM +deviation -white map pixels-  is aligned to the border of the yellow mark) 
-* and the waterfall signal has also some -deviation -black map pixels- left peaks .
-* that you have adjusted the best gain .  
+If needed , you can also check the signal using the other Audio App , AMFM mode in ZOOM x2 (for better view)  ,and you can confirm ,  
+* that the frequency is the correct one (well tuned when top FM +deviation -white map pixels-  are aligned to the border of the yellow mark) 
+* and the waterfall signal has also some -deviation -black map pixels- left peaks (as in the below picture)  .
+* that you can confirm , that you have adjusted the best overall gain (LNA_AMP / GAIN / VGA)  .  
 
 ![image](https://github.com/user-attachments/assets/9b8402fe-e9a9-44d8-9b07-187d7fa13485)
 (once confirmed you can come back to the Wefax App)
