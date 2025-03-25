@@ -41,11 +41,8 @@ If needed , you can also check the signal using the other Audio App , AMFM mode 
 ![image](https://github.com/user-attachments/assets/fd578f6f-79cc-4b51-87f2-0f2ac4c78e66)
 
 
-(once confirmed you can come back to the Wefax App)
 
-
-
-Once you adjust the best gain levels, you can press START ,and it will record into SD/BMP , related decoded maps , in high resolution.
+Once you confirmed all those above points from Audio App or directly from the Wefax App (optimizing the gain levels for best LCD screen map decoding.  you can press START from the Wefax App ,and it will record into SD/BMP , related decoded maps , in high resolution.
 ![image](https://github.com/user-attachments/assets/8d2fa901-5095-4aca-8b81-af5483d5d3bf)
 
 
