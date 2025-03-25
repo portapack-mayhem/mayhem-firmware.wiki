@@ -1,3 +1,5 @@
+# Workflow
+
 - create a new subdir with your app name in firmware/applications/external, like firmware/applications/new_external_app
 - create your empty hpp and cpp basic structure. It must contain a main.cpp and at least two other files, example:
 
@@ -213,3 +215,11 @@ external/new_external_app/new_external_app.cpp
 ```new_external_app```
 - done, you can now build the firmware and your new external app will be built along with it
 - flash the ppfw via the hackrf.app website or copy it to the sdcard and use the on device flasher
+
+# Online example
+
+User aquilestraigo who contributed the OOK Editor app also made a nice page on his adventure creating an external app.
+
+You can check it here: https://blog.hawktesters.com/rookremote-on-off-keying-for-to-portapack-hackrf/
+
+It's pretty explanatory, and you will maybe find there some explanations you missed here.
