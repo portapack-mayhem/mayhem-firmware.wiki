@@ -193,7 +193,8 @@
 * Software Dev Guides
   * [Code contribution rules](Code-contribution-rules)
   * [Create a Simple App](Create-a-simple-app)
-  * [Building External Apps](Building-external-apps)
+  * [Create a Simple External App](Create-a-simple-external-app)
+  * [External Apps informations](external-apps-informations)
   * [Widgets](Widgets)
   * [SD Card](SD-Card-(DEV))
   * [Access Radio Hardware](Access-Radio-Hardware)
