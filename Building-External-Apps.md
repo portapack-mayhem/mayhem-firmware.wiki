@@ -240,7 +240,7 @@ external/debug_pmem/new_external_app.cpp
 ```
 - in external.cmake, add a line with your app name in the EXTAPPLIST block, example:
 
-``ǹew_external_app```
+```new_external_app```
 - done, you can now build the firmware and your new external app will be built along with it
 - flash the ppfw via the hackrf.app website or copy it to the sdcard and use the on device flasher
 
