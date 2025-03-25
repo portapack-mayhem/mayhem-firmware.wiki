@@ -13,12 +13,14 @@ Some example of the spectrum frequencies are the following ones ,
 
 For better usability , we are internally applying that tune-offset . Therefore you just need to tune the official published WeatherFax frequency transmitter. (3.855 Khz in that example)  
 
-That Wefax App is combining two consecutive demodulations. First RF USB audio baseband demodulation , and later demodulating the FM subcarrier audio baseband tones. (Audio Baseband with f_subcarrier fsc (1900Hz) FSK mod +-400Hz ; Shift White pixel +400 Hz = 2.300 Hz , Shift Black pixel -400 Hz = 1.500 Hz).  That analogue AM-FM modulation , it is commonly used in Wefax (HF Weather Fax transmissions) . 
+That Wefax App is combining two consecutive demodulations. First RF USB audio baseband demodulation , and later demodulating the FM subcarrier audio baseband tones. (Audio Baseband with f_subcarrier fsc (1900Hz) FSK mod +-400Hz ; Shift White pixel +400 Hz = 2.300 Hz , Shift Black pixel -400 Hz = 1.500 Hz).  
+
+That analogue AM-FM modulation , it is commonly used in Wefax (HF Weather Fax transmissions) . 
 It demodulates APT signal of the HF weather fax maps. , and sends the demodulated low scan map APT signal in parallel to the speaker (just for our audio tuning reference ) and to the LCD display in low resolution. And it allows to the user , been able to RECORD (with START / STOP)  that map in full resolution to the SD/BMP folder.
   
 # Usage
 
-Hackrf has poor sensitivity to receive directly those HF Wefax signals, (mainly broadcasted in HF band : 3 Mhz to 16 Mhz) Normally we should better add a front up-converter with better HF pre-amplifiers and a reasonable small HF antenna. WEFAX's format is a derivative of the [Automatic Picture Transmission (APT)] originally developed for transmission from the polar satellites of the USA. WEFAX has 60, 90, 100, 120, 180 and 240 LPM (Lines per minute) speeds, and two IOC (Index of Cooperation) modes, IOC 576 and IOC 288. Most weather forecasts are sent in IOC 576. Our initial target would be , WEFAX-IOC576 standard.
+Hackrf has poor sensitivity to receive directly those HF Wefax signals, (mainly broadcasted in HF band : 3 Mhz to 16 Mhz) Normally we should better add a front up-converter with better HF pre-amplifiers and a reasonable small HF antenna. WEFAX's format is a derivative of the [Automatic Picture Transmission (APT)] originally developed for transmission from the polar satellites of the USA. WEFAX has 60, 90, 100, 120, 180 and 240 LPM (Lines per minute) speeds, and two IOC (Index of Cooperation) modes, IOC 576 (1200 line maps)  and IOC 288 (600 line maps). Most weather forecasts are sent in IOC 576, 120 lpm (make sure to select those 120 lpm . Our initial target would be , WEFAX-IOC576 standard.
 
 
 You can tune , inputting directly the Wefax broadcast frequency Station or pressing LOAD WeatherFax pre-setting stations , in the (tune menu). 
@@ -30,6 +32,16 @@ You can tune , inputting directly the Wefax broadcast frequency Station or press
 The application is in continuous display mode (trying to plot 2 lines / sec - if you select 120 lpm IOC 576 -the most common-) , and once you input the correct station frequency , you need to adjust the gain reception to the best point (through LNA :0/1, AMP , VGA) , to  not saturate and not get too weak signal. If you don't amplify enough  it could be darker image, or if you amplify too much, there could be much more whites. So it needs some tweaking too. Looking the screen and hearing the sound you should be able to find a good compromise tuning reception. In good setting conditions , you will start to recognise some part of the map in the screen , (like this below one)
 
 ![image](https://github.com/user-attachments/assets/8b3806c1-5979-4948-ac80-bc98b24815b3)
+
+If needed , you can also check the signal using the other Audio App , AMFM mode ,and you can confirm ,  
+* that the frequency is the correct one (well tuned when top FM +deviation -white map pixels-  is aligned to the border of the yellow mark) 
+* and the waterfall signal has also some -deviation -black map pixels- left peaks .
+* that you have adjusted the best gain .  
+
+![image](https://github.com/user-attachments/assets/9b8402fe-e9a9-44d8-9b07-187d7fa13485)
+(once confirmed you can come back to the Wefax App)
+
+
 
 Once you adjust the best gain levels, you can press START ,and it will record into SD/BMP , related decoded maps , in high resolution.
 ![image](https://github.com/user-attachments/assets/8d2fa901-5095-4aca-8b81-af5483d5d3bf)
