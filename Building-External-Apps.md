@@ -27,7 +27,7 @@ To determine if a warning message such as that above is real or a false positive
 
 To determine if it's real or a false positive, edit this line of the external.ld file to change the LCR app's address to another range that is unused such as "org = 0xADFF0000" and rebuild firmware.  IF the address in the warning message changes to the new address range, then firmware really is trying to access code or data within that external app.  If the address in the warning message stays the same, then it's a false positive and can safely be ignored.  (Future updates to the python script will hopefully eliminate the bogus warnings.)
 
-## Workflow to add a new app
+# Workflow to add a new app
 - create a new subdir with your app name in firmware/applications/external, like firmware/applications/new_external_app
 - create your empty hpp and cpp basic structure. It must contain a main.cpp and at least two other files, example:
 
