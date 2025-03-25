@@ -122,7 +122,6 @@ class NewExternalAppView : public View {
     void focus() override;
 
     std::string title() const override { return "NEwExternalApp"; };
-    bool debug_dump_func();
 
    private:
     NavigationView& nav_;
@@ -194,19 +193,19 @@ void NewExternalAppView::focus() {
 ```ram_external_app_new_external_app (rwx) : org = 0xADDF0000, len = 32k"```
 - still in external.ld, add a new external bloc in SECTION. Example:
 
-.external_app_debug_pmem : ALIGN(4) SUBALIGN(4)
+.external_app_new_external_app : ALIGN(4) SUBALIGN(4)
 ```
 {
-  KEEP(*(.external_app.app_debug_pmem.application_information));
-  *(*ui*external_app*debug_pmem*);
-} > ram_external_app_debug_pmem
+  KEEP(*(.external_app.app_new_external_app.application_information));
+  *(*ui*external_app*new_external_app*);
+} > ram_external_app_new_external_app
 ```
 - in external.cmake, add a block to EXTCPPSRC with your source, example:
 
 ```
 # new_external_app
-external/debug_pmem/main.cpp
-external/debug_pmem/new_external_app.cpp
+external/new_external_app/main.cpp
+external/new_external_app/new_external_app.cpp
 ```
 - in external.cmake, add a line with your app name in the EXTAPPLIST block, example:
 
