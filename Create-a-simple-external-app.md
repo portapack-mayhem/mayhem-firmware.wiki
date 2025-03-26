@@ -188,7 +188,7 @@ void NewExternalAppView::focus() {
 ```
 - replace app_location_t in main.cpp by the place you want your app (RX, TX, DEBUG, UTILITIES, HOME)
 - don't forget adjust header guard, class name, external namespace according to your new app name
-- don't forget to adjust the /*.m4_app_tag = portapack::spi_flash::image_tag_none */ {0, 0, 0, 0}, line in main.cpp to use the needed baseband if ever. You can find the list in firmware/common/spi_image.hpp
+- don't forget to adjust the /*.m4_app_tag = portapack::spi_flash::image_tag_none */ {0, 0, 0, 0}, line in main.cpp to use the needed baseband if ever. You can find the list in firmware/common/spi_image.hpp. **If your app is using multiple basebands, you have to put here the biggest possibe one (usually NFM)**
 - change bitmap icon, copy the one you want from firmware/applications/bitmap.hpp 
 - if you used the example files, replace all occurrences of new_external_app by your new app name and NewExternalAppView by your new class name
 - edit external.ld and add a new address line in the first board, incrementing the address. Example:
