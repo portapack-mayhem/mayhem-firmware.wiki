@@ -6,15 +6,12 @@
 
 # Usage
 
-- First get into Audio or Capture app and tune to the desired frequency
-- Get back into Cart Lock Spam
 - Press Lock or Unlock or Stop
 
 # Known limitations
 
-- By default the app is using the last tuned frequency
+- Currently baseband (part of firmware) is changing to tone of the sound. May not work reliably until that is fixed.
 
 # :warning: WARNING :warning: 
 
 - App is producing sounds at maximum volume
-- App is enabling transmission to last tuned frequency
