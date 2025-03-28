@@ -3,7 +3,7 @@
 
 # Introduction
 
-- Breakout game lock/unlock app, by RocketGod (@rocketgod-git) https://betaskynet.com
+- Breakout game by RocketGod (@rocketgod-git) https://betaskynet.com
 
 # Controls
 
