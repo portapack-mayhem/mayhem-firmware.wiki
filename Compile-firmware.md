@@ -291,3 +291,94 @@ make clean && make
 ```
 
 For the first compile `make clean &&` is not necessary. But if the compilation stops of any reason, you need to use clean. If nothing is there, it won't hurt.
+
+
+# Compiling Mayhem Firmware on macOS
+
+Tested on macOS Sonnet (March 2025)
+
+## Install dependencies
+
+```bash
+# Install required packages via Homebrew
+brew update
+brew install git cmake python3 ninja dfu-util binutils hackrf lz4
+
+# Set up Python environment
+python3 -m venv ~/portapack_env
+source ~/portapack_env/bin/activate
+pip install pyyaml
+
+# Add binutils to your PATH
+echo 'export PATH="/opt/homebrew/opt/binutils/bin:$PATH"' >> ~/.zshrc
+source ~/.zshrc
+```
+
+## Download and install the ARM GCC toolchain
+
+```bash
+# Download the ARM GCC toolchain
+cd ~/Downloads
+curl -L -o gcc-arm-none-eabi-9-2019-q4-major-mac.tar.bz2 "https://developer.arm.com/-/media/Files/downloads/gnu-rm/9-2019-q4-major/gcc-arm-none-eabi-9-2019-q4-major-mac.tar.bz2"
+
+# Extract and install the toolchain
+tar -xjf gcc-arm-none-eabi-9-2019-q4-major-mac.tar.bz2
+sudo mkdir -p /usr/local/arm
+sudo mv gcc-arm-none-eabi-9-2019-q4-major /usr/local/arm/
+
+# Add the toolchain to your PATH
+echo 'export PATH="/usr/local/arm/gcc-arm-none-eabi-9-2019-q4-major/bin:$PATH"' >> ~/.zshrc
+source ~/.zshrc
+
+# Verify installation
+arm-none-eabi-gcc --version
+```
+
+## Clone the repository
+
+```bash
+# Create directory and clone the repository
+sudo mkdir -p /opt
+cd /opt
+sudo git clone --recurse-submodules https://github.com/portapack-mayhem/mayhem-firmware.git
+
+# Set ownership
+sudo chown -R $(whoami):staff /opt/mayhem-firmware
+```
+
+## Modify script for macOS compatibility
+
+You'll need to modify a Python script to work with macOS:
+
+```bash
+cd /opt/mayhem-firmware/firmware/tools
+cp make_spi_image.py make_spi_image.py.bak
+```
+
+Open `make_spi_image.py` in your text editor and locate line 134, which should contain:
+```python
+output = subprocess.check_output(['readelf', '-p', '.comment', elf_file])
+```
+
+Change it to:
+```python
+output = subprocess.check_output(['/opt/homebrew/opt/binutils/bin/greadelf', '-p', '.comment', elf_file])
+```
+
+## Build the firmware with Ninja
+
+```bash
+cd /opt/mayhem-firmware
+mkdir -p build
+cd build
+cmake -G Ninja ..
+ninja
+```
+
+## Flash the firmware to HackRF
+Note, https://hackrf.app WILL NOT WORK on macOS. You must flash manually. 
+
+## Troubleshooting
+
+- If you encounter "Apple could not verify..." warnings, go to System Preferences > Security & Privacy and click "Allow Anyway"
+- If you experience build errors, try using the regular make system with `cmake .. && make` instead of Ninja
