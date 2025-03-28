@@ -3,9 +3,11 @@
 
 # Introduction
 
+-Doom game by RocketGod (@rocketgod-git) https://betaskynet.com
 Very simple Doom game, but it's already hard for our tiny device :-)
 
 # Controls
 - 'select' to start the game
 - arrow keys to move
 - 'select' to shoot
+- Tap the top left corner of the screen to exit
