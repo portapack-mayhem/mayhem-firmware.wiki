@@ -1,4 +1,4 @@
-![image](https://github.com/user-attachments/assets/a55f36ad-1710-41f5-84a8-55409baca9ff)
+![cart-lock](https://github.com/user-attachments/assets/8023f40f-309c-4a1c-b52d-c2b4016f903f)
 
 # Introduction
 
