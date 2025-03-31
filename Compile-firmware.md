@@ -182,9 +182,9 @@ some compiling errors to check it's better to call it without '-j 8')
     sudo mkdir armbin
     sudo tar --strip=1 -xjvf gcc-arm-none-eabi.tar.bz2 -C armbin
 
-    Download an up to date version here if you want to try: https://developer.arm.com/downloads/-/arm-gnu-toolchain-downloads
-    The nightly build/release system is using version 9.2.1, known as 9-2019-q4-major, found here: https://developer.arm.com/downloads/-/gnu-rm
-    Don't forget to change the paths or filenames  accordingly 
+_Download an up to date version here if you want to try: https://developer.arm.com/downloads/-/arm-gnu-toolchain-downloads_
+_The nightly build/release system is using version 9.2.1, known as 9-2019-q4-major, found here: https://developer.arm.com/downloads/-/gnu-rm_
+_Don't forget to change the paths or filenames accordingly _
 
 ## 3. Link ARM compiler to your bash environment
 
@@ -278,7 +278,7 @@ git clone https://github.com/portapack-mayhem/mayhem-firmware/ --recurse-submodu
 ```
 
 Personal Note:
-> You could work at any place, for example `/opt`. The [FHS](https://en.wikipedia.org/wiki/Filesystem_Hierarchy_Standard) says `/usr/src` wold be the right place for source codes. But this would be in `/` and most systems I know got roundabout 20 to 50 GB for `/` and several 100 GB for `/home`, so I decide to work with git in /home.
+> You could work at any place, for example `/opt`. The [FHS](https://en.wikipedia.org/wiki/Filesystem_Hierarchy_Standard) says `/usr/src` would be the right place for source codes. But this would be in `/` and most systems I know got roundabout 20 to 50 GB for `/` and several 100 GB for `/home`, so I decide to work with git in /home.
 
 
 ## Build the firmware
