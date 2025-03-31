@@ -198,11 +198,11 @@ _Don't forget to change the paths or filenames accordingly _
 
 ## 5. Give permission for the portapack-mayhem directory to your user 
 
-    sudo chown -R my_user:my_usergroup /opt/portapack-mayhem
+    sudo chown -R my_user:my_usergroup /opt/mayhem-firmware
 
 ## 6. Create makefile through cmake and compile (it's important to call the PATH cmd in step 3 just before making the cmake)
     
-    cd /opt/portapack-mayhem
+    cd /opt/mayhem-firmware
     mkdir build
     cd build
     cmake ..
