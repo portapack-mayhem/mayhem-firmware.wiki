@@ -295,7 +295,7 @@ For the first compile `make clean &&` is not necessary. But if the compilation s
 
 # Compiling Mayhem Firmware on macOS
 
-Tested on macOS Sonnet (March 2025)
+Tested on macOS Sequoia (March 2025)
 
 ## Install dependencies
 
