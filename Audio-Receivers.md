@@ -54,10 +54,13 @@ For a correct demodulation ,currently  we need to tune that published frequency 
 
 Note : All AM modes (DSB 9K, DSB 6K, USB ,LSB, CW)  and AMFM mode has the option to expand x2 ,  the waterfall , selecting  ZOOM x1/ZOOM x2
 
+![image](https://github.com/user-attachments/assets/e4be5465-8aed-4367-a198-e390f67e9db5)
+
 Here in that Audio App we can tune , and RECORD the APT signal into file.wav ,mainly for investigation and check signal  levels (signal strenght , saturation , filters check ,  debugging). 
       
 ![image](https://github.com/user-attachments/assets/6fa91268-405c-46bd-9a7a-ed1dff001ef5)
 
+(as example , that weather map, was decoded directly from a weather fax tuned Broadcasting station ,  by the other Wefax Appp)
 ![image](https://github.com/user-attachments/assets/58acad5c-5abe-4b2b-858f-eb8aed06a228)
 
 
