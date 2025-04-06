@@ -60,7 +60,7 @@ Here in that Audio App we can tune , and RECORD the APT signal into file.wav ,ma
       
 ![image](https://github.com/user-attachments/assets/6fa91268-405c-46bd-9a7a-ed1dff001ef5)
 
-(as example , that weather map, was decoded directly from a weather fax tuned Broadcasting station ,  by the other Wefax Appp)
+(as example, that weather map, was decoded directly from a weather HF Broadcasting station,  by the other Wefax App)
 ![image](https://github.com/user-attachments/assets/58acad5c-5abe-4b2b-858f-eb8aed06a228)
 
 
