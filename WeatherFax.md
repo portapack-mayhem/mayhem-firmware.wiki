@@ -33,10 +33,10 @@ The application is in continuous display mode (trying to plot 2 lines / sec - if
 
 ![image](https://github.com/user-attachments/assets/8b3806c1-5979-4948-ac80-bc98b24815b3)
 
-If needed , you can also check the signal using the other Audio App , AMFM mode in ZOOM x2 (for better view)  ,and you can confirm ,  
+If needed , you can also check the waterfall signal Spectrum (and adjacent channels, interferences,...)  using the other Audio App , AMFM  mode in ZOOM x2 (for better view)  ,and you can confirm ,  
 * that the frequency is the correct one (well tuned when top FM +deviation (white map pixels) are aligned to the border of the right yellow mark) 
 * and the waterfall signal has also some -deviation (black map pixels) left peaks (as in the below picture)  .
-* that you can confirm , that you have adjusted the best overall gain (LNA_AMP / GAIN / VGA)  .  
+* that you can confirm , that you have adjusted the best overall gain (proper LNA_AMP / GAIN / VGA)  .  
 
 ![image](https://github.com/user-attachments/assets/fd578f6f-79cc-4b51-87f2-0f2ac4c78e66)
 
