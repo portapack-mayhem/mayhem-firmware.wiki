@@ -20,7 +20,7 @@ It demodulates APT signal of the HF weather fax maps. , and sends the demodulate
   
 # Usage
 
-Hackrf has poor sensitivity to receive directly those HF Wefax signals, (mainly broadcasted in HF band : 3 Mhz to 16 Mhz) Normally we should better add a front up-converter with better HF pre-amplifiers and a reasonable small HF antenna. WEFAX's format is a derivative of the [Automatic Picture Transmission (APT)] originally developed for transmission from the polar satellites of the USA. WEFAX has 60, 90, 100, 120, 180 and 240 LPM (Lines per minute) speeds, and two IOC (Index of Cooperation) modes, IOC 576 (1200 line maps)  and IOC 288 (600 line maps). Most weather forecasts are sent in IOC 576, 120 lpm (make sure to select those 120 lpm . Our initial target would be , WEFAX-IOC576 standard.
+Hackrf has poor sensitivity to receive directly those HF Wefax signals, (mainly broadcasted in HF band : 3 Mhz to 16 Mhz) Normally we should better add a front up-converter with better HF pre-amplifiers with pre-selector HF filters,  and a reasonable small HF antenna. WEFAX's format is a derivative of the [Automatic Picture Transmission (APT)] originally developed for transmission from the polar satellites of the USA. WEFAX has 60, 90, 100, 120, 180 and 240 LPM (Lines per minute) speeds, and two IOC (Index of Cooperation) modes, IOC 576 (1200 line maps)  and IOC 288 (600 line maps). Most weather forecasts are sent in IOC 576, 120 lpm (make sure to select those 120 lpm . Our initial target would be , WEFAX-IOC576 standard.
 
 
 You can tune , inputting directly the Wefax broadcast frequency Station or pressing LOAD WeatherFax pre-setting stations , in the (tune menu). 
