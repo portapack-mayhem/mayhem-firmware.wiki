@@ -9,12 +9,13 @@ The Audio App is the main way that signals can be heard and seen in detail. Thre
 
 * **WFM:** The Wide FM Receiver is a Sub-Application of the Audio Receiver Application. Its purpose is to Demodulate and Record RF Signals modulated using the Frequency Modulation scheme. It can demodulate mono and stereo Wide FM signals of 200KHz bandwidth. Such signals are commonly used for VHF FM Broadcast services.
 
-* **AMFM:** We are combining in that demodulation , two consecutive demodulations. First RF USB audio baseband demodulation , and later demodulating the FM subcarrier audio baseband  tones.That modulation , it is commonly used in Wefax (HF Weather Fax transmissions) . It demodulates APT signal of the HF weather fax maps.  , and  sends the demodulated  low scan map  APT signal in parallel to the speaker (just for our audio tuning reference ) and it can be also  RECORDED to the SD card , through audio.wav file (SR =12KHZ, audio mono track). 
+* **AMFM:** Here in that Audio App we can tune , and RECORD the APT signal into file.wav ,mainly for investigation and check signal  levels (signal strenght , saturation , filters check ,  debugging). But we have also another external receiver Wefax App (based on that AMFM one) , more convenient to the user, that combines both things : (that APT demodulation and the additional  display weather map to the LCD (in low resolution) able to record the received weather map into bmp file (in full resolution. -much better than the displayed in the screen) 
+We are combining in that demodulation , two consecutive demodulations. First RF USB audio baseband demodulation , and later demodulating the FM subcarrier audio baseband  tones.That modulation , it is commonly used in Wefax (HF Weather Fax transmissions) . It demodulates APT signal of the HF weather fax maps.  , and  sends the demodulated  low scan map  APT signal in parallel to the speaker (just for our audio tuning reference ) and it can be also  RECORDED to the SD card , through audio.wav file (SR =12KHZ, audio mono track). 
 Inside audio baseband spectrum , there is a sub-carrier audio tone , modulated in FM with the low scan APT image map signal .
 (Audio Baseband with f_subcarrier fsc (1900Hz)  FSK mod +-400Hz ; Shift  White pixel  +400 Hz = 2.300 Hz , Shift  Black pixel -400 Hz  = 1.500 Hz) 
 
 Hackrf has poor sensitivity to receive directly those HF Wefax signals, (mainly broadcasted in HF band : 3 Mhz to 16 Mhz)
-Normally we should better add a front up-converter with better HF pre-amplifiers and a reasonable small HF antenna.
+Normally we should better add a front up-converter with better HF pre-amplifiers, pre-selector HF filters and a reasonable good enough HF antenna.
 WEFAX's format is a derivative of the [Automatic Picture Transmission (APT)](https://www.sigidwiki.com/wiki/Automatic_Picture_Transmission_(APT)) originally developed for transmission from the polar satellites of the USA.
 WEFAX has 60, 90, 100, 120, 180 and 240 LPM (Lines per minute) speeds, and two IOC (Index of Cooperation) modes, IOC 576 and IOC 288. Most weather forecasts are sent in IOC 576 , 120 LPM . Our initial target is WEFAX-IOC576 standard. https://www.sigidwiki.com/wiki/WEFAX.
 Here you can see the actual Worldwide Weather fax HF Stations with his frequencies , and exact GMT map transmission time . 
@@ -53,7 +54,7 @@ For a correct demodulation ,currently  we need to tune that published frequency 
 
 Note : All AM modes (DSB 9K, DSB 6K, USB ,LSB, CW)  and AMFM mode has the option to expand x2 ,  the waterfall , selecting  ZOOM x1/ZOOM x2
 
-Here in that Audio App we can tune , and RECORD the APT signal into file.wav ,mainly for investigation and check signal  levels (signal strenght , saturation , filters check ,  debugging). But we have also another external receiver Wefax App (based on that AMFM one) , more convenient to the user, that combines both things : (that APT demodulation and the additional  display weather map to the LCD (in low resolution) able to record the received weather map into bmp file (in full resolution. -much better than the displayed in the screen) 
+Here in that Audio App we can tune , and RECORD the APT signal into file.wav ,mainly for investigation and check signal  levels (signal strenght , saturation , filters check ,  debugging). 
       
 ![image](https://github.com/user-attachments/assets/6fa91268-405c-46bd-9a7a-ed1dff001ef5)
 
