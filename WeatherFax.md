@@ -13,7 +13,7 @@ Some example of the spectrum frequencies are the following ones ,
 
 For better usability , we are internally applying that tune-offset . Therefore you just need to tune the official published WeatherFax frequency transmitter. (3.855 Khz in that example,  or 7.880 Khz , 8.040 Khz ,...)  
 
-That Wefax App is combining two consecutive demodulations. First RF USB audio baseband demodulation , and later demodulating the FM subcarrier audio baseband tones. (Audio Baseband with f_subcarrier fsc (1900Hz) FSK mod +-400Hz ; Shift White pixel +400 Hz = 2.300 Hz , Shift Black pixel -400 Hz = 1.500 Hz).  
+That Wefax App is combining two consecutive demodulations. First RF USB audio baseband demodulation , and later demodulating the FM subcarrier audio baseband tones. (Audio Baseband with centered  f_subcarrier fsc (1900Hz), and modulated in  FSK +-400Hz ; Shift White pixel +400 Hz = 2.300 Hz, and  Shift Black pixel -400 Hz = 1.500 Hz).  
 
 That analogue AM-FM modulation , it is commonly used in Wefax (HF Weather Fax transmissions) . 
 It demodulates APT signal of the HF weather fax maps. , and sends the demodulated low scan map APT signal in parallel to the speaker (just for our audio tuning reference ) and to the LCD display in low resolution. And it allows to the user , been able to RECORD (with START / STOP)  that map in full resolution to the SD/BMP folder.
