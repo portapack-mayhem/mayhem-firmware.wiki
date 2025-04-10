@@ -247,7 +247,7 @@ It might compile. From other projects, as Proxmark3 or Chameleon Ultra, we know 
 
 ```
 sudo mkdir /opt/build
-sudo chmod $USER:$(id -gn $USER) /opt/build
+sudo chown $USER:$(id -gn $USER) /opt/build
 cd /opt/build
 wget https://developer.arm.com/-/media/Files/downloads/gnu-rm/9-2019q4/gcc-arm-none-eabi-9-2019-q4-major-x86_64-linux.tar.bz2
 mkdir armbin
