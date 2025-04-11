@@ -1,6 +1,6 @@
 # Waterfalls color schemes
 
-You can change the waterfalls color scheme by going into WATERFALLS directory and select one of the file with the middle button.
+You can change the waterfalls color scheme by going through Utilities-->File Manager into WATERFALLS directory and select one of the file with the middle button.
 
 If you want to revert to the default scheme, apply the default.txt setting or delete waterfall.txt file at the root of the sdcard.
 
