@@ -1,6 +1,6 @@
 # Waterfalls color schemes
 
-You can change the waterfalls color scheme by going into WATERFALL directory and select one of the file with the middle button.
+You can change the waterfalls color scheme by going into WATERFALLS directory and select one of the file with the middle button.
 
 If you want to revert to the default scheme, apply the default.txt setting or delete waterfall.txt file at the root of the sdcard.
 
@@ -28,11 +28,11 @@ If you want to revert to the default scheme, apply the default.txt setting or de
 
 # Create your own
 
-- Add a new file in WATERFALL
+- Add a new file in WATERFALLS
 - Add colors lines (index,R,G,B)
 - all settings range from 0 to 255 (index included)
 - Generated colors are gradients between the set of 'index,R,G,B' lines
-- Support comments
+- Support comments with lines starting with '#'
 
 
 
