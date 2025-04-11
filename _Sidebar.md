@@ -168,7 +168,7 @@
     * [Touch Test](Debug#touch-test)
   * [HackRF Mode](HackRF)
   * [USB Serial Console](usb-serial-console)
-  * [Waterfall Colors](waterfall-color-schemes)
+  * [Waterfalls Colors](waterfalls-color-schemes)
 ## Developer Manual
   * [Compilation of the firmware](Compile-firmware)
      * [Compile on WSL with ninja](Compile-on-WSL-with-ninja)
