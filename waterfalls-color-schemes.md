@@ -26,7 +26,7 @@ If you want to revert to the default scheme, apply the default.txt setting or de
 
 ![image](https://github.com/user-attachments/assets/f8bcb92b-606e-4f6e-879a-cdc740707a82)
 
-# Create your own
+# Create your own
 
 - Add a new file in WATERFALLS
 - Add colors lines (index,R,G,B)
