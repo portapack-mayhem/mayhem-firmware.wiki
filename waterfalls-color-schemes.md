@@ -34,6 +34,6 @@ If you want to revert to the default scheme, apply the default.txt setting or de
 - Generated colors are gradients between the set of 'index,R,G,B' lines
 - Support comments with lines starting with '#'
 
-
+You can have a look at the files, particularly the default.txt which also contain the formatting informations mentioned here.
 
 
