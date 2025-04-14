@@ -52,6 +52,15 @@ The Key Items on the App that can be seen or selected with the cursor and change
     * **USB+FM:** It is usually  used to demodulate Wefax (HF Weather fax transmissions) , demodulating the signal in two steps,  first demodulating the tuned  RF signal in USB , extracting audio tones. And then demodulating again those FM modulated subcarrier audio tones,  to extract APT low scan weather fax map signal. (that signal can be recorded into audio.wav file ).
 For a correct demodulation ,currently  we need to tune that published frequency , (in our application , you do not need to apply any usual  - 1.900Khz offset . The -tuning offset ,  is already applied internally). So we have to just tune the  (published) Wefax Station frequency directly . 
 
+    * **Record button:** press to record a file
+
+    * **Marker Frequency** Just below REC Icon we have a marker Frequency field input (0 Hz) , that we can adjust from 0..48kHz range with the knob rotary encoder, with 200 Hz step jumps. It will move a short vertical red line pointer cursor across the Multiplex FM demodulated baseband  FFT spectrum graphic. It could be useful to see and confirm the exact frequency of those spectrum peaks, like the below picture , showing 19Khz pilot carrier tone from a usual Stereo FM Broadcasting.
+
+    * **Waveform display** if you get down the marker frequency and put focus on the wafeform display, you can disable it with a single click
+
+    * **Frequency shit** if you get down the Waveform display or just touch the screen, you'll enter in the frequency shift mode. A flashing red dot will indicate the next position. Use rotary encoder or click on the screen, and press enter to set the new frequency.
+
+
 Note : All AM modes (DSB 9K, DSB 6K, USB ,LSB, CW)  and AMFM mode has the option to expand x2 ,  the waterfall , selecting  ZOOM x1/ZOOM x2
 
 ![image](https://github.com/user-attachments/assets/e4be5465-8aed-4367-a198-e390f67e9db5)
@@ -71,8 +80,6 @@ Here in that Audio App we can tune , and RECORD the APT signal into file.wav ,ma
      * (2) 180k with sharp transition, for also commercial FM broadcast station, specially useful to improve demodulated S/N in around 6 to 8 dB‘s in weak signals . 
 
      * (3) 40k with also sharp transition, for supporting NOAA APT weather satellite reception in 137 MHz . (that filter is too narrow for WFM with 75khz delta deviation and can produce audio distortion in the demodulated sound). The Spectrum view is +/-100k with a marker That may be changed (though seem the incorrect value).
-
-     * Just below REC Icon we have a marker Frequency field input (0 Hz) , that we can adjust from 0..48kHz range with the knob rotary encoder, with 200 Hz step jumps. It will move a short vertical red line pointer cursor across the Multiplex FM demodulated baseband  FFT spectrum graphic. It could be useful to see and confirm the exact frequency of those spectrum peaks, like the below picture , showing 19Khz pilot carrier tone from a usual Stereo FM Broadcasting.
  
 > ![image](https://github.com/portapack-mayhem/mayhem-firmware/assets/86470699/88ef7389-d7c0-47a8-84ed-05d836879af5)
 
