@@ -15,8 +15,8 @@ It's important for everyone, be it contributors or reviewers, to have a clear co
 
 # AI code
 We love and welcome AI code, as long as:
-- It didn’t violate the TOS of the AI provider.
-- It’s not obviously similar with open source codes that has a not applicable license.
+- It didn’t violate the TOS of the AI provider and AI model.
+- It’s not obviously similar or same with open source codes that has a not applicable license with this project’s licenses.
 - You reviewed the code.
 - You understood the code.
 - You tested the code.
