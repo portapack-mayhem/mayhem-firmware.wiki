@@ -13,6 +13,14 @@ It's important for everyone, be it contributors or reviewers, to have a clear co
 * Fix your compilation warnings before making a pull request. ALL your warnings. It's making a terrible noise in the compilation log each time we accept PRs with warnings everywhere
 * Provide access to your sources via a public repository
 
+# AI code
+We love and welcome AI code, as long as:
+- It didn’t violate the TOS of the AI provider.
+- It’s not obviously similar with open source codes that has a not applicable license.
+- You reviewed the code.
+- You understood the code.
+- You tested the code.
+
 # A note on Pull Requests
 
 * PRs should be up to date with 'next'
