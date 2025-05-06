@@ -4,6 +4,7 @@
 ## SMA port
 - DO NOT swap the antenna while power is on.
 - If you use an antenna that has an exposed metal part, DO NOT touch the antenna with you hands/body (Static electricity can damage the LNA).
+- Do not transmit without an antenna.
 
 ## Monitoring range
 - You shouldn't receive near high power transmitters, even if it's not in the range that you are monitoring.
