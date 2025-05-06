@@ -3,7 +3,7 @@
 # Prevention
 ## SMA port
 - DO NOT swap the antenna while power is on.
-- If you use an antenna that has an exposed metal part, DO NOT touch the antenna with you hands/body (Static electricity can damage the LNA).
+- If you use an antenna that has an exposed metal part, DO NOT touch the antenna with you hands/body (Static electricity can damage the LNA, or it is possible that the spec change of it, like bouncing, while you touching it, could lead issues).
 - Do not transmit without an antenna.
 
 ## Monitoring range
