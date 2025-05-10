@@ -18,6 +18,9 @@ APT signal format : 120 lines / minute ,  sending two pictures at the same time 
 
 ![image](https://github.com/user-attachments/assets/c17d63f1-d898-4672-aedf-fe0bb4d1a45a)
 
+![image](https://github.com/user-attachments/assets/a5edc905-8d6c-465b-bd8c-09d2908dbe48)
+
+
 
 With our NOAA App, we need to tune any of the 3 x current  NOAA Satellite frequencies , and check at what exact time , the satellite will be visible in his orbital pass. (there are many programms and web links to check the pass to your local place ) . 
 
