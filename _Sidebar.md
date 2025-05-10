@@ -73,7 +73,7 @@
     * [TPMS Cars](TPMS-Cars)
     * [Weather/SubGhzD](Weather-SubGhzD)
     * [WeFax](WeatherFax)
-    * [[NOAA](https://github.com/portapack-mayhem/mayhem-firmware/wiki/NOAA)]
+    * [NOAA](https://github.com/portapack-mayhem/mayhem-firmware/wiki/NOAA)
 
 
   * [Transmitters](Transmitters)
