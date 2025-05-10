@@ -15,7 +15,7 @@ The analogue APT weather map transmission was invented in the 60's
 
 It has a resolución of  4 Kms/pixel.
  Mínimum , 2 passes / day 
- Continuos signal in the visual satellite range time. . (If you have a pass just above of you (zenit) , you can record a long pass, with many lines > 1200 lines with  max 15 min time aprox)
+ Continuos signal in the visual satellite range time. . (If you have a pass just above of your (zenith = visual satellite max. elevation = 90º) , you can record a long pass, till around 1800 lines with  max 15 min time aprox)
 
 ![image](https://github.com/user-attachments/assets/97116ed9-1b42-4773-96b1-9520216b60fc)
 
