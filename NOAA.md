@@ -41,7 +41,7 @@ APT signal format : 120 lines / minute ,  sending two pictures at the same time 
 
 # Usage
 
-Hackrf has not enough sensitivity to receive directly those NOAA APT maps with the stock rod antenna. To receive those signals , the best would be to use an  omnidirectional QFH 137 Mhz antenna band ,or a proper 137 Mhz  dipole + bandpass amplifier. 
+Hackrf, like the rest of SDR receivers,  have not enough sensitivity to receive directly those NOAA APT maps with the stock rod antenna. To receive those signals , the best would be to use an  omnidirectional QFH 137 Mhz antenna band ,or a proper 137 Mhz  dipole + bandpass amplifier. 
 
 You can tune , inputting directly any of the 3 x above current  NOAA Satellite frequencies ,and check at what exact time , the satellite will be visible in his orbital pass. (there are many programms and web links to check the pass to your local place ) . 
 Here you have,  some predict and tracking web links examples  : 
