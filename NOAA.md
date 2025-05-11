@@ -52,8 +52,10 @@ To check [NOAA 18](https://www.n2yo.com/satellite/?s=28654), real time tracking 
 
 To check [NOAA 19](https://www.n2yo.com/satellite/?s=33591), real time tracking position or next 10 day prediction passes to your location (based on your IP).
 
-You need to adjust proper LNA , RF GAIN , VGA till getting proper signal (not weak, not saturating) , and you can adjust the audio volume till recognizing the usual beep , beep sound indicating frame A, frame B every 0.25segs. Once the RF signal adjustment is done, you can press START button for starting to capture the decoded APT weather map , and press STOP when you lose the satellite signal .
-Then the .bmp image file will be created inside SD CARD , \BMP folder. 
+You need to adjust proper LNA , RF GAIN , VGA till getting proper signal (not weak, not saturating) , and you can adjust the audio volume till recognizing the usual beep , beep sound indicating frame A, frame B every 0.25 segs.Once you confirmed all those above points optimizing the gain levels for best LCD screen map decoding. you can press START it will record the map into SD/BMP folder ,in high resolution.
+
+![image](https://github.com/user-attachments/assets/c3f5ac4b-e1b7-49a7-8793-4c0a95d78905)
+
 
 Here some example of local test replay  decoded maps from that Mayhem NOAA Application , that we can record in .bmp image format  
 
