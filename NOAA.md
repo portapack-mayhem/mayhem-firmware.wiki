@@ -1,3 +1,5 @@
+![image](https://github.com/user-attachments/assets/9e6273a2-4b50-4deb-b073-4d70548f9c67)
+
 # Introduction
 That  Rx NOAA App, allows us to receive any of the 3 current operating NOAA weather satellites that are transmitting analogue [APT](https://en.wikipedia.org/wiki/Automatic_picture_transmission) maps in the 137 MHz band .
 Currently, they are using those frequencies, (but in future they may change them, then , better time to time, double check it ) 
