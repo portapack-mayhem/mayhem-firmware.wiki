@@ -14,7 +14,9 @@ The analogue APT weather map transmission was invented in the 60's
 
 It has a resolución of  4 Kms/pixel.
  Mínimum , 2 passes / day 
- Continuos signal in the visual satellite range time. . (If you have a pass just above of your (zenith = visual satellite max. elevation = 90º) , you can record a long pass, till around 1800 lines with  max 15 min time aprox)
+ Continuos signal in the visual satellite range time.
+
+The maximum pass duration for NOAA satellites, when receiving signals from them using ground equipment, can be around 10 to 15 minutes. This duration refers to the time the satellite is visible and within signal range at a given location, from its initial rise above the horizon to its descent below the horizon on the other side.  (If you have a pass just above of your (zenith = visual satellite max. elevation = 90º) , you can record the max.  long pass, till around 1800 lines with  max 15 min time aprox)
 
 ![image](https://github.com/user-attachments/assets/97116ed9-1b42-4773-96b1-9520216b60fc)
 
