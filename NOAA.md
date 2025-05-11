@@ -39,7 +39,7 @@ To check [NOAA 18](https://www.n2yo.com/satellite/?s=28654), real time tracking 
 
 To check [NOAA 19](https://www.n2yo.com/satellite/?s=33591), real time tracking position or next 10 day prediction passes to your location (based on your IP).
 
-Here some example of the decoded maps from that Mayhem NOAA Application , that we can record in .bmp image format  
+Here some example of local test replay  decoded maps from that Mayhem NOAA Application , that we can record in .bmp image format  
 
 ![image](https://github.com/user-attachments/assets/2eedb52f-791e-4525-9510-f7217bd51ebc)
 
