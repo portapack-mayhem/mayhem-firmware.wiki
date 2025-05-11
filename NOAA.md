@@ -31,13 +31,13 @@ APT signal format : 120 lines / minute ,  sending two pictures at the same time 
 ![image](https://github.com/user-attachments/assets/f6eb6af2-f00c-4814-b8c2-b18d2719d5d6)
 
 With our NOAA App, we need to tune any of the 3 x current  NOAA Satellite frequencies , and check at what exact time , the satellite will be visible in his orbital pass. (there are many programms and web links to check the pass to your local place ) . 
-Example, 
+Here you have,  some predict and tracking web links examples  : 
 
 To check [NOAA 15](https://www.n2yo.com/satellite/?s=25338), real time tracking position or next 10 day prediction passes to your location (based on your IP).
 
-To check [NOAA 18](https://www.n2yo.com/satellite/?s=28654), real time tracking position or next 10 day prediction passes to your location.
+To check [NOAA 18](https://www.n2yo.com/satellite/?s=28654), real time tracking position or next 10 day prediction passes to your location (based on your IP).
 
-To check [NOAA 19](https://www.n2yo.com/satellite/?s=33591), real time tracking position or next 10 day prediction passes to your location.
+To check [NOAA 19](https://www.n2yo.com/satellite/?s=33591), real time tracking position or next 10 day prediction passes to your location (based on your IP).
 
 Here some example of the decoded maps from that Mayhem NOAA Application , that we can record in .bmp image format  
 
