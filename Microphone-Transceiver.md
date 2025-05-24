@@ -84,9 +84,9 @@ We also added several new features :  a new check box (next to Roger beep)  to t
 
 ![image](https://github.com/portapack-mayhem/mayhem-firmware/assets/86470699/f5e0d4bd-b21e-492e-8660-fe7ce8b8f653)
 
-* **F:**  This field set the TX Frequency for the transmitter.	Use encoder dial to adjust by Step value (uses a default step value, or step value saved in SETTINGS\tx_mic.ini file if "Load App Settings" is enabled).  A long press of the Select button allows adjusting frequency digits individually.
+* **F:**  This field set the TX Frequency for the transmitter.(*1) Use rotary encoder dial to adjust by Step value (it uses a default step value, or the  step value saved in SETTINGS\tx_mic.ini file if "Load App Settings" is enabled). Also , be aware, that like in all other App's, it is available the the called tuning feature ,  by some users : "freq field trick" : a long press of the Select button when you are in the Frequency field , it will be highlight in blue color selected frequency digit ,it  allows adjusting frequency digits individually (you can move the cursor left/ right till selecting the frequency digit decimal  that you want to increase or decrease with the rotary encoder).
 
-* **F_RX:**  This field set the RX Frequency for the receiver.
+* **F_RX:**  This field set the RX Frequency for the receiver. (It also applies all previous (*1) ).
 
 * **TXBW:** This field sets the FM BandWidth of the transmission under normal conditions from 0-150 kHz. (In fact,in FM mode  it is the +/- FM deviation in Khz that we will apply to the modulator.). Recently , also in SSB mode (USB or LSB) , we allow to the user to set up audio baseband BW to be transmitted (2KHz, 3kHz). (sse annexed example spectrum) 
 
@@ -163,8 +163,6 @@ Once is marked , we have a common same frequency (F = F_TX) and therefore, to no
 > In LSB , lower -3khz single side band.
 
 > In DSB-SC , we can select to demodulate any of both SSB bands (LSB, USB). In DSB-SC mod type , both side bands has exactly the same modulated content, but sometimes we may have more particular interference signals in one side than the other.  
-
-* **F:** The RX frequency can be set in the usual way with text pad when selected
 
 * **SQ:**  This can be set between 0 and 99 typically 50 is threshold.
 
