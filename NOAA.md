@@ -54,7 +54,7 @@ To check [NOAA 15](https://www.n2yo.com/satellite/?s=25338), [NOAA 18](https://w
 
 You need to adjust proper LNA , RF GAIN , VGA till getting proper signal (not weak, not saturating) , and you can adjust the audio volume till recognizing the usual beep , beep sound indicating frame A, frame B every 0.25 segs.Once you confirmed all those above points optimizing the gain levels for best LCD screen map decoding. you can press START , and it will start to  record the map into SD/BMP folder ,in high resolution. Once you lose the satellite signal , you can press the STOP button , and you can check the recorded image into that SD/BMP folter . The file name will start by "noaa_year-month-date-time.bmp"
 
-![image](https://github.com/user-attachments/assets/1e53fcc7-3b40-4406-80e1-d77e47acbbcb)
+![image](https://github.com/user-attachments/assets/b1758def-6b6f-43fb-a317-2ac1bc928f54)
 
 
 ![image](https://github.com/user-attachments/assets/c3f5ac4b-e1b7-49a7-8793-4c0a95d78905)
