@@ -31,7 +31,7 @@ A file must be present, unless moving from the BLE RX app, in order to transmit 
 
 6. The **Switch to RX** button will send you to the BLE RX App. See BLE RX App for more information.
 
-7. Long presses individual values in the data packet will allow you to use the encoder, and keys, to change the value of the data in real time.
+7. Long pressing individual values in the data packet will allow you to use the encoder, and keys, to change the value of the data in real time.
 
 The progress bar will update, (in Loop Mode), to show how many of the current packets are left to be transmitted. This is also seen by the **Packets Left** indicator on screen.
 
