@@ -44,6 +44,16 @@ Check more details about the speaker (details and wiring) [here](Internal-speake
 
 This version includes a new knob, switches and other refined features, while keeping the compact size:
 
+Official case, made for injection molding. Can be 3D printed, but has very tight tolerances.
+
 [<img src="https://github.com/user-attachments/assets/12daecf6-d014-429b-b5c5-b12f9fd1f891" height=300/>](https://www.printables.com/model/1019145-official-hackrf-portapack-h4h4m-case)
+<br><br>
+Upgraded standard case with lower tolerances, more readable text, speaker holes, and a bunch of other minor upgrades.
+
+[<img src="https://media.printables.com/media/prints/ae13eead-a93a-4616-b8f1-d5dcb66fbf3c/images/10090666_42a64d26-4db3-4bc3-9d12-f5e6d71126a4_e05d5046-d1c4-42f3-b884-0e412a00d826/thumbs/inside/1920x1440/jpg/img_20250625_010747.webp" height=300/>](https://www.printables.com/model/1337429-upgraded-hackrf-portapack-h4h4m-case)<br><br>
+
+Upgraded case version powered by a 18650 Li-ion battery cell for longer battery life and easy battery replacement.
+
+[<img src="https://media.printables.com/media/prints/e76c71fb-0f5c-4eb6-b4cf-b48e729b988c/images/10090903_54e723c7-f6f6-4185-9145-2ba7151109c8_d0876fcd-1fbe-446b-98cb-2bb0b2e7c2d1/thumbs/inside/1280x960/jpg/img_20250625_014742.webp" height=300/>](https://www.printables.com/model/1337451-18650-power-hackrf-portapack-h4m-case)
 
 
