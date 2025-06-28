@@ -16,7 +16,7 @@ This is the main view which provides the user with incoming packet entries captu
 8. The **Export CSV** file allows the user to export the current list of packet entries into a csv style file. Upon resaving the file, the file will update the existing entries with new data, as well as append new entries to the existing file.
 9. The **Tx** button allows the user to switch to the BLE Tx app. See BLETX for more information.
 
-Note: The dBm displayed on the list of devices is an estimated receive power, relative to the Tx power of the device. Estimation takes into account the LNA/VGA/AMP when determining the dBm value.
+**Note:** The dBm displayed on the list of devices is an estimated receive power, relative to the Tx power of the device. Estimation takes into account the LNA/VGA/AMP when determining the dBm value.
 
 # Packet Detail Menu:
 
