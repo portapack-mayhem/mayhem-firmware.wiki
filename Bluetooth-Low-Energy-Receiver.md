@@ -6,7 +6,7 @@ This BLE app has several features which I will highlight in a brief overview.
 
 This is the main view which provides the user with incoming packet entries captured by the BLE Scanning.
 
-1. The BLE app upon entry will scan for **only** BLE advertisement packets, and report them on the screen. The **Channel** knob can be used to select which advertisement channel to listen on. There is an Auto feature which will switch channels randomly from Channel 37-39 every 100ms.
+1. The BLE app upon entry will scan for **only** BLE advertisement packets, and report them on the screen. The **Channel** knob can be used to select which advertisement channel to listen on. There is an Auto feature which will switch channels incrementally in 25ms steps.
 2. Once found the user can then select an individual MAC Address entry to pull up a more detailed view of most recently captured data packet from this MAC Address.
 3. The **Sort Knob** will sort the list of MAC indices by either Ascending MAC Address, device name, number of hits, dB, or by most recently updated entry.
 4. The **Filter** button allows the user to filter based on the hex data of each packet. It also allows for filtering based on the ASCII name of the device (if found). More on that below.
@@ -15,6 +15,8 @@ This is the main view which provides the user with incoming packet entries captu
 7. The **Clear** button allows the user to clear entries as they fill up the screen.
 8. The **Export CSV** file allows the user to export the current list of packet entries into a csv style file. Upon resaving the file, the file will update the existing entries with new data, as well as append new entries to the existing file.
 9. The **Tx** button allows the user to switch to the BLE Tx app. See BLETX for more information.
+
+Note: The dBm displayed on the list of devices is an estimated receive power, relative to the Tx power of the device. Estimation takes into account the LNA/VGA/AMP when determining the dBm value.
 
 # Packet Detail Menu:
 
