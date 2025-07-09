@@ -115,7 +115,7 @@
     * [Metronome](Metronome)
     * [Notepad](Notepad)
     * [Playlist Editor](Playlist-Editor)
-    * [Random password](Random-password)
+    * [Rand Pwd](Random-password)
     * [SD over USB](SD-Over-USB)
     * [Signal gen](Signal-Generator)
     * [Stopwatch](Stopwatch)
