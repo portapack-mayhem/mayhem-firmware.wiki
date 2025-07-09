@@ -1,3 +1,6 @@
+![Main View of ADS-B](https://i.ibb.co/ZN5vhN1/SCR-0005.png)
+
+# Introduction 
 With this app you can receive real-time ADS-B used for air traffic control.
 
 # Functionality
