@@ -12,7 +12,7 @@ You can check the currently supported protocols here: [baseband/fprotos](https:/
 - AMP: 0 OFF, 1 ON (beware of strong signals).
 - LNA: use rotary encoder to change Low Noise Amplification.
 - VGA: use rotary encoder to change Variable Gain Amplification.
-- Volume: [unfinished] 
+- Volume: If beep on packet is enabled in main page settings, then it's the volume at which they will be played. 
 - Clear: click to clear the displayed list.
 - Log: hit the checkbox to save the results in a log file.
 
