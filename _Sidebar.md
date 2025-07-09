@@ -59,6 +59,7 @@
     * [ERT Meter](ERT)
     * [FM Radio](FM-Radio)
     * [Fox-Hunt](Fox-Hunt)
+    * [gfxEQ](gfxEQ)
     * [Level](Level)
     * [Looking Glass](Looking-Glass)
     * [NOAA](https://github.com/portapack-mayhem/mayhem-firmware/wiki/NOAA)
