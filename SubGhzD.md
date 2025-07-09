@@ -2,7 +2,9 @@
 
 # Introduction
 
-The SubGhzD app is supposed to decode AM modulated common remotes signals
+The SubGhzD app is supposed to decode AM modulated common remotes signals.
+
+You can check the currently supported protocols here: [baseband/fprotos](https://github.com/portapack-mayhem/mayhem-firmware/tree/next/firmware/baseband/fprotos)
 
 # Controls
 
