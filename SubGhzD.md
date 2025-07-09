@@ -2,8 +2,7 @@
 
 # Introduction
 
-This is a little clone of the flipper zero subghzd application.
-IF it can decode anything on the frequency your are listening to, it will display it.
+The SubGhzD app is supposed to decode AM modulated common remotes signals
 
 # Controls
 
