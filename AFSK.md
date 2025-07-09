@@ -1,3 +1,5 @@
+![image](https://github.com/user-attachments/assets/90050229-4aab-4fa6-a69f-af23de4c52d6)
+
 # Important
 
 **This App Does not work**.While it is marked as beta the Receiver has a constant stream of random characters regardless of the frequency or Modem Setting. In the code it referes to the Settings used for LCR. This app need detailled study to determine why the relative simple App that has components in many other Apps does not work.
