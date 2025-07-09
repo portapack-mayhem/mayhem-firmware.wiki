@@ -1,10 +1,16 @@
+![image](https://github.com/user-attachments/assets/c0120d8a-d081-4301-8a0b-28402b771727)
+
+# Introduction
 [Encoder receiver transmitter](https://en.wikipedia.org/wiki/Encoder_receiver_transmitter) (ERT) is a packet radio protocol developed by Itron for automatic meter reading of water, gas and electricity. The system uses OOK short range radio which is transmitted in the unlicensed 902-928 MHz ISM band, so that meters can be read from a passing vehicle. This is mainly used in USA. The data is not encrypted, and does not have functions to enable full control. The system is not as advanced as a smart meter and lacks the control or security in the data transferred. Supported message protocols are IDM, SCM, and SCM+.
 
+# Controls
 The Key Items on the App that can be selected with the cursor and changed with the encoder knob are:
 
 * **Title bar:** The usual Items may be changed and displayed.
 * **Frequency:** The default frequency of 911.6 MHz can be modified in newer firmware (the ISM band is commonly ~902 MHz to 928 MHz).
 * **Gain:** Setting are shown in order of AMP 0=0db or 1=14dB, LNA(IF) (0-40) and VGA (Baseband Gain) (0-62).
+
+# Indications
 
 Fields displays in the App are as follows:
 
