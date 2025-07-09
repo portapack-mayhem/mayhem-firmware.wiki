@@ -1,3 +1,5 @@
+![](https://github.com/htotoo/ESP32-Portapack/blob/main/ScreenShots/foxhunt.png?raw=true)
+
 The Fox Hunt app is designed to help you with [Fox Hunting games](https://en.wikipedia.org/wiki/Transmitter_hunting).
 Its use, however, is not limited to Fox Hunting and can be used to locate other signal sources.
 
@@ -10,4 +12,3 @@ The app supports external GPS and orientation modules, so you can see your curre
 
 It helps a lot if you zoom in the map!
 
-![](https://github.com/htotoo/ESP32-Portapack/blob/main/ScreenShots/foxhunt.png?raw=true)
