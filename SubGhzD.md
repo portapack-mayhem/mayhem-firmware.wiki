@@ -1,6 +1,6 @@
 ![image](https://github.com/user-attachments/assets/37807945-cfc5-4608-9d97-9f1e8d858962)
 
-# Introduction
+# Introduction
 
 This is a little clone of the flipper zero subghzd application.
 IF it can decode anything on the frequency your are listening to, it will display it.
