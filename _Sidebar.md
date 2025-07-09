@@ -72,7 +72,7 @@
     * [Scanner](Scanner)
     * [Search](Search)
     * [SubGhzD](SubGhzD)
-    * [TPMS Cars](TPMS-Cars)
+    * [TPMS Rx](TPMS-Rx)
     * [Weather/SubGhzD](Weather-SubGhzD)
     * [WeFax](WeatherFax)
    
