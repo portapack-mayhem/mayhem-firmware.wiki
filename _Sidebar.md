@@ -56,7 +56,7 @@
     * [Audio](Audio-Receivers)
     * [BLE RX](Bluetooth-Low-Energy-Receiver)
     * [ERT Meter](ERT)
-    * [Radio](FM-Radio)
+    * [Radio](Radio)
     * [Fox-Hunt](Fox-Hunt)
     * [gfxEQ](gfxEQ)
     * [Level](Level)
