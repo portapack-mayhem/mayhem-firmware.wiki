@@ -1,6 +1,7 @@
-As of 10/31/23, the previous BLE implementation has been updated, and improved to correct some of the issues in the previous BTLE app.
+![image](https://github.com/user-attachments/assets/02c4dfef-a0b7-4d78-a7ba-50128b6cb813)
 
-This BLE app has several features which I will highlight in a brief overview.
+# Introduction 
+As of 10/31/23, the previous BLE implementation has been updated, and improved to correct some of the issues in the previous BTLE app. This BLE app has several features which I will highlight in a brief overview.
 
 # Main Menu:
 
