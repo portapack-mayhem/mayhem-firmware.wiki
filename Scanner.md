@@ -1,3 +1,5 @@
+![image](https://github.com/user-attachments/assets/be5064b5-c7c7-42de-b535-2b302b04072b)
+
 The scanner should be able to scan about 20 frequencies per second, as it requires about 50ms to stabilize after re-tuning. 
 
 The scanner will stop on any frequency carrying a signal strong enough. You can adjust the signal threshold with SQUELCH.
