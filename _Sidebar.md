@@ -72,7 +72,7 @@
     * [Search](Search)
     * [SubGhzD](SubGhzD)
     * [TPMS Rx](TPMS-Rx)
-    * [Weather/SubGhzD](Weather-SubGhzD)
+    * [Weather](Weather)
     * [WeFax](WeatherFax)
   * [Transmitters](Transmitters)
     * [ADS-B(S) TX](ADS-B(S))
