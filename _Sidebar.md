@@ -55,6 +55,7 @@
     * [APRS](APRS-RX)
     * [Audio](Audio-Receivers)
     * [BLE RX](Bluetooth-Low-Energy-Receiver)
+    * [Detector](Detector)
     * [ERT Meter](ERT)
     * [Radio](Radio)
     * [Fox-Hunt](Fox-Hunt)
