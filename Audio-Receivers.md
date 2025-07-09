@@ -1,5 +1,10 @@
+![image](https://github.com/user-attachments/assets/c4aa3bf3-0ea2-4573-8de2-9aea4dcfcede)
+
+# Introduction
+
 The Audio App is the main way that signals can be heard and seen in detail. Three types of decoders are provided for audio modulated signals and a spectrum view of the signals. The user interface has the ability to view and change:
  
+# Controls 
 
 * **SPEC:** Display a Spectrum of the received signal and allow viewing of 10MHz of RF Spectrum, centered on a configurable frequency, with 5MHz above the frequency and 5MHz below.
 
