@@ -13,9 +13,10 @@ This is the main view which provides the user with incoming packet entries captu
 4. The **Filter** button allows the user to filter based on the hex data of each packet. It also allows for filtering based on the ASCII name of the device (if found). More on that below.
 5. The **Name** toggle allows the user to toggle off and on name display, if there is a name associated with the device. Not all devices have a name string. This name string is being parse from the Shortened and Complete Local Name packet type. See BLE Spec for information on packet types.
 6. The **Log** toggle allows BLE app to write all filtered packet data into SD card under `/BLERX/Logs`. Each log entry contains timestamp, packet type, length of the packet, MAC address, and packet data.
-7. The **Clear** button allows the user to clear entries as they fill up the screen.
-8. The **Export CSV** file allows the user to export the current list of packet entries into a csv style file. Upon resaving the file, the file will update the existing entries with new data, as well as append new entries to the existing file.
-9. The **Tx** button allows the user to switch to the BLE Tx app. See BLETX for more information.
+7. The **USB Log** toggle allows BLE app to write all filtered packet data to serial over USB. Messages can be viewed by any serial terminal client (eg: PuTTY) by opening the port (eg: '/dev/ttyACM0') with a baud rate of 9600.
+8. The **Clear** button allows the user to clear entries as they fill up the screen.
+9. The **Export CSV** file allows the user to export the current list of packet entries into a csv style file. Upon resaving the file, the file will update the existing entries with new data, as well as append new entries to the existing file.
+10. The **Tx** button allows the user to switch to the BLE Tx app. See BLETX for more information.
 
 **Note:** The dBm displayed on the list of devices is an estimated receive power, relative to the Tx power of the device. Estimation takes into account the LNA/VGA/AMP when determining the dBm value.
 
