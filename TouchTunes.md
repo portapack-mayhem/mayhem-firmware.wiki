@@ -10,6 +10,8 @@ This application emulates TouchTunes wireless remotes (Gen2 and newer) and has t
 
 Original research can be found [HERE](https://github.com/notpike/The-Fonz) and on NotPike's [blog](https://bad-radio.solutions/notes).
 
+Official TouchTunes manual for the wireless remote can be found [HERE](https://documents.touchtunes.com/900138-001-Rev.02-Remote%20Control%20User%20Guide_August2016.pdf) 
+
 # How To Use
 
 * **Start the application:** Go to Transmit→TouchTune.
