@@ -2,6 +2,7 @@
 > This section is mostly talking about H2
 
 Encoder for H2/H2+ uses a [30-step EC11 encoder](https://www.aliexpress.com/i/1005002905424756.html) with push button and shaft length of 12.5mm.
+(For H4M click wheel, try [ANO Directional Navigation and Scroll Wheel Rotary Encoder](https://www.adafruit.com/product/5001))
 
 A short press of the push button turns on the PortaPack; a long press or two short presses turns off the PortaPack.  If no click is felt when the knob is pressed, there may be insufficient clearance between the knob and the case, in which case some padding may be added inside the knob shaft.
 
