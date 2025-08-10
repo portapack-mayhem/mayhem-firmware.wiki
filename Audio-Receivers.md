@@ -63,7 +63,7 @@ For a correct demodulation ,currently  we need to tune that published frequency 
 
 * **Waveform display** if you get down the marker frequency and put focus on the wafeform display, you can disable it with a single click
 
-* **Frequency shit** if you get down the Waveform display or just touch the screen, you'll enter in the frequency shift mode. A flashing red dot will indicate the next position. Use rotary encoder or click on the screen, and press enter to set the new frequency.
+* **Frequency shift** if you get down the Waveform display or just touch the screen, you'll enter in the frequency shift mode. A flashing red dot will indicate the next position. Use rotary encoder or click on the screen, and press enter to set the new frequency.
 
 
 Note : All AM modes (DSB 9K, DSB 6K, USB ,LSB, CW)  and AMFM mode has the option to expand x2 ,  the waterfall , selecting  ZOOM x1/ZOOM x2
