@@ -2,6 +2,8 @@
 > [!Note]
 > :warning: This guide works for bare HackRF instead of HackRF with a PortaPack.
 
+- Get the latest firmware from the [![GitHub release (latest by date)](https://img.shields.io/github/v/release/portapack-mayhem/mayhem-firmware?label=Releases&style=social)](https://github.com/portapack-mayhem/mayhem-firmware/releases/latest) page 
+
 ### Windows
 1. Connect the device via USB.
 2. Double click `flash_portapack_mayhem.bat` and follow the instructions.
