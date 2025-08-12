@@ -14,6 +14,7 @@
   * [Original GSG HackRF One](GSG-hackrf)
   * [Clifford's-version](Clifford's-version)
 * [Firmware update procedure](Update-firmware)
+  * [Flash Mayhem onto bare HackRF](Flash-Mayhem-onto-bare-HackRF)
   * [Updating the Xilinx CPLD on hackrf board](Updating-the-Xilinx-CPLD-on-hackrf-board)
 * [Description of the hardware](Hardware-overview)
   * Enclosure/cases
