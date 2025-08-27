@@ -41,4 +41,5 @@
 |Issue that related to dial/knob/encoder|Go to setting, try all the dial sensitivity and rate multiplier|
 |”FLASH ERR” on my screen|It means you didn’t correct flash the firmware, for example you unplugged your device when it’s still flashing the firmware. If you are sure you did all thing correct but it still says that, then your SPI flash on your hacked board maybe broken.|
 | Something else | Check more _Troubleshooting_ topics on the sidebar |
+|I don't like xxx apps|check [here](https://github.com/portapack-mayhem/mayhem-firmware/wiki/What-if-I-don't-like-some-of-the-apps)|
 
