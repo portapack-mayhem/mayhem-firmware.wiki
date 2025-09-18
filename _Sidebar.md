@@ -22,7 +22,7 @@
   * [Internal speaker](Internal-speaker)
   * [SMD buttons and caps](Push-buttons-and-button-caps)
   * [Encoder knob](Encoder)
-  * [SMA Connector replacement or removal](https://github.com/portapack-mayhem/mayhem-firmware/wiki/SMA-connector-replacement-or-removal)
+  * [SMA Connector replacement or removal](SMA-connector-replacement-or-removal)
 * [User interface](User-interface)
   * [Splash screen](Create-a-custom-splash-screen)
   * [Title bar](title-bar)
@@ -64,7 +64,7 @@
     * [gfxEQ](gfxEQ)
     * [Level](Level)
     * [Looking Glass](Looking-Glass)
-    * [NOAA](https://github.com/portapack-mayhem/mayhem-firmware/wiki/NOAA)
+    * [NOAA](NOAA)
     * [NRF](decoder-for-NRF24L01)
     * [POCSAG](POCSAG-Receiver)
     * [ProtoView](ProtoView)
@@ -232,4 +232,4 @@
   * [Replace AMP](Preamplifier-IC-replacement)
 * Mods
   * [Add GPIO TO H2](Add-GPIO-to-H2)
-  * [USB‐C charging modification for older HackRF boards](https://github.com/portapack-mayhem/mayhem-firmware/wiki/USB‐C-charging-modification-for-older-HackRF-boards)
+  * [USB‐C charging modification for older HackRF boards](USB‐C-charging-modification-for-older-HackRF-boards)
