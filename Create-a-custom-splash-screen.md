@@ -17,6 +17,9 @@ You can of course use https://hackrf.app/ to upload them directly to SPLASH dire
 ## Example
 ![image](https://github.com/user-attachments/assets/ecdf315a-9e1d-4707-bb0d-a3ed728efc4e)
 
+## Online converter
+You can use this website, to create your splash from almost any image. [https://ppsplash.creativo.hu/editor.html](https://ppsplash.creativo.hu/editor.html)
+
 ## Tools / How-to
 Use your favorite picture editor to adjust size, or use "convert" from [ImageMagick](imagemagick.org), which is a powerful image manipulation tool. It is open source and available for all common operating systems.  
 
