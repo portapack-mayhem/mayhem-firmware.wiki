@@ -182,7 +182,8 @@ The Menu Color app can be used to change the background color scheme of the app 
 ![image](https://github.com/user-attachments/assets/cc46c4df-53a7-402e-96c8-7ee3befda184)
 
 ## Battery 
-This settings only affect how the battery status will be displayed, it won't affect the charging behavior.
+This settings only affect how the battery status will be displayed, it won't affect the charging behavior.  
+The Battery display settings will only work from H4M and above. The H2 does have 4 LED around the encoder knob, to show the charging state. But these are not configurable, the battery management does not communicate with the system.  
 
 In this menu, you can choose the battery calculation method or reset values.
 
