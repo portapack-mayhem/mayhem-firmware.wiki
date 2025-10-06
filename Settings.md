@@ -82,8 +82,10 @@ Settings for each app are saved in corresponding .ini files in the /SETTINGS fol
 ![SCR_0046](https://github.com/portapack-mayhem/mayhem-firmware/assets/129641948/06c05ef9-d599-49c0-8c7c-9afd2a1c4a70)
 ![SCR_0048](https://github.com/portapack-mayhem/mayhem-firmware/assets/129641948/e101d06c-7f5e-4112-a635-cbbf8c6d9bea)
 
-## blacklist
-To disable specific apps completely, a text file named "blacklist" can be created manually in the SETTINGS folder using the Notepad application.  Unwanted applications should be listed in this file using their case-sensitive application name (text that appears under the app's screen icon), and they will be disabled (hidden) effective on the next boot.  List one application per line.  (Requires 1.8.0+ firmware and an SD card)
+### blacklist
+To disable specific apps completely, a text file named "blacklist" can be created manually in the SETTINGS folder using the Notepad application.  
+Unwanted applications should be listed in this file using their case-sensitive application name (text that appears under the app's screen icon), and they will be disabled (hidden) effective on the next boot.  
+List one application per line.  (Requires 1.8.0+ firmware and an SD card)
 
 ![SCR_0044](https://github.com/portapack-mayhem/mayhem-firmware/assets/129641948/9687c092-6c7d-42bd-b075-bb81b3871245)
 ![SCR_0045](https://github.com/portapack-mayhem/mayhem-firmware/assets/129641948/876df1ef-2faa-4051-9e8c-475337b584b4)
@@ -104,16 +106,16 @@ Widgets:
  * (+) or (-) set the offset sign
  * set the offset 
 
-When using an upconverter it's common to use an offset to access the correct frequency. As an example, if you want to use a HamItUp which is designed to listen from 60KHz to 30MHz, you'll need to tune your portapack to 125 MHz (or any other frequency used in the upconverter local oscillator) + the frequency you need.
+When using an upconverter it's common to use an offset to access the correct frequency. As an example, if you want to use a HamItUp which is designed to listen from 60KHz to 30MHz, you'll need to tune your PortaPack to 125 MHz (or any other frequency used in the upconverter local oscillator) + the frequency you need.
 
-Doing the calculation and tuning while adding the frequencies can be a bit tedious. Don't worry: just got into your portapack's settings, Radio menu, and set the shifting you need. You can set up conversion (+) or down conversion (-) in the Settings/Converter menu.
+Doing the calculation and tuning while adding the frequencies can be a bit tedious. Don't worry: just got into your PortaPack's settings, Radio menu, and set the shifting you need. You can set up conversion (+) or down conversion (-) in the Settings/Converter menu.
 
 When the option is on, the displayed frequency is the one you want to tune in, and the real tuned frequency is displayed frequency plus or minus offset.
 When the option is off, the displayed frequency is the one you want to tune in, and the real tuned frequency is the displayed frequency.
 
 You can turn it on and off using the checkbox while in Radio menu, or using the top bar icon 'Freq', with an arrow telling you if it's up or down conversion.
 
-Note:  This has the same effect as using the top bar 'Freq' icon. While in the radio menu, the synchronisation of the top bar 'Freq' status and the checkbox is not implemented when toggling the top bar 'up' icon. The status is saved, and the last to talk is setting the status.
+Note:  This has the same effect as using the top bar 'Freq' icon. While in the radio menu, the synchronization of the top bar 'Freq' status and the checkbox is not implemented when toggling the top bar 'up' icon. The status is saved, and the last to talk is setting the status.
 
 ## QR code
 Set the size of the displayed QR code in the RadioSonde app. (As of the n_240322 build, the regular QR code is displayed larger and this settings screen is no longer available)
@@ -155,12 +157,14 @@ Enables higher speed access to the SD card (only works on higher-speed SD card m
 
 ![SCR_0040](https://github.com/portapack-mayhem/mayhem-firmware/assets/129641948/ec2409fc-f830-4a48-8328-8e386e131491)
 
-Use the Test button to try it before saving this setting in persistent memory.  Files may not be read or written properly if this is enabled on a slower SD card.
+Use the Test button to try it before saving this setting in persistent memory.  
+Files may not be read or written properly if this is enabled on a slower SD card.
 
 ## Brightness 
-It’s not really changing the voltage of LED backlight, but use a “cover layout” like those brightness adjustments android app do (actually it’s changing all the rendering color but I was just make it sounds more clear).  So don’t expect image quality but it indeed saves some eyesight in night.  Brightness may also be adjusted by clicking the brightness icon on the status bar. 
+It’s not really changing the voltage of LED backlight, but use a “cover layout” like those brightness adjustments android app do (actually it’s changing all the rendering color but I was just make it sounds more clear).  So don’t expect image quality but it indeed saves some eyesight in night.  
+Brightness may also be adjusted by clicking the brightness icon on the status bar. 
 
-### what if you enabled dark brightness and now in sunlight and can’t see the screen?
+### What if you enabled dark brightness and now in sunlight and can’t see the screen?
 The brightness icon is the most top-right button on screen, thus you can: boot, press many times right and up arrow button, then press center button, so you can adjust the brightness even if you can’t see the screen.
 
 ![SCR_0068](https://github.com/portapack-mayhem/mayhem-firmware/assets/129641948/47d907fa-2bc4-44db-84de-a048e87dc857)
@@ -178,11 +182,19 @@ The Menu Color app can be used to change the background color scheme of the app 
 ![image](https://github.com/user-attachments/assets/cc46c4df-53a7-402e-96c8-7ee3befda184)
 
 ## Battery 
-Choose battery calculation method, reset values.
+This settings only affect how the battery status will be displayed, it won't affect the charging behavior.
+
+In this menu, you can choose the battery calculation method or reset values.
 
 Override:
 - checked = voltage based
 - unchecked = ic based
+
+In newer firmware versions, there is also the checkbox 'Charge hint', which shows a blue battery icon at the top menu bar, if the battery is charging.  
+- checked = show blue battery icon on top, while charging
+- unchecked = don't show extra indicator while charging
+
+The IC 'learns' when the battery is full or empty and provides the % based on the former charging cycles. If the value is unreasonable or the battery is replaced, use the 'Reset' button. This will set the history to 0 and let the IC start to learn again.  
 
 ![image](https://github.com/user-attachments/assets/7709cf0b-2c8c-4d2b-9c72-17a6437dfc16)
 
