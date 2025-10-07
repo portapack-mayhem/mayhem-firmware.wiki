@@ -91,6 +91,3 @@ If the device runs Android, follow your attempts with [GPS Test](https://play.go
 | Phone      | OnePlus | 7 Pro        | No                    | No                 | Doesn't seem to do anything|
 | Phone      | OnePlus | 5            | **Yes**               | No                 | 3D Fix                     |
 | Phone      | Samsung | S21 Ultra    | **Yes**               | No                 |                            |
-| Laptop     | Apple   | MacBookPro M1| No                    | No                 | Doesn't seem to do anything|
-
-
