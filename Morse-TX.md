@@ -1,3 +1,5 @@
+<img width="239" height="323" alt="image" src="https://github.com/user-attachments/assets/4d3b5bee-8c9b-40d4-8d76-f520e07778dd" />
+
 The Morse App sends Morse coded message either in CW or FM. There are some pre-configured foxhunt messages , but these are not useful as  in most countries a callsign must be part of the message, or sent at regular intervals.
 
 The Key Items on the App that can be selected with the cursor and changed with the encoder knob are:
