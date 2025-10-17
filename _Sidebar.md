@@ -87,7 +87,7 @@
     * [GPS Sim](GPS-Sim)
     * [Jammer](Jammer)
     * [LGE Tool](LGE-Tool)
-    * [Morse](Morse)
+    * [Morse](Morse-TX)
     * [OOK](OOK)
     * [OOK Editor](OOK-Editor)
     * [POCSAG](POCSAG)
