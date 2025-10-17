@@ -2,7 +2,7 @@
 
 # Morse Practice
 
-That 'gaming' app is helping you to train your morse alphabet memory.
+That 'gaming' app is helping you to train your morse alphabet memory, learn better timing.
 
 Give focus and press center button or touchscreen.
 
