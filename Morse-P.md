@@ -4,11 +4,15 @@
 
 That 'gaming' app is helping you to train your morse alphabet memory.
 
-Give focus and press center button or touchscreen, encode one character at a time.
+Give focus and press center button or touchscreen.
 
 If the character could be processed, it will be displayed, else it will show 'ERR'. 
 
-Remember to give a bit of time between each characters, as it's only decoding one character at a time.
+This app has a learning algorithm, so the first characters may be invalid. It shows the confidence of the character by colors. Green: it is surely that, yellow: less accurate, red: it is not confident at all. White: error.
+
+Try to keep your speed fixed. 
+
+You have to keep different pause durations for the space between symbols, characters and words ( 2x time of the '.', 4x, 7x ).
 
 ## Keys
 
