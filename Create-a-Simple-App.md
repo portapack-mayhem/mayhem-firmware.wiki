@@ -1,3 +1,5 @@
+## Pre words. This method is just a demonstration, to get started. But this is not the accepted way of doing production ready apps. You should use the External app method to do your app.
+
 ## About
 
 This wiki will go over how to create a simple application and show you the basics in the Mayhem code base. This is to be considered a "hello world" application. :)  
