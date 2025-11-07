@@ -19,7 +19,7 @@ Next, make sure you test it on your own device before going any further. This is
 ## Finishing off
 Once all is done, create a PR to merge the `next` branch into the `master` branch.
 
-**‼️MAKE SURE NOT TO SQUASH AND MERGE, ONLY CLASSIC MERGE‼️**
+**‼️MAKE SURE CLASSIC MERGE ONLY. DO NOT TO SQUASH AND MERGE‼️**
 
 Take a quick look over the draft release and make sure everything looks good, If it does go ahead an publish it!
 
