@@ -5,8 +5,11 @@
 
 ## Decommissioning Timeline
 **NOAA-18:** Decommissioned on June 6, 2025 at 17:40 UTC due to an unrecoverable S-Band transmitter failure.
+
 **NOAA-19:** Decommissioned on August 13, 2025 at 16:55 UTC due to a battery failure on August 9, 2025 that threatened safe spacecraft operations. This occurred earlier than the planned August 19 date.
+
 **NOAA-15:** Decommissioned on August 19, 2025 at 20:37 UTC (postponed from the original August 12 date).
+
 
 # Update regarding decommissioning of NOAA-18
 NOAA-18 was decommissioned on June 6, 2025 and is no longer available for receiving.  This is due to a failing S-Band transmitter used in the control of the satellite.  At the time of this update both NOAA-15 and NOAA-19 continue to remain operational
