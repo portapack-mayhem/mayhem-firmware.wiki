@@ -6,4 +6,4 @@ We've received some complaints that some users don't like certain specific apps.
 If you want to get rid of it completely, you can simply delete the external app file.
 
 # sidenote
-Since this has been published, next time, questions like "why did you add this useless app" will be marked as spam or off-topic immediately. And if you keep asking this too often, we will consider banning your account from the community. 
+We explain that games won’t impact the basic functionality of the device. If you don’t like them, simply hide/delete them.
