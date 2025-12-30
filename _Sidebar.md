@@ -93,6 +93,7 @@
     * [Morse TX](Morse-TX)
     * [OOK](OOK)
     * [OOK Editor](OOK-Editor)
+    * [POCSAG TX](POCSAG-Tx)
     * [Replay](Replay)
     * [RDS](RDS)
     * [Soundboard](Soundboard)
