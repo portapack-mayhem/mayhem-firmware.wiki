@@ -28,3 +28,6 @@ Launch the App: Open Hopper from the Transmit menu.
 Select File: Use the file browser within the app to load your list.
 
 Adjust Timing: Set the "Hop Speed" (how fast it switches) and the transmission power (Gain).
+
+![Hopper_Screenshot](https://github.com/user-attachments/assets/1f256657-bf3f-406b-901e-86e0e0c18798)
+
