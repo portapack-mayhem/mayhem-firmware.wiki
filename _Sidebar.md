@@ -88,6 +88,7 @@
     * [CVS Spam](CVS-Spam)
     * [FlipperTX](FlipperTX)
     * [GPS Sim](GPS-Sim)
+    * [Hopper](Hopper)
     * [Jammer](Jammer)
     * [LGE Tool](LGE-Tool)
     * [Morse TX](Morse-TX)
