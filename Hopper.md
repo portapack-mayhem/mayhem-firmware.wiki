@@ -1,6 +1,6 @@
 # Hopper
 
-the Hopper app is a specialised transmission tool designed for Frequency Hopping. While the standard Jammer app typically sweeps a broad range of frequencies or stays on one, the Hopper app allows you to transmit on a specific, pre-defined list of channels in a sequence or pattern.
+The Hopper app is a specialised transmission tool designed for Frequency Hopping. While the standard Jammer app typically sweeps a broad range of frequencies or stays on one, the Hopper app allows you to transmit on a specific, pre-defined list of channels in a sequence or pattern.
 
 ## Core Functionality
 The Hopper app acts as a list-based transmitter. Instead of manually changing frequencies to jam or test different channels, you load a "hopping list" from your SD card, and the HackRF will cycle through them automatically.
