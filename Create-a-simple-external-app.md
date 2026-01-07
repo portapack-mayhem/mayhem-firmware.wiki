@@ -196,8 +196,8 @@ void NewExternalAppView::focus() {
 ```ram_external_app_new_external_app (rwx) : org = 0xADDF0000, len = 32k"```
 - still in external.ld, add a new external bloc in SECTION. Example:
 
-.external_app_new_external_app : ALIGN(4) SUBALIGN(4)
 ```
+.external_app_new_external_app : ALIGN(4) SUBALIGN(4)
 {
   KEEP(*(.external_app.app_new_external_app.application_information));
   *(*ui*external_app*new_external_app*);
