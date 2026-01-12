@@ -52,7 +52,6 @@ Typical message:
 12:34 1200 #432123 F2
 This is a test message
 ```
-
 Description (from top-left):
 
 - `12:34` - **Time**: The time that the message was received (time from PortaPack).
@@ -60,6 +59,8 @@ Description (from top-left):
 - `#432123` - **Address**: The address of the intended pager recipient.
 - `F2` - **Function**: (0 to 3) Indicates the type or source of message sent (can be used to provide a category of sorts).
 - `This is a test message` - **Message**: The message data displayed as ASCII.
+
+Magenta color indicates the message has a lot of decoding errors.
 
 # References
 
