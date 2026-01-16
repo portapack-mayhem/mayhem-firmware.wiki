@@ -51,6 +51,11 @@ Pls. find attached some captured examples,
 ![image](https://github.com/user-attachments/assets/6e3a58ad-cec4-4bbf-976b-d1185baa3fcb)
 ![image](https://github.com/user-attachments/assets/4feced1f-7ec0-4cb5-816a-b80bfeb7580f)
 
+Receiving & Decoding WeatherFax: https://youtu.be/KJ7u5V44u2o
+The video starts by showing where the preconfigured WeatherFax frequencies are located in the Portapack menu, making it easy to start receiving weather fax transmissions.
+You will then see live WeatherFax signal reception, followed by automatic decoding of the signal into weather map images directly on the device.
+The video also shows where decoded WeatherFax images are stored on the H4M Portapack Mayhem, and includes three real WeatherFax images received with this device.
+
 
 
 
