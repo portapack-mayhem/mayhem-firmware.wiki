@@ -111,6 +111,7 @@ I used to have many frequent “black LCD boot brick” when exchanging binaries
 If you got any addon plugged in, try to remove it, and power off, wait a bit, and power on your device. If the addon board / module has problems, it can extremely slow down the boot, and the working. (usually happens when the I2C line goes wrong, and each operation have to wait for the timeout)
 
 ## HackRF does not boot with sd-card inserted.
-When turning on the HackRF, it does not fully boot into the Mayhem firmware and is stuck on the following screen ![HackRF Stuck on boot](https://i.imgur.com/X5ECGuX.jpeg). When removing the sd-card, the HackRF does fully boot into the Mayhem firmware.
+When turning on the HackRF with the sd-card inserted, it does not fully boot into the Mayhem firmware and is stuck on the following screen: ![HackRF Stuck on boot](https://i.imgur.com/X5ECGuX.jpeg) 
+When removing the sd-card, the HackRF does fully boot into the Mayhem firmware.
 
 Try a persistent memory reset (SETTINGS, P.Mem Mgmt, reset, reboot device) and check if SETTINGS/SD Card is not having "enable high speed IO enabled". This will fix the problem.
