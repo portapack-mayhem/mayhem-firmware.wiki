@@ -65,6 +65,7 @@
     * [gfxEQ](gfxEQ)
     * [Level](Level)
     * [Looking Glass](Looking-Glass)
+    * [Morse-RX](Morse-RX)
     * [NOAA](NOAA)
     * [NRF](decoder-for-NRF24L01)
     * [POCSAG](POCSAG-Receiver)
