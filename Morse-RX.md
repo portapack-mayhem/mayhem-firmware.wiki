@@ -25,3 +25,5 @@ The algorithm needs clear sound with tone frequency from 400-1800 hz to give goo
 If the frequency jumps it means there is too much noise.
 
 The WPM is approximately showing the received morse speed. If the decoding is wrong, you'll see it tries to adopt. 
+
+When the signal is too strong or too weak the decoding won't work well.
