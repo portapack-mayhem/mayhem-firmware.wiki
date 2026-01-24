@@ -6,7 +6,9 @@ All experiments conducted using this application are done at your own risk. We a
 We do not and had never provide(d) any form of assistance or support for your experiments. You are solely responsible for any outcomes or consequences that may arise.
 By using this application, you agree to indemnify and hold harmless the developers and all associated parties from any and all claims, damages, losses, liabilities, costs, and expenses (including legal fees) arising out of your use of this application or your violation of these terms.
 This application is provided "as is" without warranty of any kind, either express or implied, including, but not limited to, the warranties of any case.
-We reserve the right to modify these terms and conditions at any time without prior notice. Your continued use of this application following any changes signifies your acceptance of our updated terms.# Hopper
+We reserve the right to modify these terms and conditions at any time without prior notice. Your continued use of this application following any changes signifies your acceptance of our updated terms.
+
+# Hopper
 
 The Hopper app is a specialised transmission tool designed for Frequency Hopping. While the standard Jammer app typically sweeps a broad range of frequencies or stays on one, the Hopper app allows you to transmit on a specific, pre-defined list of channels in a sequence or pattern.
 
