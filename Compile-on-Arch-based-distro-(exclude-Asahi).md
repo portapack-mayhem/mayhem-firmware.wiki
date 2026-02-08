@@ -15,7 +15,7 @@ Check the output and make sure the packages listed above were installed correctl
 
 # 2. Install ARM `gcc-arm-none-eabi` package from `AUR`
 
-_you can follow the instructions in [Debian based distro page in this wiki](https://github.com/portapack-mayhem/mayhem-firmware/wiki/Compile-firmware#using-arm-on-debian) as well. This doesn’t work before and it turns out that it’s nushell caused the bug. If you don’t use nushell, you are all good with that set up._
+_The final goal is to put correct toolchain (arm-gcc-none-eabi) in somewhere YOUR USER can use, e.g. `~/mayhem_toolchains_or_whatever_you_name_it/`, and add it to PATH so the cmake can find it correctly. Just follow your habit, or follow this tipycal way, which let everything under control of the package manager._
 
 _This will automatically add the binaries of arm toolchain to the /usr/bin of your system. Note that you are adding an old toolchain into your system._
 
