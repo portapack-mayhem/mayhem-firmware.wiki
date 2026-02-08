@@ -189,7 +189,7 @@
      * [Notes for Buddy.Works (and other CI platforms)](Compile-firmware#notes-for-buddyworks-and-other-ci-platforms)
      * [Using ARM on Debian host](Compile-firmware#using-arm-on-debian)
      * [All in one script for ARM on Debian host](Compile-firmware#all-in-one-script-for-arm-on-debian-host)
-     * [Compile on Arch based distro (exclude Asahi)](Compile-on-Arch-based-distro-(exclude-Asahi))
+     * [Compile on Arch (or other weird distros) based distro (exclude Asahi)](Compile-on-Arch-based-distro-(exclude-Asahi))
      * [Dev build versions](Dev-build-versions)
      * [Notes About ccache](Notes-About-ccache)
   * [Create a custom map](Create-a-Custom-Map-with-Offline-Map-Maker)
