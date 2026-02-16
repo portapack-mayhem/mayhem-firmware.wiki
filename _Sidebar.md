@@ -99,6 +99,7 @@
     * [POCSAG TX](POCSAG-Tx)
     * [Replay](Replay)
     * [RDS](RDS)
+    * [RTTY](RTTY-TX)
     * [Soundboard](Soundboard)
     * [Spectrum Painter](Spectrum-Painter)
     * [SSTV](SSTV)
