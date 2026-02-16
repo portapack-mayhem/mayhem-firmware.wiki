@@ -35,6 +35,9 @@ The top line displays essential receiver values and indicators:
 - **Volume**  
   Audio output level for monitoring the received signal.
 
+- **Baud**
+  If you know the exact Baud, it is wiser to set that, so the algorithm don't need to adjust to it, so the locking will be faster, and more precise.
+ 
 These values allow quick adjustments without leaving the main decoding screen.
 
 ## Decoded Text Area
