@@ -71,6 +71,7 @@
     * [POCSAG](POCSAG-Receiver)
     * [ProtoView](ProtoView)
     * [Radiosonde](Radiosonde)
+    * [RTTY](RTTY-RX)
     * [Scanner](Scanner)
     * [Search](Search)
     * [SSTV Rx](SSTV-Rx)
