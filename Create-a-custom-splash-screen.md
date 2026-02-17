@@ -3,6 +3,8 @@ _Are you bored of the standard power on screen? Do you want your own image at po
 
 Save a **240x304 24-bit BMP file** named `splash.bmp` in the root of the SD card, and it will be used as a starting up splash screen !
 
+For PortaRf the resolution is **320x464**.
+
 Beginning in firmware version 1.7.4, the splash screen BMP files stored on the SD card can be viewed in the File Manager application and set to be the current splash screen with a single click.  
 
 You can share and get ready to use images in the `#splash-screens` channel over our [Discord](https://discord.gg/tuwVMv3) group.
@@ -10,6 +12,10 @@ You can share and get ready to use images in the `#splash-screens` channel over 
 There is also https://ppsplash.creativo.hu/ where you can choose and download splash screens from a curated selection
 
 You can of course use https://hackrf.app/ to upload them directly to SPLASH directory (firmware version >= 2.0.1 is needed)
+
+> [!TIP]  
+> If you enable the Splash screen in the settings, but don't provide /splash.bmp to the SD card, each boot will show a random one from the SPLASH folder.
+
 
 > [!WARNING]  
 > If your firmware is recent enough, it may support activation/deactivation of the splash screen via a checkbox in Settings/User Interface/Splash Screen. Don't forget to check it if the splash screen isn't displayed at startup!
