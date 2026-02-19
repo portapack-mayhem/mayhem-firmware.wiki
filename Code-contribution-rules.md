@@ -21,7 +21,7 @@ We love and welcome AI code, as long as:
 - You reviewed the code.
 - You understood the code.
 - You tested the code.
-- You checked that AI code IS NOT using std::rand or std::srand
+- **You checked that AI code IS NOT using std::rand or std::srand !**
 # A note on Pull Requests
 
 * PRs should be up to date with 'next'
