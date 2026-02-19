@@ -12,6 +12,7 @@ It's important for everyone, be it contributors or reviewers, to have a clear co
 * Document global processing as well as tricky parts, don't be lazy, some may contribute to your own contribution. Information inside the code is really appreciated
 * Fix your compilation warnings before making a pull request. ALL your warnings. It's making a terrible noise in the compilation log each time we accept PRs with warnings everywhere
 * Provide access to your sources via a public repository
+* **!! NEVER USE std::rand or std::srand, they are known to break to heap/stack/memory !!**
 
 # AI code
 We love and welcome AI code, as long as:
@@ -20,7 +21,7 @@ We love and welcome AI code, as long as:
 - You reviewed the code.
 - You understood the code.
 - You tested the code.
-
+- You checked that AI code IS NOT using std::rand or std::srand
 # A note on Pull Requests
 
 * PRs should be up to date with 'next'
