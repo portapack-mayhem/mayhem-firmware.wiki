@@ -33,7 +33,7 @@ _DFU Utils CLI tools for MacOS available through MacPorts or Homebrew_
 1. If necessary, install the DFU tools: `brew install dfu-util`
 2. Connect the device via USB
 3. Switch to DFU mode as per the section above: *DFU*
-4. Upload the firmware with `dfu-util --device 1fc9:000c --download hackrf_one_usb.dfu --reset` 
+4. Upload the firmware with `dfu-util --device 1fc9:000c --download hackrf_one_usb.dfu` 
 5. Do not disconnect or reset your PortaPack after that procedure, and run the following code: `hackrf_spiflash -w your_firmware_file.bin`
 
 ### Linux
@@ -42,7 +42,7 @@ _DFU Utils CLI tools for Linux available in standard repositories_
 1. If necessary, install the DFU tools (example for Debian/Ubuntu variants): `sudo apt install dfu-util`
 2. Connect the device via USB
 3. Switch to DFU mode as per the section above: *DFU*
-4. Upload the firmware with `dfu-util --device 1fc9:000c --download hackrf_one_usb.dfu --reset` 
+4. Upload the firmware with `dfu-util --device 1fc9:000c --download hackrf_one_usb.dfu` 
 5. Do not disconnect or reset your PortaPack after that procedure and run the following code:
 `hackrf_spiflash -w your_firmware_file.bin`
 
@@ -53,7 +53,7 @@ You may be able to try in a virtual environment, completely isolated from your c
 2. Once in the environment, Open a Command Prompt and type: `sudo apt-get install dfu-util`
 3. Connect your device to your computer
 4. Press RESET and DFU buttons at the same time, and while doing this, release RESET, and then release DFU
-5. Open a terminal and type `dfu-util --device 1fc9:000c --download hackrf_one_usb.dfu --reset`
+5. Open a terminal and type `dfu-util --device 1fc9:000c --download hackrf_one_usb.dfu`
 6. After that, without disconnecting it, you can upload the firmware with `hackrf_spiflash -w new_firmware_file.bin`
 
 ## Notes
