@@ -6,7 +6,7 @@
 
 ### Windows
 1. Connect the device via USB.
-2. Double click `flash_portapack_mayhem.bat` and follow the instructions.
+2. Double click `mayhem_flasher.bat` and follow the instructions.
 3. Reboot the device.
 
 ### Linux
