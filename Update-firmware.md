@@ -43,7 +43,7 @@ If you prefer watching a video guide, check [this](https://www.youtube.com/watch
 ### Windows
 1. Connect the device via USB.
 2. Switch to HackRF mode via the on-screen option. (In the PortaPack)
-3. Double click `flash_portapack_mayhem.bat` and follow the instructions.
+3. Double click `mayhem_flasher.bat` and follow the instructions.
 4. Reboot the device.
 
 ### Linux
