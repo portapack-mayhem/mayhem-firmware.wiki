@@ -25,7 +25,7 @@ This is a special mode to update the firmware in case of problems. To enable thi
 
 
 ### Windows
-If you are in Windows, from the release package double click `dfu_hackrf_one.bat` and follow the instructions. Do not disconnect or reset your PortaPack after that procedure, run flash_portapack_mayhem.bat.
+If you are in Windows, from the release package double click `mayhem_flasher.bat` and follow the instructions to flash DFU. Do not disconnect or reset your PortaPack after that procedure, run mayhem_flasher.bat again and flash the mayhem firmware from the selection options.
 
 ### MacOS
 _DFU Utils CLI tools for MacOS available through MacPorts or Homebrew_
