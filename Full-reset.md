@@ -10,7 +10,7 @@
     * Plug in USB. Press and hold DFU button and unplug USB. Release DFU button and plug USB back in.
 5. Flash the hackrf firmware with DFU tool:
 
-    * windows: From the release package you downloaded in step 2, double click `dfu_hackrf_one.bat` and follow the instructions. Do not disconnect or reset your PortaPack after that procedure.
+    * windows: From the release package you downloaded in step 2, double click `mayhem_flasher.bat` and follow the instructions. Do not disconnect or reset your PortaPack after that procedure.
     * Linux/ macOS: 
 
       1. Use your package manager to install `dfu-util`package, the command could be `sudo apt install dfu-util` or `brew install dfu-util` or `pacman -Sy dfu-util` or others depnding on your distro.
@@ -18,7 +18,7 @@
       3. Do not disconnect or reset your PortaPack after that procedure.
 6. Note that at this point, you had never unplugged or reboot your PortaPack. Now flash latest Mayhem firmware (which is different thing from the one we did above):
 
-    * windows: From the release package you downloaded in step 2, double click `flash_portapack_mayhem.bat` and follow the instructions.
+    * windows: From the release package you downloaded in step 2, double click `mayhem_flasher.bat` and follow the instructions.
     * Linux/ macOS: 
 
       1. Use your package manager to install `hackrf`package, the command could be `sudo apt install hackrf` or `brew install hackrf` or `pacman -Sy hackrf` or others depending on your distro.
