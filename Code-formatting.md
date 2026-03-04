@@ -46,8 +46,8 @@ The root `format-code.sh` and `format-code.ps1` scripts delegate to `tools/clang
 ### Updating the clang-format version
 
 1. Edit `tools/fetch-clang-format.sh` and update the version number.
-2. Run the script, it will download the binaries and create the appropriate versioned directories under `tools/clang-format-bin/`.
-3. Test each downloaded binary. Some platforms may require additional libraries (e.g. `libtinfo.so.5` for Linux). If so, provide the library in a `lib/` subdirectory alongside the binary. `tools/get_libtinfo_linux_x86_64_arm64.sh` has been left as a reference example, copy and adjust it for any future library needs.
+2. Run the script, it will download the binaries and create the appropriate versioned directories under `tools/clang-format-bin/`. **Note that downloading from the LLVM project servers can take a while.**
+3. Test each downloaded binary. Some platforms may require additional libraries (e.g. `libtinfo.so.5` for Linux). If so, provide the library in a `lib/` subdirectory alongside the binary. `tools/get_libtinfo_linux_x86_64_arm64.sh` has been left as a reference example, you can copy and adjust it for any future library needs.
 4. Edit `tools/clang-format.sh` and `tools/clang-format.ps1` and set the version to the newly downloaded one.
 
 > Multiple versions of the binaries can coexist under `tools/clang-format-bin/`. The active version is whichever is set in `tools/clang-format.sh` and `tools/clang-format.ps1`, making it easy to switch between versions as needed.
