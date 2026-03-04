@@ -51,7 +51,7 @@ If your device was working correctly before updating the firmware, and now you s
 
  `dfu-util --device 1fc9:000c --alt 0 --download hackrf_one_usb.dfu`
 
-(Alternatively, run the `dfu_hackrf_one.bat` file, which performs the command above.)
+(Alternatively, run the `mayhem_flasher.bat` file and select flash DFU mode, which performs the command above.)
 
 You will see from that point that the green USB LED from the Hackrf becomes active when the USB cable is connected, and the linux command lsusb should show a "Great Scott Gadgets HackRF One" device. If hackrf mode has been entered successfully, **then just follow the below process (I)**. 
 If not, see more DFU information: [Update firmware troubleshooting](https://github.com/portapack-mayhem/mayhem-firmware/wiki/Update-firmware-troubleshooting).
@@ -74,7 +74,7 @@ In DFU mode, the device will show up as an "NXP LPC" USB device. Execute the fol
 
  `dfu-util --device 1fc9:000c --alt 0 --download hackrf_one_usb.dfu`
 
-(Alternatively, run the `dfu_hackrf_one.bat` file, which performs the command above.)
+(Alternatively, run the `mayhem_flasher.bat` file file and select flash DFU mode, which performs the command above.)
 
 You will see from that point that the green USB LED from the Hackrf becomes active when the USB cable is connected, and the linux command lsusb should show a "Great Scott Gadgets HackRF One" device. If hackrf mode has been entered successfully, **then just follow the below process (I)**. 
 If not, see more DFU information: [Update firmware troubleshooting](https://github.com/portapack-mayhem/mayhem-firmware/wiki/Update-firmware-troubleshooting).
