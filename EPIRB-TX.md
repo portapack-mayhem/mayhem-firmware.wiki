@@ -36,6 +36,6 @@ A dedicated proc_epirb_tx baseband processor is used for BPSK data transmission 
 The 121.5 MHz AM emergency signal is an audio signal using a 3Hz frequency sweep from 300 to 1600 Hz (typical ELT emergency sound).
 
 # Main Screen
-## Beacon Editor Mode
+### Beacon Editor Mode
 <img width="240" height="320" alt="image" src="https://github.com/user-attachments/assets/b9e7a682-1fb9-4837-8588-0949720eb493" />
 
