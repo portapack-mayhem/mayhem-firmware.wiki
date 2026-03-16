@@ -80,11 +80,10 @@ The **121.5 MHz AM emergency signal** is an audio signal using a **3Hz frequency
 <u>File (<code>BEACONS.TXT</code>) mode:</u><br>
 - Select a beacon from the samples stored in <code>EPIRB/BEACONS.TXT</code> file on the SD card<br>
 <br>
-<code>BEACONS.TXT</code> file format:
+<u><code>BEACONS.TXT</code> file format:</u><br>
 - <b>3-columns CSV file</b> using <code>;</code> as separator<br>
 - Lines starting with <code>#</code> are treaed as comments<br>
-
-Columns:
+Columns:<br>
 -1. Beacon title (displayed in the UI Options list)<br>
 -2. Beacon description (displayed in the UI description field)<br>
 -3. Beacon data, as a <b>36-character hexadecimal string</b> (2 HEX characters per byte), including <code>FFFED0</code> synchronization header<br>
