@@ -58,13 +58,13 @@ The **121.5 MHz AM emergency signal** is an audio signal using a **3Hz frequency
 <table>
   <tbody>
     <tr>
-      <td style="border: none" width="270"><img width="240" height="320" alt="image" src="https://github.com/user-attachments/assets/b9e7a682-1fb9-4837-8588-0949720eb493" /></td>
+      <td style="border: none" width="270"><img width="240" height="320" alt="image" src="https://github.com/user-attachments/assets/e3508345-9adc-46af-a090-44ea5c98d531" /></td>
       <td style="border: none">
 <u>Map View:</u><br>
 - In Manual mode, beacon location can be set using the <code>Set pos.</code> button<br>
 - Map View is then displayed to allow beacon location adjustment<br>
 - Edit coordinates or move the cursor on the map<br>
-- Press the <code>Enter</code> button to validate coordinates and return to the main screen<br>
+- Press the <code>OK</code> button to validate coordinates and return to the main screen<br>
       </td>
     </tr>
   </tbody>
@@ -75,7 +75,7 @@ The **121.5 MHz AM emergency signal** is an audio signal using a **3Hz frequency
 <table>
   <tbody>
     <tr>
-      <td style="border: none" width="270"><img width="240" height="320" alt="image" src="https://github.com/user-attachments/assets/b9e7a682-1fb9-4837-8588-0949720eb493" /></td>
+      <td style="border: none" width="270"></td>
       <td style="border: none">
 <u>File (<code>BEACONS.TXT</code>) mode:</u><br>
 - Select a beacon from the samples stored in <code>EPIRB/BEACONS.TXT</code> file on the SD card<br>
