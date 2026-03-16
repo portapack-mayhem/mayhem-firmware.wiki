@@ -1,7 +1,7 @@
 # Overview
 **EPIRB TX** application simulates an ELT/EPIRB/PLB [COSPAS/SARSAT](https://www.sarsat.noaa.gov/cospas-sarsat-system-overview/) emergency beacon.
 
-<img width="240" height="320" alt="image" src="https://github.com/user-attachments/assets/b9e7a682-1fb9-4837-8588-0949720eb493" />
+<img height="360" alt="image" src="https://github.com/user-attachments/assets/b9e7a682-1fb9-4837-8588-0949720eb493" />&nbsp;&nbsp;&nbsp;&nbsp;[![Demo vidéo](https://img.youtube.com/vi/fgVSkCUypg8/0.jpg)](https://www.youtube.com/watch?v=fgVSkCUypg8)
 
 ## Beacons
 COSPAS/SARSAT [emergency beacons](https://www.sarsat.noaa.gov/emergency-406-beacons/) are used in boats (EPIRB), planes (ELT) or by individuals (PLB) to facilitate Search And Rescue missions by helping accident site localization.
@@ -37,5 +37,26 @@ The 121.5 MHz AM emergency signal is an audio signal using a 3Hz frequency sweep
 
 # Main Screen
 ### Beacon Editor Mode
-<img width="240" height="320" alt="image" src="https://github.com/user-attachments/assets/b9e7a682-1fb9-4837-8588-0949720eb493" />
 
+
+
+<table>
+  <tbody>
+    <tr>
+      <td style="border: none"><img width="240" height="320" alt="image" src="https://github.com/user-attachments/assets/b9e7a682-1fb9-4837-8588-0949720eb493" /></td>
+      <td style="border: none"><div>
+Manual (Editor) mode:<br>
+- Choose beacon type (ELT/EPIRB/PLB)<br>
+- Choose Location protocol (Standard / User / National)<br>
+- Set beacon location with Maidenhead Locator or map
+      </div></td>
+    </tr>
+    <tr>
+      <td style="border: none"><img width="240" height="320" alt="image" src="https://github.com/user-attachments/assets/b9e7a682-1fb9-4837-8588-0949720eb493" /></td>
+      <td style="border: none"><div>
+File (BEACONS.TXT) mode:<br>
+- Select a beacon from the samples in EPIRB/BEACONS.TXT file on the SD card<br>
+      </div></td>
+    </tr>
+  </tbody>
+</table>
