@@ -35,27 +35,37 @@ A dedicated proc_epirb_tx baseband processor is used for BPSK data transmission 
 
 The 121.5 MHz AM emergency signal is an audio signal using a 3Hz frequency sweep from 300 to 1600 Hz (typical ELT emergency sound).
 
-# Main Screen
+# User Guide
 ### Beacon Editor Mode
-
-
-
 <table>
   <tbody>
     <tr>
       <td style="border: none"><img width="240" height="320" alt="image" src="https://github.com/user-attachments/assets/b9e7a682-1fb9-4837-8588-0949720eb493" /></td>
       <td style="border: none"><div>
 Manual (Editor) mode:<br>
-- Choose beacon type (ELT/EPIRB/PLB)<br>
-- Choose Location protocol (Standard / User / National)<br>
+- Choose beacon type (`ELT` / `EPIRB` / `PLB`)<br>
+- Choose Location protocol (`Standard` / `User` / `National`)<br>
 - Set beacon location with Maidenhead Locator or map
       </div></td>
     </tr>
+  </tbody>
+</table>
+
+### Beacon File Mode
+
+<table>
+  <tbody>
     <tr>
       <td style="border: none"><img width="240" height="320" alt="image" src="https://github.com/user-attachments/assets/b9e7a682-1fb9-4837-8588-0949720eb493" /></td>
       <td style="border: none"><div>
 File (BEACONS.TXT) mode:<br>
-- Select a beacon from the samples in EPIRB/BEACONS.TXT file on the SD card<br>
+- Select a beacon from the samples in `EPIRB/BEACONS.TXT` file on the SD card<br>
+<br>
+BEACONS.TXT file format is a 3 columns CSV file with `;` separator<br>
+- `#` can be used for comments<br>
+- Col 1: Beacon title (showed in UI Options box)<br>
+- Col 2: Beacon description (showed in UI description field)<br>
+- Col 3: Actual beacon data represented as a 32 hex string (2 hex character for each beacon byte), including FFFED0 synchronization header<br>
       </div></td>
     </tr>
   </tbody>
