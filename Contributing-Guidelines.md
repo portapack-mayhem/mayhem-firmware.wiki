@@ -17,6 +17,14 @@ Thank you for considering a contribution! As an embedded project with limited re
     
     **Required:** Open an **Issue** or ask on **Discord** before writing code. We may reject modifications that consume significant RAM/flash for edge-case use cases. Early feedback prevents wasted effort.
 
+# Once your pull request has been merged
+
+Add a wiki article: 
+- Create or new page or update existing page in the project wiki documenting your change (improvement, new app).
+- If needed, update the sidebar menu to include a link to your new article in the appropriate section.
+
+This helps keep our documentation up to date and makes it easier for other contributors to understand the project.
+
 ## AI-Assisted Coding Policy
 
 *   **Welcomed** with conditions:
