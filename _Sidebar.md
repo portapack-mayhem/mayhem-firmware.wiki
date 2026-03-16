@@ -64,6 +64,7 @@
     * [Flex Rx](Flex-Rx)
     * [Radio](Radio)
     * [Fox-Hunt](Fox-Hunt)
+    * [FPV-Detect](FPV-Detect)
     * [gfxEQ](gfxEQ)
     * [Level](Level)
     * [Looking Glass](Looking-Glass)
