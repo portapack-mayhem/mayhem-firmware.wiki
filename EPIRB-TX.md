@@ -7,7 +7,7 @@
 COSPAS/SARSAT [emergency beacons](https://www.sarsat.noaa.gov/emergency-406-beacons/) are used in boats (**EPIRB**), planes (**ELT**) or by individuals (**PLB**) to facilitate Search And Rescue (**SAR**) missions by helping to locate accident sites.<br>
 This application is intended for testing COSPAS SARSAT [406 decoding devices](https://github.com/fredzo/SarsatJRX) used by **HAM radio Civil Security SAR teams** around the world.
 
-## :warning: _**Warning:**_  :warning:
+## :warning: **Warning** :warning:
 This application only transmits **"Self-Test"** beacon frames.<br>
 It **MUST NOT** be used to send real (non test) beacon data, as it could initiate a **Search And Rescue alert**.
 
@@ -43,7 +43,7 @@ The **121.5 MHz AM emergency signal** is an audio signal using a **3Hz frequency
 <img width="247" height="330" alt="image" src="https://github.com/user-attachments/assets/9931124d-f912-4805-8b89-9fc40a3bc548" />
 </td>
       <td style="border: none">
-Manual (Editor) mode:<br>
+<u>Manual (Editor) mode:</u><br>
 - Select beacon type (<code>ELT</code> / <code>EPIRB</code> / <code>PLB</code>)<br>
 - Select location protocol (<code>Standard</code> / <code>User</code> / <code>National</code>)<br>
 - Select beacon country<br>
@@ -60,7 +60,7 @@ Manual (Editor) mode:<br>
     <tr>
       <td style="border: none" width="270"><img width="240" height="320" alt="image" src="https://github.com/user-attachments/assets/b9e7a682-1fb9-4837-8588-0949720eb493" /></td>
       <td style="border: none">
-Map View:<br>
+<u>Map View:</u><br>
 - In Manual mode, beacon location can be set using the <code>Set pos.</code> button<br>
 - Map View is then displayed to allow beacon location adjustment<br>
 - Edit coordinates or move the cursor on the map<br>
@@ -77,7 +77,7 @@ Map View:<br>
     <tr>
       <td style="border: none" width="270"><img width="240" height="320" alt="image" src="https://github.com/user-attachments/assets/b9e7a682-1fb9-4837-8588-0949720eb493" /></td>
       <td style="border: none">
-File (<code>BEACONS.TXT</code>) mode:<br>
+<u>File (<code>BEACONS.TXT</code>) mode:</u><br>
 - Select a beacon from the samples stored in <code>EPIRB/BEACONS.TXT</code> file on the SD card<br>
 <br>
 <code>BEACONS.TXT</code> file format:
@@ -102,7 +102,7 @@ Columns:
 <img width="247" height="330" alt="image" src="https://github.com/user-attachments/assets/73c325a6-deac-4977-9e73-ab85f6024acc" />
 </td>
       <td style="border: none">
-Transmission controls:<br>
+<u>Transmission controls:</u><br>
 - Enable <code>Resend every xx s.</code> checkbox to periodically retransmit the frame<br>
 - Adjust the resend period using the delay value<br>
 - Enable <code>AM signal</code> checkbox to transmit the <b>121 MHz emergency signal</b> between frames<br>
@@ -123,7 +123,7 @@ Transmission controls:<br>
 <img width="247" height="330" alt="image" src="https://github.com/user-attachments/assets/fd2f49c8-a2cd-44d7-afb2-07952267001c" />
 </td>
       <td style="border: none">
-This is the <b>generic PortaPack Transmitter view</b>, used to configure:<br>
+<u>This is the <b>generic PortaPack Transmitter view</b>, used to configure:</u><br>
 - BPSK transmission frequency<br>
 - Frequency step<br>
 - Transmitter bandwidth<br>
