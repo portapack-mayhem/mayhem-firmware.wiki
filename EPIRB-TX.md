@@ -75,7 +75,7 @@ The **121.5 MHz AM emergency signal** is an audio signal using a **3Hz frequency
 <table>
   <tbody>
     <tr>
-      <td style="border: none" width="270"></td>
+      <td style="border: none" width="270"><img width="247" height="330" alt="image" src="https://github.com/user-attachments/assets/bf348f16-528b-43cf-b075-55c3cba0bcbb" /></td>
       <td style="border: none">
 <u>File (<code>BEACONS.TXT</code>) mode:</u><br>
 - Select a beacon from the samples stored in <code>EPIRB/BEACONS.TXT</code> file on the SD card<br>
