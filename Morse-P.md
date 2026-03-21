@@ -1,21 +1,20 @@
 <img width="241" height="323" alt="image" src="https://github.com/user-attachments/assets/926a928f-e8d3-446b-81f9-5c8350821a8c" />
 
-# Morse Practice
+Morse Practice is a Morse code keying trainer. It lets you practise sending Morse code by pressing and holding a key button, then decodes what you entered and displays the corresponding character. Audio feedback plays a tone through the speaker while the key is held down.
 
-That 'gaming' app is helping you to train your morse alphabet memory, learn better timing.
+# Controls
 
-Give focus and press center button or touchscreen.
+* **KEY button** (centre of screen): Hold to key — release to decode. Works with both the touchscreen and the Select hardware button.
+* **CLR button**: Clears the decoded text display.
+* **Volume**: Audio output level for the keying tone.
 
-If the character could be processed, it will be displayed, else it will show 'ERR'. 
+# How it works
 
-This app has a learning algorithm, so the first characters may be invalid. It shows the confidence of the character by colors. Green: it is surely that, yellow: less accurate, red: it is not confident at all. White: error.
+The app measures the duration of each key press and gap:
 
-Try to keep your speed fixed. 
+* A short press is decoded as a **dit (·)**
+* A long press is decoded as a **dah (−)**
+* A gap between presses ends the current symbol and looks it up in the Morse table
+* The dot/dash threshold is determined automatically from your keying rhythm using a statistical split of recent pulse durations
 
-You have to keep different pause durations for the space between symbols, characters and words ( 2x time of the '.', 4x, 7x ).
-
-## Keys
-
-- CLR : clear the screen.
-- KEY: touch or click the center button to activate tone
-- VOL: change the volume on the top right.
+The current dot-dash sequence is shown on screen, and the decoded character appears below it when the inter-character gap is detected. Decoded characters accumulate in the scrolling text area below.
