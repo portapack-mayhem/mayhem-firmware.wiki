@@ -1,67 +1,43 @@
 <img width="239" height="320" alt="image" src="https://github.com/user-attachments/assets/719dc1d4-9eda-44f7-94d1-02b7daf1bb8d" />
 
-## Overview
-**RTTY RX** is a radio teletype (RTTY) receiving application designed to decode and display digital radio signals in real time.  
-The interface focuses on clarity and fast access to key receiver parameters while continuously showing decoded text output.
+Receives and decodes Radio Teletype (RTTY) transmissions using Baudot/ITA2 5-bit encoding over FSK (frequency-shift keying). The decoder produces live text output and supports automatic baud rate detection.
 
-## Main Screen Layout
+## Settings
 
-The screen is divided into two functional areas:
-
-1. **Status & Control Line (Top)**
-2. **Decoded RTTY Text Area (Main Body)**
-
-## Status & Control Line
-
-The top line displays essential receiver values and indicators:
-
-- **Frequency**  
-  Displays the current tuned frequency of the receiver.  
-  Example: `433.9200`
-
-- **AMP (On / Off)**  
-  Indicates whether the RF amplifier is enabled.  
-  - `ON` → amplifier active  
-  - `OFF` → amplifier bypassed
-
-- **LNA**  
-  Low Noise Amplifier gain level.  
-  Used to improve weak signal reception.
-
-- **VGA**  
-  Variable Gain Amplifier level.  
-  Controls overall receiver gain to prevent overload or noise.
-
-- **Volume**  
-  Audio output level for monitoring the received signal.
-
-- **Baud**
-  If you know the exact Baud, it is wiser to set that, so the algorithm don't need to adjust to it, so the locking will be faster, and more precise.
- 
-These values allow quick adjustments without leaving the main decoding screen.
+* **Frequency**: The center frequency to receive on. Frequency step is 100 Hz. Adjustable via the encoder knob or on-screen numpad.
+* **RF Amp** (0 or 1): Enables/disables the internal RF amplifier.
+* **LNA gain** (0–40): Low-noise amplifier gain. See [Receive Quality Issues](Help!-Im-not-receiving-anything!---Receive-Quality-Issues#description-of-the-gain-settings).
+* **VGA gain** (0–62): Variable-gain amplifier gain. See [Receive Quality Issues](Help!-Im-not-receiving-anything!---Receive-Quality-Issues#description-of-the-gain-settings).
+* **RSSI**: Signal strength indicator.
+* **Volume**: Audio output volume. The received audio (mark/space tones) is passed to the speaker or headphone output.
+* **Baud**: Sets the expected symbol rate. Options: `Auto`, `45`, `45.45`, `50`, `75`, `100`, `110`, `150`, `200` bps. See [Auto-Baud](#auto-baud) below.
 
 ## Decoded Text Area
 
-- Displays live decoded **RTTY characters**.
-- Includes:
-  - Plain text output
-  - Control characters
-  - Signal artifacts during tuning or weak reception
-- Updates continuously as new data is received.
+The main body of the screen is a scrolling text console that displays decoded Baudot/ITA2 characters in real time. Both letter and figure shift states are handled automatically. The console does not auto-scroll — new text appends at the current position.
 
-This area is optimized for readability and real-time monitoring.
+## Shift
 
-## Typical Use Case
+The frequency shift between mark and space is fixed at **170 Hz**. This is the standard narrow shift used by most amateur radio RTTY and many commercial RTTY stations. The shift is not user-configurable in this app.
 
-- Tune to an RTTY frequency.
-- Adjust **AMP**, **LNA**, and **VGA** for best signal quality.
-- Set **Volume** for comfortable audio monitoring.
-- Observe decoded text directly in the main display.
+## Auto-Baud
 
-## Summary
+When **Baud** is set to `Auto`, the decoder measures incoming pulse widths and continuously refines its estimate of the symbol rate. It starts with a default of approximately **45.45 baud** (the most common RTTY rate) and updates as more signal is received.
 
-RTTY RX provides:
-- Minimal, information-dense UI
-- Real-time RTTY decoding
+The auto-baud algorithm uses a fast-lock approach: a new baud estimate is accepted after 3 consecutive pulses agree with a candidate width. If no signal is detected for approximately 0.5 seconds (12,000 samples at 24 kHz), the baud estimate resets to the 45.45 baud default.
 
-Ideal for amateur radio operators, signal monitoring, and digital communications enthusiasts.
+When a specific baud rate is selected, baud detection is bypassed and the decoder locks immediately to the configured rate. This results in faster and more reliable locking when the transmission rate is known in advance.
+
+## Squelch and Polarity
+
+Squelch is automatic and based on the measured spread between the mark and space signal levels. It opens when spread exceeds a threshold and closes when the signal fades — there is no manual squelch control.
+
+Polarity (which tone is mark and which is space) is also detected and corrected automatically. If only one tone is received continuously for more than ~0.3 seconds, the decoder flips polarity and resets the UART state machine.
+
+## Signal Processing
+
+The baseband runs at 3.072 MHz and passes through three decimation stages to reach a final demodulation rate of 24 kHz (3.072 MHz → 384 kHz → 48 kHz → 24 kHz). FM demodulation is used to discriminate between the mark and space frequencies, followed by envelope tracking, a Schmitt trigger slicer, and a 5-bit asynchronous UART state machine to extract Baudot characters.
+
+## Settings Persistence
+
+The selected baud rate is saved to `rx_rtty.ini` on the SD card when **App Settings** is enabled in the global [Settings](Settings#app-settings) menu.
