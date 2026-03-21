@@ -1,25 +1,50 @@
-The following is based on extracts from HackRF Documentation that can be found [here.](https://hackrf.readthedocs.io/en/latest/)
+Receiver apps decode, display, or log radio signals. The list below covers all receiver apps currently in Mayhem. For signal quality and gain guidance that applies to all receiver apps, see [Receive Quality Issues](Help!-Im-not-receiving-anything!---Receive-Quality-Issues).
 
-## What is the minimum signal power level that can be detected by HackRF?
-This isn’t a question that can be easily answered for a general purpose SDR platform such as HackRF. Any answer would be very specific to a particular application, and is determined by many factors including:
+## Receiver Apps
 
+| App | Description |
+|-----|-------------|
+| [ADS-B](Automatic-dependent-surveillance–broadcast-(ADS-B)) | Decodes 1090 MHz ADS-B aircraft transponder broadcasts: callsign, position, altitude, speed |
+| [AFSK](AFSK) | Decodes Audio Frequency Shift Keying (Bell 202 / 1200 baud) — used for APRS and similar packet radio |
+| [AIS Boats](AIS-Boats) | Decodes Automatic Identification System (AIS) maritime vessel traffic on 161.975 / 162.025 MHz |
+| [Analog TV](Analog-TV-Receiver) | Receives analogue television video (PAL/NTSC) |
+| [APRS RX](APRS-RX) | Decodes APRS position reports and messages on 144.800 MHz (EU) / 144.390 MHz (US) |
+| [Audio](Audio-Receivers) | General-purpose audio receiver: AM, NFM, WFM, DSB, LSB, USB |
+| [BLE RX](Bluetooth-Low-Energy-Receiver) | Scans and decodes Bluetooth Low Energy 2.4 GHz advertisement packets |
+| [Detector](Detector) | Wideband signal presence detector with configurable squelch |
+| [ERT Meter](ERT) | Decodes Encoder Receiver Transmitter (ERT) utility meter transmissions (IDM/SCM) |
+| [Flex Rx](Flex-Rx) | Decodes FLEX paging protocol (1600 / 3200 / 6400 baud) |
+| [Fox Hunt](Fox-Hunt) | Signal direction-finding aid: displays received signal level for manual fox-hunting / RDF |
+| [FPV Detect](FPV-Detect) | Detects FPV drone video transmitters in the 5.8 GHz band |
+| [gfxEQ](gfxEQ) | Graphic equaliser-style spectrum display for audio signals |
+| [Level](Level) | Simple RSSI level meter for measuring received signal strength at a given frequency |
+| [Looking Glass](Looking-Glass) | Wideband spectrum sweep: scans up to several hundred MHz and displays a waterfall |
+| [Morse RX](Morse-RX) | Decodes Morse code (CW) to text |
+| [NOAA](NOAA) | Receives NOAA weather satellite APT audio for image reconstruction |
+| [NRF](decoder-for-NRF24L01) | Decodes 2.4 GHz nRF24L01 wireless packets |
+| [POCSAG](POCSAG-Receiver) | Decodes POCSAG numeric and alphanumeric pager messages (512 / 1200 / 2400 baud) |
+| [ProtoView](ProtoView) | Generic OOK/ASK signal visualiser and protocol analyser with waveform zoom |
+| [Radiosonde](Radiosonde) | Decodes RS41, M10, M20, and M2K2 weather balloon telemetry (temperature, humidity, GPS) |
+| [Radio](Radio) | FM/AM broadcast radio receiver with audio output |
+| [RTTY RX](RTTY-RX) | Decodes RTTY (Baudot/ITA2) at standard baud rates (45–200 baud) |
+| [Scanner](Scanner) | Frequency list scanner with squelch-based channel locking |
+| [Search](Search) | Wideband FFT-based signal search across a configurable frequency range |
+| [SSTV Rx](SSTV-Rx) | Decodes Slow Scan Television (SSTV) image transmissions (Scottie, Martin, SC2 modes) |
+| [SubCar](SubCar) | Decodes sub-GHz car remote keyless entry signals (Suzuki, VW, Subaru, Kia, Ford, Fiat, BMW) |
+| [SubGhzD](SubGhzD) | Decodes sub-GHz OOK/AM remote controls across 44 protocols |
+| [Time Sink](Time-Sink) | Time-domain waveform viewer (oscilloscope): plots the I component of the IQ stream |
+| [TPMS Rx](TPMS-Rx) | Decodes Tire Pressure Monitoring System (TPMS) sensor transmissions at 315 / 433.9 MHz |
+| [Weather](Weather) | Decodes wireless weather station sensors (26 protocols; temperature, humidity) |
+| [WeatherFax (WeFax)](WeatherFax) | Receives HF weather fax (radiofax) image broadcasts |
 
-* **Modulation:** The Modulation Depth and type used (M)
-* **Frequency:** That is used (F).
-* **Software:** that is designed (S). 
-* **Configuration:**  of the App (C ).
-* **Bit error rate:** The % error experienced (E).
+## HackRF Receive Power Limits
 
-Changing any of those variables (M, F, S, C, or E) would change the answer to the question. Even a seemingly minor software update might result in a significantly different answer. To learn the exact answer for a specific application, you would have to measure it yourself.
-The Receivers Apps have a variable sensitivity to radio signals, and it should be considered that The HackRF has a much weaker performance compared to an optimised radio system designed to operate at set frequencies. In addition, it will be open to interference and spurious signals as it does not have any RF filtering. This would need to be provided by the addition of External filters. There are many relatively cheap ones available to purchase with good performance.
+The maximum safe RX input power for HackRF One is **−5 dBm** with the internal front-end amplifier enabled. Exceeding this level can cause permanent damage to the preamplifier IC — see [Preamplifier IC replacement](Preamplifier-IC-replacement) for repair notes.
 
-These specifications can be used to roughly determine the suitability of HackRF for a given application. Testing is required to finely measure performance in an application. Performance can typically be enhanced significantly by selecting an appropriate antenna, external amplifier, and/or external filter for the application.
+With the RF amplifier disabled, HackRF One can in principle accept up to 10 dBm. However, a software error or accidental amplifier enable could still cause damage at that level. Using an external attenuator is safer than relying on the amplifier being off.
 
-## What is the Receive Power of HackRF?
-The maximum RX power of HackRF One is -5 dBm. Exceeding -5 dBm can result in permanent damage! This is often seen, see notes on [Preamplifier IC replacement](https://github.com/portapack-mayhem/mayhem-firmware/wiki/Preamplifier-IC-replacement).
+## Receiver Sensitivity
 
-In theory, HackRF One can safely accept up to 10 dBm with the front-end RX amplifier disabled. **However, a simple software or user error could enable the amplifier, resulting in permanent damage.** It is better to use an external attenuator than to risk damage.
+HackRF is a general-purpose SDR platform, not an optimised narrowband receiver. Actual sensitivity depends on the modulation type and depth, the operating frequency, the software and app configuration, and the acceptable bit error rate. Because any of these variables affects the result, there is no single answer for minimum detectable signal level — it must be measured for each specific application.
 
-
-
-
+Performance can typically be improved significantly by choosing an appropriate antenna, adding an external low-noise amplifier, or adding an external bandpass filter for the frequency of interest. HackRF has no built-in RF filtering, making it susceptible to out-of-band interference without external filtering.
