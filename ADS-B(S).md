@@ -1,54 +1,60 @@
 ## WARNING
 
-* This application is intended solely for **experimental** purposes. It should not be used for **any other reason**.
-* It is your responsibility to adhere to all local, state, national, and international laws while conducting **experiments** with this application. Any illegal activities are strictly prohibited.
-* This application is not designed for use by individuals under the age of 18. By conducting an **experiment** with this application, you confirm that you are of legal age in your jurisdiction.
-* All **experiments** conducted using this application are done at your own risk. We are not liable for any damages or losses that may occur as a result of your use.
-* We do not and had never provide(d) any form of assistance or support for your **experiments**. You are solely responsible for any outcomes or consequences that may arise.
-* By using this application, you agree to indemnify and hold harmless the developers and all associated parties from any and all claims, damages, losses, liabilities, costs, and expenses (including legal fees) arising out of your use of this application or your violation of these terms.
-* This application is provided "as is" without warranty of any kind, either express or implied, including, but not limited to, the warranties of any case.
-* We reserve the right to modify these terms and conditions at any time without prior notice. Your continued use of this application following any changes signifies your acceptance of our updated terms.
+> **This is a potentially dangerous app. HackRF can generate valid ADS-B messages that, if radiated, can affect how real aircraft and navigation systems perceive each other. It must only be used in a completely closed RF environment with no live transmission into open air.**
 
+* This application is intended solely for **experimental** purposes. It must not be used for any other reason.
+* It is your responsibility to comply with all local, state, national, and international laws while using this application. Any illegal activities are strictly prohibited.
+* This application is not suitable for use by individuals under the age of 18.
+* All experiments conducted with this application are done entirely at your own risk. The developers are not liable for any damages or losses that may result.
+* No form of assistance or support is provided for experiments conducted with this application. You are solely responsible for all outcomes and consequences.
+* By using this application, you agree to indemnify and hold harmless the developers and all associated parties from any and all claims, damages, losses, liabilities, costs, and expenses arising from your use of this application or violation of these terms.
+* This application is provided "as is" without warranty of any kind, express or implied.
 
-## **This is a potentially dangerous App. The HackRF could be used to generate valid ADS-B messages and if these are radiated then it could effect both how aircraft and navigation systems see each other. Therefore, it should only be used in a closed RF environment or when there is no direct transmission.**
+---
 
-The Key Items on the App that can be selected with the cursor and changed with the encoder knob are:
+ADS-B TX generates and transmits ADS-B Mode S messages at 1090 MHz, simulating an aircraft transponder. The transmitted frames can carry position, callsign, velocity, and squawk code data, which will be visible to ADS-B receivers and applications in range.
 
-* **Title bar:** The usual Items may be changed and displayed.
-* **Tab pages:** The Tab pages for the settings that are can be selected are **Position, Callsign, Speed, Squawk**. This data is not held in persistent memory except for the frequency.
+The ICAO24 address field is **shared across all four tabs** and is always active. The four tabs each add an independently toggleable message type to the transmission. Settings entered on each tab are **not saved to persistent memory** — only the TX frequency, gain, and RF amp settings are retained between sessions (via `tx_adsb.ini`).
+
+## ICAO24 (All Tabs)
+
+* **ICAO24**: The 6-digit **hexadecimal** address that uniquely identifies the transmitting aircraft (e.g. `4CA1E0`). This 24-bit code, sometimes called the Mode S address, is assigned to each registered aircraft. Enter using the encoder knob on each hex digit.
 
 ## Position Tab
-**ICAO24:**  This code is selected with rotary encoder to enter the 6 digit numeric  number. This is sometimes called the Mode S code and is a 24-bit unique number that is assigned to each vehicle or object that can transmit ADS-B messages. It is usually transmitted by aircraft but some airport ground vehicles and multi-lateration towers also have ICAO24 codes assigned to them.
-Transmit position: this is a tick box to enable the transmission of Alt. Lat. Lon
-* **Alt:** Sets height in feet.
-* **Lat:**  Setting of Latitude is in Degrees Minutes and Second and set with encoder knob. The numeric value is given to the right hand side 
-* **Lon:** Setting of Longitude is in Degrees Minutes and Second and set with encoder knob. The numeric value is given to the righthand side.
-* **Set from Map:** the Lat and long can be set form the map view and using the touch screen if desired. Note to save the value is a “OK” button but this is hidden behind the Digital values of the Lat and Lon. But if you touch this, are it will appear.
+
+Enable **Transmit position** to include airborne position messages (DF17 Type 9–18).
+
+* **Alt**: Altitude in feet. Range: −1000 to 50000 ft.
+* **Lat**: Latitude in Degrees° Minutes' Seconds". Degrees: −90 to +90; Minutes: 0–59; Seconds: 0–59. The decimal degree equivalent is displayed to the right.
+* **Lon**: Longitude in Degrees° Minutes' Seconds". Degrees: −180 to +180; Minutes: 0–59; Seconds: 0–59. The decimal degree equivalent is displayed to the right.
+* **Set from map**: Opens the map view. Tap the desired location on the touchscreen to transfer its coordinates into the Lat/Lon fields. An **OK** button confirms the selection — it is initially hidden behind the coordinate readout but appears when that area is tapped.
 
 ## Callsign Tab
-* **Transmit callsign:** This is a tick box to turn on the transmission of the [Callsign](https://en.wikipedia.org/wiki/Aviation_call_signs). The callsign is entered in the text pad and is 8 characters long. 
+
+Enable **Transmit callsign** to include aircraft identification messages (DF17 Type 1–4).
+
+* **Callsign**: Up to 8 characters. Tap the callsign button to open the text entry pad. Default: `TEST1234`.
 
 ## Speed Tab
-* **Transmit speed:** This is a tick box to turn on the transmission of the speed. 
-* **Speed:** The value is selected and the rotary encoder is used to select the value 0-999kn, unit: knots.
-* **Bearing:** The value is selected and the rotary encoder is used to select the value 0-359 Degrees. (to be more friendly user, the input bearing angle direction is also displayed in the top right Compas circle UI)
-* **Vertical Rate:** The value is selected and the rotary encoder is used to select the value -4096 to +4096 ft/min in steps of 64 (following the encoding standard). It indicates the vertical rate speed of the plane (+) climbing , (-) descending. In real plane ,that Vr source data information can come from GNSS or Barometric altitude equipment. In mayhem fw , we are simulating a fix source from GNSS. Example about climb vert. rate (+) : The [Cessna 172](https://en.wikipedia.org/wiki/Cessna_172) is a four-seat aircraft. At maximum weight it has a VY of 75 kn (139 km/h) [indicated airspeed](https://en.wikipedia.org/wiki/Indicated_airspeed)[[4]](https://en.wikipedia.org/wiki/Rate_of_climb#cite_note-4) providing a rate of climb of 721 ft/min (3.66 m/s) ). Example about descend vert. rate (-): The profile varies from airport to airport, but generally, around five miles from the runway, the airplane is at landing speed, with slats/flaps in the landing position, vertical descent speed less than 1,000 feet per minute and the engines powered up properly.
 
-## Squawk Tab 
-* **Transmit squawk:** This is a tick box to turn on the transmission of the [Squawk](https://en.wikipedia.org/wiki/List_of_transponder_codes) code. 
-* **Squawk:** A discrete transponder code (often called a squawk code), can be selected with rotary encoder and has specific meanings. The system identifies an aircraft through a four-digit octal number. (each digit number from 0-7), which provides up to 4.096 possilbe codes.  The squawk code range is from 0-7777.  
-Squawk codes are usually random, but there are a handful of specialized squawk codes that are reserved for unique or specialized situations or aircraft.  https://en.wikipedia.org/wiki/List_of_transponder_codes
+Enable **Transmit speed** to include airborne velocity messages (DF17 Type 19).
 
-Some public  pilot user interface equipment examples (from Wikipedia),
+* **Speed**: Ground speed in knots. Range: 0–999 kn, step 5.
+* **Bearing**: Ground track angle. Range: 0–359°, step 1. The compass rose in the upper-right corner shows the selected direction visually.
+* **Vertical rate**: Climb/descent rate in feet per minute. Range: −4096 to +4096 ft/min, step 64 (per the ADS-B encoding standard). Positive values indicate climbing, negative values descending. The source is simulated as GNSS-derived.
 
+## Squawk Tab
+
+Enable **Transmit squawk** to include Mode A identity replies (DF17 squawk).
+
+* **Squawk**: A 4-digit **octal** transponder code (each digit 0–7), giving 4096 possible codes (0000–7777). Certain codes carry standard meanings: 7700 = general emergency, 7600 = radio failure, 7500 = hijack.
+
+## Common Controls (Bottom Bar)
+
+* **Frequency**: Fixed at **1090.000 MHz** (the international ADS-B frequency). Editable but must not be changed for valid ADS-B simulation.
+* **LNA gain** (0–47 dB) and **RF Amp** (0 or 14 dB): Standard TX gain controls.
+* **Start / Stop**: Begins or ends the transmission. All enabled tabs transmit their frames in a repeating cycle.
  
 ![image](https://user-images.githubusercontent.com/86470699/210870176-ab71e12e-90ce-42a2-a90d-762e878aa835.png)
 ![image](https://user-images.githubusercontent.com/86470699/210870689-397eed6d-dba5-4664-bbd6-ca0afbba5e92.png)
 
-
-
-## Common to all Tabs 
-* **Frequency:** At the lower part of the App is the Frequency setting. This is stored in persistent memory 
-* **Step size:** This is next to the frequency and allows the selection of the standard step sizes.
-* **Gain:** The gain setting are below the frequency and marked (0-47) LNA(IF) and AMP 0=0db or 1=14dB.
-* **Start:** This button starts the transmission and if pressed again can stop the transmission.
