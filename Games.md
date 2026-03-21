@@ -1,10 +1,16 @@
-# Introduction
+Mayhem includes several games playable directly on the PortaPack without any radio activity.
 
-Thanks to a few fellow contributors, we can now have a bit more fun on our devices and play games !
-
-Enjoy: 
-- [Breakout](https://github.com/portapack-mayhem/mayhem-firmware/wiki/Breakout)
-- [Pacman](https://github.com/portapack-mayhem/mayhem-firmware/wiki/Pac%E2%80%90Man)
-- [Snake](https://github.com/portapack-mayhem/mayhem-firmware/wiki/Snake)
-- [Tetris](https://github.com/portapack-mayhem/mayhem-firmware/wiki/Tetris)
-- [Doom](https://github.com/portapack-mayhem/mayhem-firmware/wiki/Doom)
+| Game | Description |
+|------|-------------|
+| [Battleship](Battleship) | Two-player naval strategy game played over RF between two PortaPack devices using POCSAG2 |
+| [Blackjack](Blackjack) | Classic casino card game against an automated dealer |
+| [Breakout](Breakout) | Classic brick-breaking arcade game |
+| [2048](2048) | Sliding tile puzzle — merge matching tiles to reach 2048 |
+| [Dino Game](Dino-Game) | Endless runner — jump and duck to avoid obstacles |
+| [Doom](Doom) | Port of the classic first-person shooter |
+| [Morse Practice](Morse-Practice) | Morse code keying trainer with automatic dit/dah detection and audio feedback |
+| [Morse P](Morse-P) | Morse code practice game |
+| [Pac‐Man](Pac%E2%80%90Man) | Classic maze arcade game |
+| [Snake](Snake) | Classic snake game |
+| [Space Invaders](Space-Invaders) | Classic fixed-shooter arcade game with Easy/Hard difficulty |
+| [Tetris](Tetris) | Classic falling block puzzle game |
