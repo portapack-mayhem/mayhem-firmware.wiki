@@ -4,6 +4,7 @@ Receiver apps decode, display, or log radio signals. The list below covers all r
 
 | App | Description |
 |-----|-------------|
+| [ACARS](ACARS) | Decodes ACARS aircraft data link messages on VHF (default 131.825 MHz): registration, flight ID, label, and free-text payload |
 | [ADS-B](Automatic-dependent-surveillance–broadcast-(ADS-B)) | Decodes 1090 MHz ADS-B aircraft transponder broadcasts: callsign, position, altitude, speed |
 | [AFSK](AFSK) | Decodes Audio Frequency Shift Keying (Bell 202 / 1200 baud) — used for APRS and similar packet radio |
 | [AIS Boats](AIS-Boats) | Decodes Automatic Identification System (AIS) maritime vessel traffic on 161.975 / 162.025 MHz |
@@ -12,6 +13,7 @@ Receiver apps decode, display, or log radio signals. The list below covers all r
 | [Audio](Audio-Receivers) | General-purpose audio receiver: AM, NFM, WFM, DSB, LSB, USB |
 | [BLE RX](Bluetooth-Low-Energy-Receiver) | Scans and decodes Bluetooth Low Energy 2.4 GHz advertisement packets |
 | [Detector](Detector) | Wideband signal presence detector with configurable squelch |
+| [EPIRB RX](EPIRB-RX) | Decodes 406 MHz distress beacon transmissions (EPIRB, PLB, ELT) with BCH error correction and map display |
 | [ERT Meter](ERT) | Decodes Encoder Receiver Transmitter (ERT) utility meter transmissions (IDM/SCM) |
 | [Flex Rx](Flex-Rx) | Decodes FLEX paging protocol (1600 / 3200 / 6400 baud) |
 | [Fox Hunt](Fox-Hunt) | Signal direction-finding aid: displays received signal level for manual fox-hunting / RDF |
