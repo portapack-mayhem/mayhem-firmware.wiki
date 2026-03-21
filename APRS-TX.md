@@ -84,7 +84,7 @@ The default frequency in the app is 144.390 MHz. Change it using the on-screen k
 
 **ISS note:** Packets sent to 145.825 MHz during an ISS pass are relayed by the onboard APRS digipeater and can be received worldwide. Use ARISS as the path instead of WIDE1-1. Check current ISS pass times for your location before attempting.
 
-⚠️ Transmitting to the ISS requires the same valid amateur radio license as any other APRS operation. Using the ISS digipeater with a fictional callsign is a violation of both national regulations and ITU Radio Regulations Article 25. The ARISS organization monitors activity on 145.825 MHz. See the [ARISS website](https://www.ariss.org) for schedules and guidelines.
+**⚠️ Transmitting to the ISS requires the same valid amateur radio license as any other APRS operation. Using the ISS digipeater with a fictional callsign is a violation of both national regulations and ITU Radio Regulations Article 25. The ARISS organization monitors activity on 145.825 MHz. See the [ARISS website](https://www.ariss.org) for schedules and guidelines.
 
 ## Gain settings
 
