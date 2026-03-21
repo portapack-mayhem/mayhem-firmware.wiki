@@ -1,21 +1,56 @@
-The following are Extracts from HackRF Documentation that can be found [here.](https://hackrf.readthedocs.io/en/latest/). This applies to all Transmissions using  the HackRF/ PortaPack.
+> **Before you transmit, know your local laws. HackRF One has not been tested for compliance with regulations governing the transmission of radio signals. You are responsible for using your HackRF One legally.**
 
+Transmitter apps generate and broadcast RF signals. The list below covers all transmitter apps currently in Mayhem.
 
-## What is the Transmit Power of HackRF?
-HackRF One’s absolute maximum TX power varies by operating frequency:
-* 1 MHz to 10 MHz: 5 dBm to 15 dBm, generally increasing as frequency increases.
-* 10 MHz to 2150 MHz: 5 dBm to 15 dBm, generally decreasing as frequency increases.
-* 2150 MHz to 2750 MHz: 13 dBm to 15 dBm.
-* 2750 MHz to 4000 MHz: 0 dBm to 5 dBm, decreasing as frequency increases.
-* 4000 MHz to 6000 MHz: -10 dBm to 0 dBm, generally decreasing as frequency increases.
-Through most of the frequency range up to 4 GHz, the maximum TX power is between 0 and 10 dBm. The frequency range with best performance is 2150 MHz to 2750 MHz.
+## Transmitter Apps
 
-## What gain controls are provided by HackRF?
-HackRF  provides two TX gain controls are  LNA (I)  (0 to 47 dB in 1 dB steps) and RF AMP (0 or 14 dB)
+| App | Description |
+|-----|-------------|
+| [ADS-B(S) TX](ADS-B(S)) | Transmits ADS-B Mode S aircraft transponder frames — for simulation and testing only |
+| [APRS TX](APRS-TX) | Transmits APRS position reports and messages using Bell 202 AFSK at 1200 baud |
+| [BHT Xy/EP](BHT) | Transmits BHT pager protocol (Xy and EP variants) |
+| [BLE TX](Bluetooth-Low-Energy-Transmitter) | Transmits Bluetooth Low Energy 2.4 GHz advertisement packets |
+| [BLESpam](BLESpam) | Transmits spoofed BLE advertisement packets (Apple, Google, Samsung pairing popups) |
+| [Burger Pager](Burger-Pager) | Transmits signals for restaurant guest pager systems |
+| [CVS Spam](CVS-Spam) | Transmits CVS pharmacy pager / call system signals |
+| [EPIRB TX](EPIRB-TX) | Transmits 406 MHz EPIRB (Emergency Position-Indicating Radio Beacon) test signals |
+| [FlipperTX](FlipperTX) | Transmits sub-GHz signals from Flipper Zero `.sub` capture files |
+| [GPS Sim](GPS-Sim) | Transmits a simulated GPS L1 C/A signal to spoof GPS receiver position |
+| [Hopper](Hopper) | Frequency hopper: transmits a carrier that sweeps across a configurable frequency list |
+| [Jammer](Jammer) | Transmits noise across a frequency range to disrupt communications — use responsibly and legally |
+| [LGE Tool](LGE-Tool) | Transmits LG Electronics service signals |
+| [MDC TX](MDC-TX) | Transmits MDC-1200 ANI/PTT ID bursts used in analogue radio systems |
+| [Morse TX](Morse-TX) | Encodes text to Morse code (CW) and transmits it as a keyed carrier |
+| [OOK](OOK) | Transmits raw On-Off Keying (OOK/ASK) patterns for sub-GHz remote control signals |
+| [OOK Editor](OOK-Editor) | Graphical editor for composing and transmitting custom OOK bit patterns |
+| [P25 TX](P25-Tx) | Transmits Project 25 (APCO P25) Phase 1 FDMA digital voice frames |
+| [POCSAG TX](POCSAG-Tx) | Transmits POCSAG pager messages (numeric and alphanumeric) at 512 / 1200 / 2400 baud |
+| [RDS](RDS) | Transmits Radio Data System (RDS) data embedded in an FM carrier |
+| [Replay](Replay) | Replays a previously captured `.C16` or `.C8` IQ recording |
+| [RTTY TX](RTTY-TX) | Transmits RTTY (Baudot/ITA2) text at standard baud rates |
+| [SAME TX](SAME-TX) | Transmits Specific Area Message Encoding (SAME/EAS) emergency alert headers |
+| [Soundboard](Soundboard) | Transmits FM-modulated audio from `.WAV` files stored on the SD card |
+| [Spectrum Painter](Spectrum-Painter) | Transmits a signal whose spectrogram draws an image visible on a spectrum analyser |
+| [SSTV](SSTV) | Transmits Slow Scan Television (SSTV) image transmissions (Scottie, Martin modes) |
+| [TEDI/LCR](LCR) | Transmits TEDI/LCR train identification and signalling protocol messages |
+| [TouchTunes](TouchTunes) | Transmits TouchTunes jukebox IR-over-RF remote control signals |
 
-## Use of HackRF 
-Overall, the output power is enough to perform over-the-air experiments at close range or to drive an external amplifier. If you connect an external amplifier, you should also use an external bandpass filter for your operating frequency.Note there are no Filters in the HackRF to limit spurious transmissions  and this must be provided by external circuitry.
+## HackRF Transmit Power
 
-## WARNING
-**_Before you transmit, know your laws. HackRF One has not been tested for compliance with regulations governing transmission of radio signals. You are responsible for using your HackRF One legally._**
+HackRF One output power varies significantly across its frequency range:
 
+| Frequency range | Approximate TX power |
+|-----------------|----------------------|
+| 1 MHz – 10 MHz | 5 to 15 dBm, increasing with frequency |
+| 10 MHz – 2150 MHz | 5 to 15 dBm, decreasing with frequency |
+| 2150 MHz – 2750 MHz | 13 to 15 dBm (best performance region) |
+| 2750 MHz – 4000 MHz | 0 to 5 dBm, decreasing with frequency |
+| 4000 MHz – 6000 MHz | −10 to 0 dBm, decreasing with frequency |
+
+Through most of the range below 4 GHz the output power falls between 0 and 10 dBm. The 2150–2750 MHz band delivers the highest and most consistent output.
+
+## TX Gain Controls
+
+HackRF provides two TX gain stages: the **LNA (IF) gain** (0 to 47 dB in 1 dB steps) and the **RF amplifier** (0 dB or 14 dB). Both are adjustable in Mayhem's transmitter apps via the Amp and LNA fields in the title bar area.
+
+The output power is sufficient for close-range over-the-air experiments and for driving an external power amplifier. If you add an external amplifier, also add an external bandpass filter matched to your operating frequency — HackRF has no built-in filtering and will otherwise radiate harmonics and spurious emissions.
