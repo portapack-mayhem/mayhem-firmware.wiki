@@ -27,7 +27,7 @@ The following car key fob protocols are currently implemented:
 | Suzuki | Suzuki |
 | VW | Volkswagen (button IDs: Lock, Unlock, Trunk, Panic, combinations) |
 | Subaru | Subaru |
-| Kia V0–V5 |
+| Kia V0–V5 | KIA |
 | Ford V0 | Ford |
 | Fiat V0 | Fiat |
 | BMW V0 | BMW |
