@@ -1,37 +1,56 @@
-This application calculates the optimal antenna length for any specific frequency you may input, displaying the result in both **Metric** and **Imperial** units. 
+The **Antenna Length** calculator computes the optimal antenna length for any given frequency, displayed in both metric and imperial units. It also shows how many elements to extend for each of your saved telescopic antennas.
 
-You can also change the wave type from a preset list of divisors including full, half, quarter waves (and other divisors) which is handy for choosing an appropriate antenna (if not the best one -a.k.a full wave one-).
+This is an [[External-apps-informations|external app]] (`.ppma` file on the SD card).
 
-**NEWBIE NOTE**: The need for selecting the right ("tuned" or "matched") antenna for each frequency is of paramount importance, otherwise the RX or TX will be less than optimal, and under some circumstances (such as grossly mismatched antenna under high power TX) you could even  end up damaging your equipment (this is true for all radio TX equipment).
+> [!WARNING]
+> Selecting the right ("tuned" or "matched") antenna for each frequency is of paramount importance — otherwise RX or TX will be less than optimal. Under some circumstances, such as a grossly mismatched antenna during high power TX, you could end up damaging your equipment. This applies to all radio TX equipment.
 
-## Adding your own antennas
+## Controls
 
-This Antenna calculator app goes a step further, by calculating and displaying in simple terms how much you should extend any pre-defined telescopic antenna you may own, which is of great help while doing some field work and having to resource to whatever Antennas you included on your kit.
+| Field | Description |
+|-------|-------------|
+| **Frequency** | Target frequency. Adjust with the encoder; step size is 1 MHz. |
+| **Wave** | Antenna type / fraction of a wavelength to calculate. |
+| **Metric** | Calculated length in meters and centimeters. |
+| **Imperial** | Calculated length in feet and inches. |
 
-For this to work, you will need a microSD card inserted on your Portapack. A simple text file with the antennas you use needs to be present under /WHIPCALC/ANTENNAS.TXT
+## Wave Type Options
 
-### ANTENNAS.TXT example
+| Option | Fraction | Notes |
+|--------|----------|-------|
+| Full | 1 | Full wavelength |
+| Half | 1/2 | Common dipole |
+| Quarter | 1/4 | **Default** — common whip/monopole |
+| 3/4 | 3/4 | |
+| 1/8 | 1/8 | |
+| 3/8 | 3/8 | |
+| 5/8 | 5/8 | Popular for VHF/UHF gain |
+| 7/8 | 7/8 | |
 
+## Telescopic Antenna Guidance
+
+Below the calculated length, the app shows how many **elements** to extend on each of your saved telescopic antennas to reach the target length.
+
+For example: `ANT500: 3 1/4 elements` means extend 3 full sections plus roughly a quarter of the next.
+
+If no `ANTENNAS.TXT` file is found on the SD card, the app falls back to the built-in **ANT500** antenna only.
+
+## Adding Your Own Antennas
+
+Place a file at `WHIPCALC/ANTENNAS.TXT` on the SD card. Lines starting with `#` are comments.
+
+**Format:** `label,element1_mm,element2_mm,...`
+
+Each element value is the total extended length in millimeters when that section is fully extended.
+
+### Example ANTENNAS.TXT
 ```
-#antenna label,elements length in mm, separated by a commas
+#antenna label,elements length in mm, separated by commas
 ANT700,95,134,175,206,230,245
 ANT500,185,315,450,586,724,862
 TELESCOPIC,118,183,253,326,399,476
 Cheap 11cm,118,183,253,326,399,476
 ```
-
-The txt file syntax is self-explanatory with the included comment on top of it.
-
-## Telescopic
-* ANT500 
-* ANT700
-* Generic Telescopic H2 (12 cm)
-* Generic Telescopic H1 
-
-## Fixed
-* Magnetic fixed 
-* [GPS](https://www.aliexpress.com/item/32962871982.html): 1575.42 MHz
-* Baofeng
 
 # References
 Episode 44: telescopic antenna of the HackRF (The RF Noob)
