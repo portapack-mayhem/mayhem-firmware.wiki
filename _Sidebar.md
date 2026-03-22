@@ -3,6 +3,22 @@
 [**How to collaborate**](How-to-collaborate)  
 [**Contributing Guidelines**](Contributing-Guidelines)  
 [**How to ask questions correctly**](How-to-ask-questions-in-correct-way)  
+
+## Hardware
+* [Description of the hardware](Hardware-overview)
+  * Enclosure/cases
+     * [3d printed enclosure](3d-printed-enclosure)
+* Repairs
+  * [Replace AMP](Preamplifier-IC-replacement)
+  * [SMD buttons and caps](Push-buttons-and-button-caps)
+  * [Encoder knob](Encoder)
+  * [SMA Connector replacement or removal](SMA-connector-replacement-or-removal)
+* Mods
+  * [Add GPIO TO H2](Add-GPIO-to-H2)
+  * [Internal speaker](Internal-speaker)
+  * [USB‐C charging modification for older HackRF boards](USB‐C-charging-modification-for-older-HackRF-boards)
+
+
 ## User manual
 * [First steps](First-steps)
   * [About firmwares](About-firmwares)
@@ -18,13 +34,6 @@
 * [Firmware update procedure](Update-firmware)
   * [Flash Mayhem onto bare HackRF](Flash-Mayhem-onto-bare-HackRF)
   * [Updating the Xilinx CPLD on hackrf board](Updating-the-Xilinx-CPLD-on-hackrf-board)
-* [Description of the hardware](Hardware-overview)
-  * Enclosure/cases
-     * [3d printed enclosure](3d-printed-enclosure)
-  * [Internal speaker](Internal-speaker)
-  * [SMD buttons and caps](Push-buttons-and-button-caps)
-  * [Encoder knob](Encoder)
-  * [SMA Connector replacement or removal](SMA-connector-replacement-or-removal)
 * [User interface](User-interface)
   * [Splash screen](Create-a-custom-splash-screen)
   * [Title bar](title-bar)
@@ -259,9 +268,3 @@
   * [Work Needed (Future Enhancement Suggestions)](Work-needed)
   * [External App Roadmap](External-App-Roadmap)
   * [SD card](SD-card)
-## Hardware Hacks
-* Repairs
-  * [Replace AMP](Preamplifier-IC-replacement)
-* Mods
-  * [Add GPIO TO H2](Add-GPIO-to-H2)
-  * [USB‐C charging modification for older HackRF boards](USB‐C-charging-modification-for-older-HackRF-boards)
