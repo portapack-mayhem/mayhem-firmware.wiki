@@ -71,6 +71,10 @@ This provides an app for the calibration of the touch screen and alignment by fo
 You have to keep pressed for at least a second on each target for the app to guess the touch area correctly and show next target on release.
 
 ## Touchscreen Threshold
+
+<img width="240" height="320" alt="SCR_0008" src="https://github.com/user-attachments/assets/e92dd5c5-ba58-4601-91d9-7660afd3f925" />
+
+
 The touchscreen's resistance detection layer can be eventually wore out (it's inside the soft layer so use screen protector won't slow it down) by using it, or it's originally bad quality, so you maybe need to tune the threshold if you can't touch an area, or some region are kept pressing even if you are not pressing it (which causes the back light keeps on forever because the device think you are keep touching the screen)
 
 In the best case the threshold should be 1, but considering the most case that the layer already kind of damaged, we default it to 32. The threshold value range is 1 to 1023.
@@ -86,7 +90,7 @@ Settings for each app are saved in corresponding .ini files in the /SETTINGS fol
 ![SCR_0046](https://github.com/portapack-mayhem/mayhem-firmware/assets/129641948/06c05ef9-d599-49c0-8c7c-9afd2a1c4a70)
 ![SCR_0048](https://github.com/portapack-mayhem/mayhem-firmware/assets/129641948/e101d06c-7f5e-4112-a635-cbbf8c6d9bea)
 
-### blacklist
+### Blacklist
 To disable specific apps completely, a text file named "blacklist" can be created manually in the SETTINGS folder using the Notepad application.
 Unwanted applications should be listed in this file using their case-sensitive application name (text that appears under the app's screen icon), and they will be disabled (hidden) effective on the next boot.
 List one application per line.  (Requires 1.8.0+ firmware and an SD card)
@@ -153,8 +157,10 @@ Allows the sensitivity of the encoder dial position between Low, Normal, and Hig
 ![SCR_0067](https://github.com/portapack-mayhem/mayhem-firmware/assets/129641948/fcfb7208-32ce-4e06-a2cb-07b238425f2b)
 
 ## Button Speed
-Adjusts the response time when a button is held down. Three options can each be set to Normal or Fast:
 
+<img width="240" height="320" alt="SCR_0007" src="https://github.com/user-attachments/assets/85467b55-3367-4aa9-b9e6-8fd07076d2be" />
+
+Adjusts the response time when a button is held down. Three options can each be set to Normal or Fast:
 * Repeat delay — how long before a held button starts repeating
 * Repeat speed — how quickly the held button repeats
 * Long press delay — how long a button must be held to trigger a long-press action
@@ -170,6 +176,9 @@ Files may not be read or written properly if this is enabled on a slower SD card
 ## Display
 Limits the screen brightness using a software overlay (has a small performance impact when enabled). This is not a real backlight voltage change but adjusts all rendered colors — it is effective for reducing eye strain at night.
 
+<img width="240" height="320" alt="SCR_0009" src="https://github.com/user-attachments/assets/1dd6c00f-941d-43df-8db4-bb4681fc9048" />
+
+
 Available brightness levels: 12.5%, 25%, 50%.
 
 Brightness may also be adjusted by clicking the brightness icon on the status bar.
@@ -183,6 +192,8 @@ The brightness icon is the most top-right button on screen, thus you can: boot, 
 
 ## Splash settings
 Configures the splash screen shown at power-up.
+
+<img width="240" height="320" alt="SCR_0003" src="https://github.com/user-attachments/assets/2c57f656-4d39-4eca-b9d3-0443b04e94e6" />
 
 * Show splash — enable or disable the splash screen at boot.
 * Random splash on boot — if enabled, a random image from the SPLASH/ folder on the SD card is shown at each boot. If a fixed `splash.bmp` file is selected, random mode is disabled.
@@ -202,6 +213,8 @@ The Menu Color app can be used to change the background color scheme of the app 
 
 ## TX Limit
 Limits the RF transmit gain globally across all applications.
+
+<img width="240" height="320" alt="SCR_0004" src="https://github.com/user-attachments/assets/bbac886d-0df8-41d6-9e34-d833a9054563" />
 
 * Disable TX — disables all transmit functionality.
 * Disable TX Amp — disables the TX amplifier stage.
@@ -223,7 +236,8 @@ In newer firmware versions, there is also the checkbox 'Charge hint', which show
 
 The IC 'learns' when the battery is full or empty and provides the % based on the former charging cycles. If the value is unreasonable or the battery is replaced, use the 'Reset' button. This will set the history to 0 and let the IC start to learn again.
 
-![image](https://github.com/user-attachments/assets/7709cf0b-2c8c-4d2b-9c72-17a6437dfc16)
+<img width="240" height="320" alt="SCR_0006" src="https://github.com/user-attachments/assets/8c3101ba-e7d2-4a03-a4c8-5bec3db06b40" />
+
 
 ## AppManager
 Allow you to hide/unhide application, and set/unset the autostart application.
