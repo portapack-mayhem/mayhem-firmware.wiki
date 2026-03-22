@@ -1,87 +1,44 @@
 <img width="239" height="320" alt="image" src="https://github.com/user-attachments/assets/427981b0-17ad-48aa-9fb4-2a807c212a59" />
 
-## Overview
-**RTTY TX** is a radio teletype transmission application used to configure and send RTTY signals.  
-The interface exposes all critical modulation parameters while keeping transmission control simple and direct.
+RTTY TX transmits Radio TeleTYpe (RTTY) signals using Baudot/ITA2 encoding. It generates an FSK signal with configurable baud rate, frequency shift, and tone placement.
 
-## Main Screen Layout
+# Controls
 
-The screen is organized into three logical sections:
+**Baud** — Transmission speed. Options: 45, **45.45** (default), 50, 75, 100, 110, 150, 200 baud.
 
-1. **RTTY Modulation Settings (Top)**
-2. **Message Configuration (Middle)**
-3. **Transmission Control & Status Bar (Bottom)**
+**Shift** — Frequency separation between Mark and Space tones. Options: 85, **170** (default), 200, 450, 850 Hz.
 
-## RTTY Modulation Settings
+**Inverted** (checkbox, default: on) — Swaps Mark and Space tone assignments. Enabled by default to match the most common RTTY convention.
 
-The top section defines how the RTTY signal is generated:
+**Mark t** — Sets the absolute frequency offset of the Mark tone. Options:
 
-- **Baud**  
-  Transmission speed, measured in baud (symbols per second).  
-  Example: `45.45` — a common RTTY standard.
+| Label | Meaning |
+|---|---|
+| **CNT** (default) | Centered: Mark = −shift/2, Space = +shift/2 |
+| 0 | Mark at 0 Hz offset |
+| 2125 | Mark at +2125 Hz (US HF AFSK standard) |
+| −2125 | Mark at −2125 Hz |
+| 1275 | Mark at +1275 Hz |
+| −1275 | Mark at −1275 Hz |
 
-- **Shift**  
-  Frequency shift between Mark and Space tones.  
-  Example: `170 Hz`.
+The computed Mark and Space tone values (in Hz, relative to the carrier) are shown on the line below these controls. They update automatically when Shift, Mark t, or Inverted are changed.
 
-- **Inverted**  
-  Toggles Mark/Space polarity.  
-  Used for compatibility with different receivers.
+**Set message** — Opens the text entry keyboard. The message text is displayed below the button. Default: `PORTAPACK`. The message is encoded using Baudot/ITA2 (USOS disabled for maximum receiver compatibility) and transmitted once per START press.
 
-- **Mark**  
-  Mark tone frequency offset.  
-  Example: `0 Hz`.
+# RF Parameters
 
-- **Space**  
-  Space tone frequency offset.  
-  Example: `170 Hz`.
+| Parameter | Value |
+|---|---|
+| Frequency | Stored in persistent memory — typical HF RTTY: 14.080 MHz (20 m) |
+| Bandwidth | 2.048 MHz |
+| Sample rate | 2.048 MSps |
+| Stop bits | 1.5 (fixed) |
+| TX gain | 0–47 dB (LNA), 0/14 dB (AMP) |
 
-These parameters directly affect signal compatibility and decoding reliability.
+# Transmission
 
-## Message Configuration
+Press **START** to transmit. The message is sent once and transmission stops automatically when complete. Press **STOP** to abort early.
 
-- **Set message**  
-  Displays the text that will be transmitted repeatedly or on demand.
-  
-- Example message shown:  
-  `PORTAPACK`
+# Settings Persistence
 
-This area allows quick verification of the outgoing RTTY content before transmission.
-
-## Transmission Control & Status Bar
-
-Located at the bottom of the screen:
-
-- **Frequency**  
-  Current transmit frequency.  
-  Example: `433.9200 kHz`
-
-- **Gain**  
-  Transmit gain level.  
-  Controls output signal strength.
-
-- **AMP**  
-  Indicates whether the transmit amplifier is enabled.  
-  Example: `0` (off)
-
-- **START**  
-  Initiates RTTY transmission using the configured parameters and message.
-
-This bar provides immediate control over when and how the signal is transmitted.
-
-## Typical Use Case
-
-- Set **Baud** and **Shift** to match the receiving station.
-- Adjust **Inverted**, **Mark**, and **Space** if required.
-- Enter or confirm the message to transmit.
-- Verify **Frequency**, **Gain**, and **AMP** status.
-- Press **START** to begin transmitting RTTY.
-
-## Summary
-
-RTTY TX offers:
-- Full control over RTTY modulation parameters
-- Clear message preview before transmission
-- Simple, reliable transmit control
-
-Well suited for amateur radio operators, testing digital links, and RTTY demonstrations.
+Settings are saved to `tx_rtty.ini`.
