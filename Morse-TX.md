@@ -1,23 +1,48 @@
 <img width="239" height="323" alt="image" src="https://github.com/user-attachments/assets/4d3b5bee-8c9b-40d4-8d76-f520e07778dd" />
 
-The Morse App sends Morse coded message either in CW or FM. There are some pre-configured foxhunt messages , but these are not useful as  in most countries a callsign must be part of the message, or sent at regular intervals.
+Morse TX encodes a text message into Morse code and transmits it in either CW (carrier on/off keying) or FM (tone-modulated) mode.
 
-The Key Items on the App that can be selected with the cursor and changed with the encoder knob are:
+# Controls
 
-* **Title bar:** The usual Items may be changed and displayed.
-* **Foxhunt:** This tick box enables  the pre-set messages strings ( 11 of them)  that are selected on the same line  such as  “3 (MOS)”.
-* **Speed:** Select the speed of transmission in Words Per Minute. (10-45). Note the label should be “wpm” not “wps”, this is a bug.
-* **Tone:** This sets the tone for the FM transmission (0-9999).
-* **Modulation:** This is set to CW or FM.
-* **Loop:** this set the looping of the message and has a value of “Off” or 6 time settings from 5 Second to 5 Minutes.
-* **Set message:** When selected, this  brings up the a text keypad and enables the construction of a message.
-* **Frequency:** At the lower part of the App is the Frequency setting. This is stored in persistent memory. 
-* **Step size:** This is next to the frequency and allows the selection of the standard step sizes.
-* **Deviation:** This is located next to the Step size  and allows the setting  of deviation from 1 kHz to 150kHz.
-* **Gain:** The gain setting are below the frequency and marked (0-47) LNA(IF) and AMP 0=0db or 1=14dB.
-* **Transmission Progress bar:** This bar indicated the progress of the transmission. Above it is shown the transmission time based on the message length.
-* **Start:** This button starts the transmission and if pressed again can stop the transmission.
+* **Foxhunt** (checkbox): When enabled, disables the custom message field and instead uses one of 11 pre-defined fox hunt identification codes, selected with the adjacent number field (1–11). The codes are standard ARDF (Amateur Radio Direction Finding) sequences:
 
-# Important note
-Due to the way it is designed, the first 2 characters are somewhat not sent. If you encounter the problem, try prefixing your message with two characters, like 'E' and space. Example: "E MyMessageStartsHere"  (see issue [!303](https://github.com/portapack-mayhem/mayhem-firmware/issues/303) if you think you can help)
+  | # | Code | Pattern |
+  |---|------|---------|
+  | 1 | MOE | – – – – – · |
+  | 2 | MOI | – – – – – · · |
+  | 3 | MOS | – – – – – · · · |
+  | 4 | MOH | – – – – – · · · · |
+  | 5 | MO5 | – – – – – · · · · · |
+  | 6 | MON | – – – – – – · |
+  | 7 | MOD | – – – – – – · · |
+  | 8 | MOB | – – – – – – · · · |
+  | 9 | MO6 | – – – – – – · · · · |
+  | 10 | MO | – – – – – |
+  | 11 | S | · · · |
 
+* **Speed** (10–45 wpm): Transmission speed in words per minute. The time unit per dot/dash is calculated as `1200 ÷ wpm` ms. Default: 15 wpm.
+
+* **Tone** (100–9999 Hz, step 20): The audio tone frequency used in FM mode. In CW mode the tone determines the sidetone pitch only. Default: 700 Hz.
+
+* **Modulation**: `CW` (carrier keying, default) or `FM` (tone-modulated carrier).
+
+* **Loop**: Automatically retransmits the message after the selected interval:
+  `Off`, `5 sec`, `10 sec`, `30 sec`, `1 min`, `3 min`, `5 min`
+
+* **Set message**: Opens the text keyboard to enter a custom message. The message is shown on the line above. Default message: `PORTAPACK`.
+
+* **Frequency / Gain / AMP**: Standard TX controls in the bottom bar. Frequency is stored in persistent memory.
+
+* **TX will last**: Displays the calculated transmission duration in seconds based on the current message, speed, and tone settings, updated live.
+
+* **Progress bar**: Shows transmission progress. When Loop is active, shows the countdown to the next retransmission.
+
+* **Start / Stop**: Starts transmission. Press again to abort.
+
+# Known Issue
+
+Due to a timing issue in the transmitter, the first 1–2 characters of a message may be clipped or not transmitted correctly. As a workaround, prefix the message with two short characters, for example `E ` (letter E followed by a space), before the actual content.
+
+# Settings Persistence
+
+Settings are saved to `tx_morse.ini`, including message text, foxhunt selection, speed, tone, modulation, and loop interval.
