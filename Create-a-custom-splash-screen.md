@@ -18,7 +18,7 @@ You can of course use https://hackrf.app/ to upload them directly to SPLASH dire
 
 
 > [!WARNING]  
-> If your firmware is recent enough, it may support activation/deactivation of the splash screen via a checkbox in Settings → Splash settings. Don't forget to check it if the splash screen isn't displayed at startup!
+> If your firmware is recent enough, it may support activation/deactivation of the splash screen via a checkbox in Settings → Splash settings [(Splash settings)](Settings#splash-settings). Don't forget to check it if the splash screen isn't displayed at startup!
 
 ## Example
 ![image](https://github.com/user-attachments/assets/ecdf315a-9e1d-4707-bb0d-a3ed728efc4e)
