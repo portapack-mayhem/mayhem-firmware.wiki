@@ -6,6 +6,7 @@
 
 ## Hardware
 * [PortaPack Versions (which one to buy)](PortaPack-Versions)
+* [Features](Features)
 * HackRF Versions
   * [Original GSG HackRF One](GSG-hackrf)
   * [Clifford's-version](Clifford's-version)
@@ -13,7 +14,6 @@
 * [Description of the hardware](Hardware-overview)
   * Enclosure/cases
      * [3d printed enclosure](3d-printed-enclosure)
-* [Features](Features)
 * Repairs
   * [Replace AMP](Preamplifier-IC-replacement)
   * [SMD buttons and caps](Push-buttons-and-button-caps)
