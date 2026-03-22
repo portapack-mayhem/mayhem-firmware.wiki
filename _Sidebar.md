@@ -168,6 +168,7 @@
     * [Menu Color](Settings#menu-color)
     * [P.Mem Mgmt](Settings#pmemory-mgmt)
     * [Radio](Settings#radio)
+    * [Splash settings](Settings#splash-settings)
     * [Theme](Settings#theme)
     * [TX Limit](Settings#tx-limit)
     * [User Interface](Settings#user-interface)
