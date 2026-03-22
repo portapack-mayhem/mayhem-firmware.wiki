@@ -8,8 +8,6 @@ Is the correct antenna connected, and plugged in securely? An incorrect or missi
 
 ### Gain settings
 
-[[img/screenshots/Receive_Audio.png]]
-
 Gain controls appear in the same layout across all receiver apps: **LNA** on the left, **VGA** on the right.
 
 ![Receiver gain controls](https://github.com/portapack-mayhem/mayhem-firmware/wiki/img/screenshots/Receive_Audio.png)
