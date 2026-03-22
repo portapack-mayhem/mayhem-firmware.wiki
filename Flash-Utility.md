@@ -1,27 +1,52 @@
-This application allows you to install a new firmware on your PortaPack.  The Flash utility is the update method of choice for users that may not want to run an application on their PC, have compatibility issues with their OS, or may want to switch between firmware versions when in the field.
-
-# The Flash Utility
-
-* **Step 1:** Compile or download the image. For example the latest nightly build from https://github.com/portapack-mayhem/mayhem-firmware/releases.  If you download and unzip the latest mayhem_v#.#.#_COPY_TO_SDCARD.zip contents to your SD card, the latest firmware image will be found in the FIRMWARE folder (this method also updates the external app files in the APPS folder as well as data files needed for other apps).
-* **Step 2:** If you download only the file mayhem_v#.#.#_FIRMWARE.zip, extract the portapack-h1_h2-mayhem.bin file and place it in the FIRMWARE folder of your SD card.  (The SD card may be physically plugged into your computer, or left installed in the PortaPack using the "SD over USB" app and connected with a USB cable.)  See note below regarding external apps.
-* **Step 3:** Start the Flash Utility and select the new .bin file.
-
-**NOTE:** If original firmware running on your portapack is version 1.9.2 or later, it has a Flash Utility that supports ppfw.tar files that contain the firmware image plus all external apps.  In this case, you only need to download the one file mayhem_v#.#.#.ppfw.tar and place it in the FIRMWARE folder of your SD card.  When you select this file in the newer Flash Utility, the Flash Utility will automatically extract all the external apps to the APPS folder and flash the firmware .bin file.
 
 ![grafik](https://user-images.githubusercontent.com/13151053/228267608-cf281412-151d-4405-95d9-300c266e26c9.png)
 
 ![SCR_0009](https://user-images.githubusercontent.com/13151053/228262638-db3c7d7e-e4ba-400f-8037-10969fc1b382.PNG)
 
-* Step 4: Select Yes
-
 ![grafik](https://user-images.githubusercontent.com/13151053/228263095-8e968306-fb11-4312-8a63-802bdc84ed54.png)
 
-* Step 5: Watch the LEDs blink and wait the 15 seconds.  If your original firmware was version 1.9.0 or later, the portapack will automatically reset itself after the new firmware is installed.  Otherwise:
-* Step 6: Double press the knob to turn off the portapack.
-* Step 7: Press the knob to turn on the portapack. You should now have the new firmware installed.
+The **Flash Utility** allows you to install new firmware directly on your PortaPack — without needing a PC. It is the preferred update method for users in the field or those with OS compatibility issues.
+
+## Preparing the firmware file
+
+Download the latest release from the [Releases page](https://github.com/portapack-mayhem/mayhem-firmware/releases) and place the file(s) in the `FIRMWARE/` folder on the SD card.
+
+Two file types are supported:
+
+| File | Description |
+|------|-------------|
+| `mayhem_vX.X.X.ppfw.tar` | **Recommended.** Contains both the firmware image and all external apps. The Flash Utility extracts and installs everything automatically. |
+| `portapack-h1_h2-mayhem.bin` | Firmware image only. External apps in the `APPS/` folder are **not** updated — old apps may stop working if their version no longer matches the new firmware. |
+
+> [!TIP]
+> The easiest method is to unzip `mayhem_vX.X.X_COPY_TO_SDCARD.zip` directly onto your SD card. This places the firmware in `FIRMWARE/` and also updates the external apps in `APPS/` and any other required data files.
+
+> [!NOTE]
+> The SD card can be accessed either by physically removing it or — while the PortaPack is connected via USB — by using the [[SD-Over-USB|SD Over USB]] app.
+
+## Flashing
+
+1. Open **Flash Utility** from the Utilities menu.
+2. The file browser shows all firmware files found in `FIRMWARE/`:
+   - `.bin` files are shown in **red**
+   - `.tar` files are shown in **cyan**
+3. Select the desired file.
+4. A confirmation dialog appears:
+   > *"This will replace your current firmware. If things go wrong you are required to flash manually with dfu."*
+
+   Select **Yes** to proceed.
+5. If a `.tar` file was selected, it is automatically extracted first. The display shows the filenames as they are unpacked.
+6. The firmware file is validated before flashing. If the file is corrupt or the wrong size, the error `BAD FIRMWARE FILE OR W/R ERR` is shown and the process is aborted — your current firmware remains intact.
+7. Flashing begins. The display shows:
+   > *"This will take 15 seconds. Please wait while LED RX is on and TX is flashing."*
+
+   Do not power off the device during this step.
+8. The device automatically restarts when flashing is complete.
 
 ## External apps
-The version of any External Apps must match the version of the currently running firmware.  If only the main firmware is updated, old external apps in the APPS folder of the SD card will not run.  See note in Step 1 above.
 
-# If things go wrong
-Sometimes something goes wrong and you are in a state where the portapack refuses to turn on again. You should know that no matter what you do, you can always recover from such situation. The portapack has a dfu that can never be deleted / overridden and should be used in this situation: [Update-firmware-troubleshooting](Update-firmware-troubleshooting)
+The version of any [[External-apps-informations|external apps]] must match the version of the currently running firmware. If only the main firmware `.bin` is updated without also updating the `APPS/` folder, old external apps will not run. Using the `.ppfw.tar` bundle (see above) avoids this problem entirely, as it updates both the firmware and all external apps in a single step.
+
+## If things go wrong
+
+Sometimes something goes wrong and the PortaPack refuses to turn on again. No matter what happens, you can always recover from this situation — the PortaPack has a DFU (Device Firmware Upgrade) mode built into hardware that can never be deleted or overwritten. See [[Update-firmware-troubleshooting]] for recovery instructions.
