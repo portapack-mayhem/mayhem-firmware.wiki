@@ -4,7 +4,7 @@ The main menu is organized into the following categories:
 
 * [[Receivers|Receivers]]
 * [[Transmitters|Transmitters]]
-* [[Microphone-Transceiver|Transceiver]]
+* [[Transceivers|Transceivers]]
 * [[Recon]]
 * [[Capture]]
 * [[Replay]]
