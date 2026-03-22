@@ -1,93 +1,99 @@
-## WARNING
+> [!WARNING]
+> This application is intended solely for experimental and educational purposes. Broadcasting GPS signals may be illegal in your jurisdiction and can interfere with navigation systems. You are solely responsible for ensuring compliance with all applicable laws before use.
 
-* This application is intended solely for **experimental** purposes. It should not be used for **any other reason**.
-* It is your responsibility to adhere to all local, state, national, and international laws while conducting **experiments** with this application. Any illegal activities are strictly prohibited.
-* This application is not designed for use by individuals under the age of 18. By conducting an **experiment** with this application, you confirm that you are of legal age in your jurisdiction.
-* All **experiments** conducted using this application are done at your own risk. We are not liable for any damages or losses that may occur as a result of your use.
-* We do not and had never provide(d) any form of assistance or support for your **experiments**. You are solely responsible for any outcomes or consequences that may arise.
-* By using this application, you agree to indemnify and hold harmless the developers and all associated parties from any and all claims, damages, losses, liabilities, costs, and expenses (including legal fees) arising out of your use of this application or your violation of these terms.
-* This application is provided "as is" without warranty of any kind, either express or implied, including, but not limited to, the implied warranties of merchantability, fitness for a particular purpose, or non-infringement.
-* We reserve the right to modify these terms and conditions at any time without prior notice. Your continued use of this application following any changes signifies your acceptance of our updated terms.
+GPS Sim replays pre-generated GPS baseband signal files (`.C8` format) to simulate GPS satellite signals. It can be used to feed a fixed or moving position to GPS receivers for testing and research.
 
-This app allows you to broadcast GPS baseband signal data streams. 
+# SD Card Setup
 
-## Generator
-You can use [gps-sdr-sim](https://github.com/osqzss/gps-sdr-sim) to generate data for this app.  
+Place `.C8` data files and their corresponding `.TXT` metadata files in the `GPS/` directory at the root of the SD card. Both files must share the same base name (e.g. `gpssim.C8` and `gpssim.TXT`).
 
-`gps-sdr-sim -e RINEX_NAVIGATION_FILE -l LAT,LONG,HEIGHT -b 8 -o SOMENAME.C8`
+When a `.C8` file is opened, the app automatically reads the matching `.TXT` file and sets the transmit frequency and sample rate accordingly.
 
-That will create `SOMENAME.C8`, but note that you also need to specify its sample rate and frequency in another file, as explained below.
+# Metadata File Format
 
-### RINEX navigation file for GPS ephemerides
-Download the latest file for this parameter directly from Nasa: https://cddis.nasa.gov/archive/gnss/data/daily/
+Create a `.TXT` file with the same name as the `.C8` file containing:
 
-### Sample rate and frequency specification
-Create `SOMENAME.TXT` with:
 ```
+center_frequency=1575420000
 sample_rate=SAMPLE_RATE
+```
+
+`center_frequency` is the GPS L1 carrier frequency and should always be `1575420000`. If the metadata file is missing, or if either value is zero, the app falls back to its defaults (1575.420 MHz, 2,600,000 Hz sample rate).
+
+Known working sample rate values:
+
+* `2600000`
+* `2500000`
+* `1250000`
+
+# Generating C8 Files
+
+Use the `gps-sdr-sim` tool to generate `.C8` files. It requires a RINEX navigation file (GPS ephemeris data) as input.
+
+**Fixed position:**
+```
+gps-sdr-sim -e BRDC_FILE.n -l LAT,LON,HEIGHT -b 8 -s 2600000 -o gpssim.C8
+```
+
+**Moving position from NMEA file:**
+```
+gps-sdr-sim -e BRDC_FILE.n -g NMEA_FILE.txt -b 8 -o gpssim.C8
+```
+
+RINEX navigation files (`.n` / `.20n` etc.) can be downloaded from public GNSS data archives such as NASA CDDIS or IGS. Use the file dated closest to your intended simulation date.
+
+**Example metadata file for the above:**
+```
 center_frequency=1575420000
+sample_rate=2600000
 ```
 
-Known working values for the `SAMPLE_RATE`:
-* [2600000](https://www.tiktok.com/@erwinried/video/6822750940806843654?fbclid=IwAR1vMd-CCchIdbXPudxQr5mIKXJv7cL2HaGRhUSl1iaDvCufnD1D67X31IE)
-* 2500000
-* [1250000](https://www.facebook.com/groups/177623356165819/permalink/648011779126972/)
+# Controls
 
-This file should use the same filename as the .C8 file but with .TXT extension. It contains the sample rate and center frequency for the .C8 file. Copy the files to your PortaPack MicroSD and open the .C8 file in the GPS Sim app.
+* **Open file**: Opens a file browser in `GPS/`, filtered to `.C8` files. After selection, the filename, sample rate, and estimated duration are shown.
+* **Frequency / Gain / AMP**: Transmit frequency, gain, and RF amplifier. Automatically set from the `.TXT` file when a capture is loaded.
+* **Loop** (checkbox, default: on): When enabled, the file restarts automatically at end of file and transmits continuously.
+* **▶ / ■**: Start or stop transmission.
 
-## Example 1
-Create a rather small polygon with a path in KML format (i.e. a path you might want to simulate to walk). You can use Google Earth or another solution like https://www.doogal.co.uk/polylines.php. Load that file in the free [SatGen NMEA simulator](https://www.labsat.co.uk/index.php/en/free-gps-nmea-simulator-software). In the generator, change the frequency to 10 Hz and export the NMEA.
+The progress bar shows playback position through the file. A live waterfall is displayed during transmission.
 
-`gps-sdr-sim.exe -e brdc1180.20n -g NMEA.txt -b 8 -o TESTGPS.C8`
+# Default Transmission Parameters
 
-You also need to create `TESTGPS.TXT` as specified above.
+| Parameter | Default value |
+|-----------|--------------|
+| Frequency | 1,575.420 MHz (GPS L1) |
+| Bandwidth | 15,000,000 Hz |
+| Sample rate | 2,600,000 Hz (overridden by .TXT file) |
 
-## Example 2
+# Improving Reception on Target Devices
 
-For a fixed position, use
-`gps-sdr-sim -e brdc1500.20n -s 1250000 -b 8 -o gpssim.C8 -l 30.286502,120.032669,100 -d 100`
+Modern devices use multiple positioning sources and may reject spoofed GPS. To improve the chance of a lock:
 
-Test with a `gpssim.txt` as follows:
+* Enable airplane mode (disables Wi-Fi, Bluetooth, and cellular assisted positioning)
+* Test indoors where real GPS signal is weak
+* Reboot the device after enabling airplane mode
 
-```
-sample_rate=1250000
-center_frequency=1575420000
-```
+# Known Device Results
 
-## Example 3
-> **NOTE:** The website nmeagen may add timestamps to the output. That might be problematic for the simulation
+> [!NOTE]
+> Newer devices increasingly use sensor fusion and network-based positioning. Results may vary by firmware version.
 
-We can create a realistic movement using a NMEA GGA stream generator like https://nmeagen.org/. In this website create several multi point lines with the positions you want. Download the NMEA file clicking "Generate NMEA file".
+| Type | Make | Model | Locks on spoofed GPS? | GPS acts "jammed"? | Notes |
+|------|------|-------|----------------------|-------------------|-------|
+| Tablet | Samsung | Note 7 | No | Yes | |
+| Phone | Samsung | S8 | Yes | No | Wi-Fi must be off |
+| Phone | Huawei | P30 lite | No | Yes | |
+| Phone | Huawei | Mate 10 Pro | No | No | 6–7 satellites: no fix |
+| Smartwatch | Huawei | Amazfit Bip | Yes | No | |
+| Phone | Apple | iPhone 6 | Yes | No | Works with Wi-Fi on |
+| Phone | ZTE | Axon 7 | Yes | No | Works with Wi-Fi on |
+| Phone | Xiaomi | Mi5 | Yes | No | Works with Wi-Fi on |
+| Phone | Samsung | S20+ 4G | Yes | No | Wi-Fi must be off |
+| Smartwatch | Samsung | Gear S3 WiFi | Yes | No | Location over GPS only |
+| Phone | OnePlus | 7 Pro | No | No | No effect observed |
+| Phone | OnePlus | 5 | Yes | No | 3D fix |
+| Phone | Samsung | S21 Ultra | Yes | No | |
 
-`gps-sdr-sim.exe -e brdc3540.14n -g OUTPUT.nmea -b 8 -d DURATION -o MYGPSWALK.C8`
+# Settings Persistence
 
-You also need to create `MYGPSWALK.TXT` as specified above.
-
-## Compatibility
-Depending on several factors, results may vary. A modern device will use several sources and methods to validate the current position, so spoofing positions may not be possible in all situations. To improve your chances to receive simulated GPS data, try:
-* Turn off Wifi/BT/Cellular and positioning-enhancements (best airplane mode)
-* Go inside, where the device loses GPS signal
-* Reboot the device after doing the previous two steps
-
-If the device runs Android, follow your attempts with [GPS Test](https://play.google.com/store/apps/details?id=com.chartcross.gpstest).
-
-### Some known results
-
-> [!NOTE]  
-> This table contains only few examples, since newer phones use many ways to ensure the position is accurate, becomes harder to spoof GPS
-
-| Type       | Make    | Model        | Locks on spoofed GPS? | GPS acts "jammed"? | Comments                   |
-|------------|---------|--------------|-----------------------|--------------------|----------------------------|
-| Tablet     | Samsung | Note 7       | No                    | Yes                |                            |
-| Phone      | Samsung | S8           | **Yes**               | No                 | WIFI must be off           |
-| Phone      | Huawei  | P30 lite     | No                    | Yes                |                            |
-| Phone      | Huawei  | Mate 10 Pro  | No                    | NO                 | 6 or 7 satelites: No fix   |
-| Smartwatch | Huawei  | Amazfit Bip  | **Yes**               | No                 |                            |
-| Phone      | Apple   | iPhone 6     | **Yes**               | No                 | Works with WIFI on         |
-| Phone      | ZTE     | Axon 7       | **Yes**               | No                 | Works with WIFI on         |
-| Phone      | Xiaomi  | Mi5          | **Yes**               | No                 | Works with WIFI on         |
-| Phone      | Samsung | S20+ 4G      | **Yes**               | No                 | WIFI must be off           |
-| Smartwatch | Samsung | Gear S3 WiFi | **Yes**               | No                 | Location over GPS only     |
-| Phone      | OnePlus | 7 Pro        | No                    | No                 | Doesn't seem to do anything|
-| Phone      | OnePlus | 5            | **Yes**               | No                 | 3D Fix                     |
-| Phone      | Samsung | S21 Ultra    | **Yes**               | No                 |                            |
+Settings are saved to `tx_gps.ini`.
