@@ -59,7 +59,7 @@
   * [SolveBoard](Troubleshooting#solveboard)
   * [How to Format SDCard](How-to-Format-SDCard)
   * [What if I don't like some of the apps](What-if-I-don't-like-some-of-the-apps)
-* [Applications](Applications)
+### * [Applications](Applications)
   * [Receivers](Receivers)
     * [ACARS](ACARS)
     * [ADS-B](Automatic-dependent-surveillance–broadcast-(ADS-B))
