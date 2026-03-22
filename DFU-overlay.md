@@ -45,3 +45,17 @@ Displays the current live radio configuration for both receiver and transmitter 
 | TX Freq | Transmitter target frequency (Hz) |
 | TX BW | Transmitter baseband bandwidth (Hz) |
 | TX SampR | Transmitter sampling rate (Hz) |
+
+## Using the DFU button to flash firmware
+
+The DFU button serves a second, separate purpose: entering DFU (Device Firmware Upgrade) mode for flashing the HackRF base firmware from a PC. This only works **before** the Mayhem firmware has fully loaded — pressing DFU while the firmware is already running will only toggle the overlay described above.
+
+To enter DFU mode for flashing, try one of these methods while the device is not yet booted into Mayhem:
+
+- Hold **DFU**, plug in the USB cable, then release **DFU**.
+- Hold **DFU** and **RESET** simultaneously, release **RESET** first, then release **DFU**.
+- Hold **DFU**, power on the device (press the knob on H1/H2, or use the power switch on H4M), release **DFU**, then plug in USB.
+
+When in DFU mode, the LEDs will be on and the screen will remain blank.
+
+See [[Full-reset]] and [[Update-firmware-troubleshooting]] for full flashing instructions.
