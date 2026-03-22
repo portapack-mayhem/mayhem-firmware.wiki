@@ -51,3 +51,23 @@ The slot is immediately updated and the new frequency label appears on the butto
 # Settings persistence
 
 All 10 favourite slots (frequency, modulation, bandwidth) and the current colour theme for the GraphEq are saved automatically and restored on next launch. Settings are stored in `SETTINGS/rx_fmradio.ini` on the SD card.
+
+## What this app does not support
+
+### DAB and DAB+
+
+DAB (Digital Audio Broadcasting) and DAB+ cannot be received or decoded by this app or any other app in Mayhem. DAB/DAB+ is a digital standard that uses OFDM modulation across a 1.536 MHz channel, with audio encoded in MPEG-4 HE-AAC (DAB+) or MPEG-1 Layer II (DAB). Decoding requires significant DSP processing for OFDM demodulation, channel correction, Viterbi decoding, and audio codec processing — well beyond what the HackRF's M4 baseband processor can handle standalone.
+
+DAB/DAB+ is therefore only receivable with a dedicated DAB receiver or a PC-based SDR solution (e.g. Welle.io or a hardware DAB stick). The PortaPack with Mayhem cannot substitute for these.
+
+> [!NOTE]
+> **FM broadcast (WFM) worldwide:** The Radio app receives FM broadcast normally wherever it is available:
+> - **Europe / most of the world:** 87.5–108 MHz
+> - **USA / Canada:** 87.9–107.9 MHz (same band, fully compatible)
+> - **Japan:** 76–95 MHz — note the different lower band edge; tune accordingly
+> - **Regions with DAB+ rollout (Germany, UK, Norway, Switzerland, Australia etc.):** FM and DAB+ often run in parallel. FM remains receivable with WFM; DAB+ is not.
+> - **Regions where FM is still dominant (most of Africa, South/Central America, Southeast Asia):** WFM works as expected with no DAB interference to consider.
+
+### Other unsupported digital audio standards
+
+Similarly, **HD Radio** (USA), **DRM** (Digital Radio Mondiale, HF), and **ISDB-Tsb** (Japan/Brazil) are not supported for the same reasons — all require complex digital demodulation and audio decoding that exceeds the hardware's processing capacity.
