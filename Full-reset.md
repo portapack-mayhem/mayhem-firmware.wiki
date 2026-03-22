@@ -1,48 +1,63 @@
-# Steps  
-1. Backup your importance files in your sdcard to a computer or somewhere safe.
-2. Download the latest Nightly release from [GitHub](https://github.com/portapack-mayhem/mayhem-firmware/releases).
-3. Take out your sdcard, take out your coin battery (button battery) and put them in somewhere safe and make sure they don't touch each other.
-4. Following one of these ways to enter DFU mode (You may need to try one or more for success):
+A full reset reflashes both the HackRF firmware and the Mayhem firmware from scratch, and reinstalls all SD card contents. Use this as a last resort when other troubleshooting steps have failed.
 
-    * holding the RESET and DFU buttons at the same time, while doing this, release RESET, and then release DFU. The LEDs should be ON, and the screen won't show anything.
-    * Press and holding DFU button, then plug the USB cable, then release the DFU button.
-    * Press and holding DFU button, then single press the knob, then release the DFU button, then plug the USB cable.
-    * Plug in USB. Press and hold DFU button and unplug USB. Release DFU button and plug USB back in.
-5. Flash the hackrf firmware with DFU tool:
+> [!WARNING]
+> This process erases all settings and SD card contents. Back up any important files first.
 
-    * windows: From the release package you downloaded in step 2, double click `mayhem_flasher.bat` and follow the instructions. Do not disconnect or reset your PortaPack after that procedure.
-    * Linux/ macOS: 
+## Steps
 
-      1. Use your package manager to install `dfu-util`package, the command could be `sudo apt install dfu-util` or `brew install dfu-util` or `pacman -Sy dfu-util` or others depnding on your distro.
-      2. [Unarchive](https://www.google.com/search?q=How+to+unarchive+a+zip+on+Linux) the release package you downloaded in step 2, open a terminal, `cd` into the dir you unarchived, input `dfu-util --device 1fc9:000c --download hackrf_one_usb.dfu` and check if it succeed.  
-      3. Do not disconnect or reset your PortaPack after that procedure.
-6. Note that at this point, you had never unplugged or reboot your PortaPack. Now flash latest Mayhem firmware (which is different thing from the one we did above):
+1. Back up any important files from your SD card to a computer.
 
-    * windows: From the release package you downloaded in step 2, double click `mayhem_flasher.bat` and follow the instructions.
-    * Linux/ macOS: 
+2. Download the latest release from the [Releases page](https://github.com/portapack-mayhem/mayhem-firmware/releases). The `mayhem_vX.X.X.ppfw.tar` file contains both the firmware and all SD card contents in a single archive.
 
-      1. Use your package manager to install `hackrf`package, the command could be `sudo apt install hackrf` or `brew install hackrf` or `pacman -Sy hackrf` or others depending on your distro.
-      2. [Unarchive](https://www.google.com/search?q=How+to+unarchive+a+zip+on+Linux) the latest firmware package you downloaded.
-      3. `cd`to the dir which you unarchived the firmware package.
-      4. Excute `hackrf_spiflash -w ./firmware/portapack-h1_h2-mayhem.bin`
-7. Download the latest Nightly SDCARD contents from GitHub.
-8. [Unarchive](https://www.google.com/search?q=How+to+unarchive+a+zip+on+Linux+and+Windows) the latest Nightly SDCARD contents you downloaded.
-9. Format your sdcard to FAT32 format.
-10. Put everything you unarchived in step 8 into your sdcard, but don't insert your sdcard yet.
-11. Try Won't Boot steps if needed.
-12. If everything goes well, you can power off, wait at least 1 minute, insert your sdcard, and then put the coin batter back into portapack.
-13. Power on, go into `Settings` -> `P .Memory Mgmt` -> `Reset P.Mem to defaults` -> `YES`, Then Power off, wait at least 1 minute.
-14. Try Won't Boot steps again if needed (because without both sdcard and coin battery, the boot config won't be saved).
-15. Boot the device, finished.
+3. Remove the SD card and the coin cell battery from the PortaPack. Keep them somewhere safe and ensure they do not touch each other.
 
-# Notes
+4. Enter DFU mode on the HackRF. Try each method in order until one works — the LEDs should light up and the screen will remain blank:
+   - Hold RESET and DFU simultaneously, release RESET first, then release DFU.
+   - Hold DFU, plug in the USB cable, then release DFU.
+   - Hold DFU, power on the device (press the knob on H1/H2, or use the power switch on H4M), release DFU, then plug in USB.
+   - Plug in USB, hold DFU and unplug USB, release DFU, plug USB back in.
 
-* If your device cannot be recognized no matter whatever you do:
+5. Flash the HackRF base firmware using DFU:
+   - **Windows:** Double-click `mayhem_flasher.bat` from the release package and follow the prompts. Do not disconnect or reset the device afterwards.
+   - **Linux / macOS:**
+     1. Install `dfu-util` via your package manager (e.g. `sudo apt install dfu-util`, `brew install dfu-util`, or `pacman -Sy dfu-util`).
+     2. Extract the release package, open a terminal in that directory, and run:
+```
+        dfu-util --device 1fc9:000c --download hackrf_one_usb.dfu
+```
+     3. Do not disconnect or reset the device afterwards.
 
-  * Try on a Linux machine.
-  * Try at least 5 different cables.
-* If you are a Ubuntu or Ubuntu based user:
+6. Flash the Mayhem firmware — **without disconnecting the device from step 5**:
+   - **Windows:** Run `mayhem_flasher.bat` again and follow the prompts.
+   - **Linux / macOS:**
+     1. Install the `hackrf` host tools (e.g. `sudo apt install hackrf`, `brew install hackrf`, or `pacman -Sy hackrf`).
 
-  * Ubuntu doesn't update their `hackrf`packages in their stable repo (till 2024.Jan.02, they're still keeping 2021 version), so you might have a bunch of issues. Just don't use Ubuntu or Ubuntu based distro, or if you have to, compile the hackrf host software (not firmware) yourself.
-* You can try to update the Xilinx cpld on Hackrf, following this: https://github.com/portapack-mayhem/mayhem-firmware/wiki/Updating-the-Xilinx-CPLD-on-hackrf-board
-* Submit a GitHub issue if the problem you are trying to resolve still exist.
+        > [!NOTE]
+        > Ubuntu's stable repository may ship an outdated `hackrf` package. If you encounter errors, consider compiling the hackrf host tools from source or using a rolling-release distribution.
+
+     2. Extract the firmware package and run (adjust the filename to match the version you downloaded):
+```
+        hackrf_spiflash -w portapack-h1_h2-mayhem.bin
+```
+
+7. Prepare the SD card:
+   1. Format the SD card as FAT32 on your computer. See [[How-to-Format-SDCard]] for instructions.
+   2. If you downloaded the `ppfw.tar` file, extract it and copy all contents onto the SD card. If you downloaded the separate `COPY_TO_SDCARD.zip`, extract and copy that instead.
+   3. Do not insert the SD card yet.
+
+8. If the device still fails to boot at this point, follow the [[Won't-boot]] steps.
+
+9. Power off the device, wait at least 1 minute, then insert the SD card and reinstall the coin cell battery.
+
+10. Power on the device, go to **Settings → P.Memory Mgmt → Reset P.Mem to defaults → YES**, then power off and wait at least 1 minute.
+
+11. If the device still does not boot correctly, repeat the [[Won't-boot]] steps (the boot configuration requires both the SD card and coin cell battery to be present to save correctly).
+
+12. Power on — the full reset is complete.
+
+## Troubleshooting notes
+
+- If the device is not recognized by your computer no matter what you try, try a different computer running Linux, and try at least 5 different USB cables.
+- If DFU flashing fails on Linux, check that `dfu-util` is up to date.
+- As an optional additional step, you can update the Xilinx CPLD on the HackRF board: [[Updating-the-Xilinx-CPLD-on-hackrf-board]].
+- If the problem you were trying to resolve persists after a full reset, open a GitHub issue.
