@@ -1,24 +1,33 @@
-With this app you can spam various BLE packets.
-You can choose from the above list:
+> [!WARNING]
+> Using this app to disrupt or crash other people's devices without their consent may be illegal in your jurisdiction. The **iOs crash** mode explicitly crashes nearby unpatched iOS devices. Use responsibly and only on devices you own or have permission to test.
 
-* **Android**: this creates a FastPair attack that pop ups around 10 devices with a 15 min cooldown on all nearby (and supported) Android phones.
-* **iOS**: same as above, but for iOS, and the limits are depends on the version of the iOS.
-* **iOS crash**: can pop up nearby device dialogs, and after around a minute the UNPATCHED iOS devices will crash. Power cycle will recover it.
-* **Windows**: same as the Android version, but for Windows. Limits are unknown, based on patch levels. Needs a supported and enabled HW.
-* **Samsung**: same as the Android but for Samsung specific "EasySetup" protocol.
-* **NameSpam**: just shows a lot of pre defined names in the BT device list.
-* **NameRandom**: shows a lot of BT devices on the list, with names crafted from random characters.
-* **All-safe**: shuffles the attack types except iOs crash.
-* **All**: shuffles all the attack types.
-NOTE : A lot of this attack don't work today (patched)
+BLESpam continuously transmits spoofed Bluetooth Low Energy advertisement packets to trigger pairing popups, notifications, or instability on nearby devices. The MAC address and BLE channel (37, 38, or 39) are randomised automatically with each new packet. Each packet is transmitted 4 times before the app moves to the next one.
 
+The protocol implementations are ported from the [Flipper Zero Xtreme-Apps](https://github.com/Flipper-XFW/Xtreme-Apps) BLE spam module.
 
-There is a check box: **Rnd devices**.
-For some attacks it is better to turn it off, and for some it is better to keep it on. Check it against your target device. It randomizes the MAC of the emulated BLE device if turned on.
+# Attack Mode
 
+Select the target platform or behaviour from the dropdown:
 
-There is a console that shows some of the sent packets (rate limited), so you can learn what is happening.
+* **Android** — Sends Google FastPair advertisement packets. Triggers a pairing popup on nearby Android phones. Android applies a per-device cooldown of approximately 15 minutes before showing the popup again.
+* **iOs** — Sends Apple Continuity packets (Proximity Pair or Nearby Action type, chosen randomly). Triggers device suggestion notifications on nearby iOS devices. Effect depends on iOS version.
+* **iOs crash** — Sends a specially crafted Apple Continuity packet. Causes unpatched iOS devices to crash after approximately one minute. A power cycle recovers the device.
+* **Windows** — Sends Swift Pair packets. Triggers a device popup on nearby Windows machines. Behaviour depends on patch level and supported hardware.
+* **Samsung** — Sends Samsung EasySetup packets (Galaxy Buds or Galaxy Watch models, chosen randomly). Triggers a pairing popup on nearby Samsung devices.
+* **NameSpam** — Broadcasts one of 9 fixed device names as a generic HID device advertisement: `PortaHack`, `PwnBt`, `iSpam`, `GenericFoodVagon`, `SignalSnoop`, `ByteBandit`, `RadioRogue`, `RadioRebel`, `ByteBlast`. The name is chosen randomly each cycle.
+* **NameRandom** — Broadcasts a randomly generated 9-character alphanumeric string as the device name. A new name is generated each cycle.
+* **All-Safe** — Cycles randomly through all modes except **iOs crash**.
+* **All** — Cycles randomly through all modes including **iOs crash**.
 
+# Controls
 
-> [!IMPORTANT] 
-> As as with other TX applications, it is important that, use them carefully. Avoid interfering with anything or causing harm to others. Be responsible and follow all regulations and laws.
+* **Start / Stop**: Begins or halts transmission.
+* **Rnd device** (checkbox, default: on): When enabled, the device model or payload is randomised with each packet change. When disabled, the same payload is retransmitted repeatedly (MAC and channel are still randomised).
+
+# Display
+
+The console area shows the raw advertisement data hex of the current packet, updated approximately every 25 packet changes.
+
+# Settings Persistence
+
+Settings are saved to `tx_blespam.ini`.
