@@ -2,7 +2,9 @@
 
 The main menu is the first screen shown after boot. It is a 2-column button grid that provides access to all major areas of the firmware.
 
-![Main Menu screenshot](https://github.com/portapack-mayhem/mayhem-firmware/wiki/img/screenshots/Main_Menu.png)
+<img width="240" height="320" alt="SCR_0002" src="https://github.com/user-attachments/assets/eda7026d-a7fb-4276-98b7-4a734434fd80" />
+
+
 
 ## Menu items
 
