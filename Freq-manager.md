@@ -1,68 +1,99 @@
-Preset of available frequency settings, can be used by internal and external apps.
+The **Freq Manager** (Freqman) is a frequency database manager. It lets you browse, create, edit, and delete frequency entries organized into named lists (categories). These lists are shared with other apps such as [[Recon]], [[Scanner]], and the [[Audio-Receivers|Audio]] receiver, which can load them directly.
 
-# Freqman file format
+## SD Card location
 
-A Freqman file supports:
-- empty lines
-- comment lines
-- max entry description size: 30 characters
-- max number of entries by file: 150
+Freqman files are stored in the `FREQMAN/` folder on the SD card as plain `.TXT` files. Each file is one category.
 
-:warning: anything which is not matching one of the described fields is ignored
+## Using the app
 
-:warning: In case you hit the maximum number of entries in a list, file is truncated. 
+The top bar shows the current category (file). Use the encoder to cycle through categories.
 
-## Description of the fields
-- `'f=freq'` for one Single frequency entry
-- `'a=start_frequency,b=end_frequency'` for a Range entry
-- `'r=ham_relay_rx_freq,t=ham_relay_tx_freq'` for a HamRadio entry
-- `'l=repeater_listening_freq,t=repeater_tx_freq'` for a Repeater entry
-- `m=modulation`
-- `bw=bandwidth`
-- `s=step`
-- `d=description`
+| Button | Action |
+|--------|--------|
+| 📄 (new file icon) | Create a new category |
+| 🗑 (red trash icon) | Delete the current category |
+| **Edit** | Open the full edit screen for the selected entry |
+| **Frequency** | Quick-edit just the frequency of the selected entry |
+| **Description** | Quick-edit just the description of the selected entry |
+| ➕ (add icon) | Add a new entry to the current category |
+| 🗑 (red delete icon) | Delete the selected entry |
+| **Exit** | Exit the app |
 
-**All fields except [f=], [a=,b=], [r=,t=] and [l=,t=] are mandatory**.
+The edit screen lets you set: Entry Type, Frequency A, Frequency B, Modulation, Bandwidth, Step, Tone (CTCSS), and Description.
 
-If nothing specified actual value is used, even if actual value is 'not set'
+## Freqman file format
 
-Any application using the original load_freqman_file will only load frequencies, and will try to populate a range in the list instead of manually stepping in. For developers: I've made a new load_freqman_file_ex func which do return an old list format depending on the parameters
+Files are plain text, one entry per line. Fields are comma-separated `key=value` pairs.
 
-The Recon app is using the old as the new format, taking information in account when they exist.
+- Empty lines are ignored
+- Lines starting with `#` are comments and are ignored
+- Maximum description length: 30 characters
+- Maximum entries per file: 150 (file is truncated if exceeded)
 
-## Freqman file example 
+> [!WARNING]
+> Any content that does not match a recognized field is silently ignored.
 
+### Entry type fields
+
+Every entry must begin with one of these type-defining key pairs:
+
+| Keys | Type | Description |
+|------|------|-------------|
+| `f=freq` | Single | One frequency |
+| `a=start,b=end` | Range | Frequency range to scan |
+| `r=rx_freq,t=tx_freq` | HamRadio | Ham relay: RX and TX frequencies. TX is scanned as a single frequency in scanner mode. |
+| `l=listen_freq,t=tx_freq` | Repeater | Repeater: listen frequency (also used as single freq when repeater mode is inactive) and TX offset |
+
+### Optional fields
+
+| Key | Description |
+|-----|-------------|
+| `m=modulation` | Modulation mode |
+| `bw=bandwidth` | Bandwidth (must appear **after** `m=` in the line) |
+| `s=step` | Frequency step — only meaningful for Range entries |
+| `c=tone` | CTCSS tone frequency — only meaningful for HamRadio entries |
+| `d=description` | Free-text description (max 30 characters) |
+
+### Possible values for modulation
+
+| Value | Notes |
+|-------|-------|
+| `AM` | |
+| `NFM` | |
+| `WFM` | |
+| `SPEC` | Spectrum / raw IQ |
+| `AMFM` | Special: AM+FM demod for HF WeatherFax (used by [[WeatherFax]] app) |
+| `FMAM` | Special: FM+AM demod for NOAA 137 MHz APT (used by [[NOAA]] app) |
+
+### Possible values for bandwidth
+
+**AM:** `DSB 9k`, `DSB 6k`, `USB+3k`, `LSB-3k`, `CW`
+
+**NFM:** `8k5`, `11k`, `12k5`, `16k`
+
+**WFM:** `80k`, `180k`, `200k`
+
+**SPEC:** `12k5`, `16k`, `25k`, `32k`, `50k`, `75k`, `100k`, `150k`, `250k`, `500k`, `600k`, `750k`, `1000k`, `1250k`, `1500k`, `1750k`, `2000k`, `2250k`, `2500k`, `3000k`, `3500k`, `4000k`, `4500k`, `5000k`, `5500k`
+
+### Possible values for step
+
+`10Hz`, `50Hz`, `0.1kHz`, `1kHz`, `5kHz`, `6.25kHz`, `8.33kHz`, `9kHz`, `10kHz`, `12.5kHz`, `15kHz`, `25kHz`, `30kHz`, `50kHz`, `100kHz`, `250kHz`, `500kHz`, `1MHz`
+
+## Example file
 ```
-f=468000000
+# My frequency list
 f=468000000,d=Single Freq
 f=468000000,m=AM,d=Single Freq AM
-f=468000000,m=NFM,d=Single Freq NFM
-f=468000000,m=WFM,d=Single Freq WFM
-f=468000000,m=AM,bw=DSB 9k,d=Single Freq AM DSB
-f=468000000,m=AM,bw=USB,d=Single Freq AM USB
-f=468000000,m=AM,bw=LSB,d=Single Freq AM LSB
-a=87000000,b=110000000
-a=87000000,b=110000000,m=AM,s=100kHz,d=AM radio search
-a=87000000,b=110000000,m=AM,bw=DSB 9k,s=250kHz,d=AM radio search LSB
-a=87000000,b=110000000,m=WFM,bw=200k,s=50kHz,d=WFM radio search s=50kHz
-r=430150000,t=430550000
-r=430150000,t=430550000,d=HAM radio
-r=430150000,t=430550000,m=AM,bw=DSB 9k,d=HAM radio
-l=430150000,t=430150000,m=SPEC,bw=150k,d=100k repeat
-l=430150000,t=430150000,m=SPEC,bw=1000k,d=1000k repeat
-l=430150000,t=431150000,m=SPEC,bw=1000k,d=1000k repeat txoffset 1MHz
+f=468000000,m=NFM,bw=12k5,d=Single Freq NFM
+f=468000000,m=WFM,bw=200k,d=Single Freq WFM
+f=468000000,m=AM,bw=USB+3k,d=Single Freq AM USB
+a=87000000,b=110000000,m=WFM,bw=200k,s=50kHz,d=WFM radio search
+r=430150000,t=430550000,d=HAM relay
+r=430150000,t=430550000,m=NFM,bw=12k5,c=88.5,d=HAM with CTCSS
+l=430150000,t=431150000,m=SPEC,bw=1000k,d=1MHz repeat txoffset
 ```
 
-Other generic and country specific freqman files can be found at: https://github.com/portapack-mayhem/mayhem-freqman-files
+## Additional freqman files
 
-## Possible values for modulation/bandwidth
-
-* AM  ( DSB 9k, DSB 6k, USB+3k, LSB-3k, CW )
-* NFM ( 8k5, 11k, 16k )
-* WFM ( 200k, 180k, 40k )
-* SPEC ( 12k5, 16k, 25k, 32k, 50k, 75k,  100k, 150k, 250k, 500k, 600k, 750k, 1000k, 1250k, 1500k, 1750k, 2000k, 2250k, 2500k, 3000k, 3500k, 4000k, 4500k, 5000k, 5500k )
-
-## Possible values for Steps
-
-* 5kHz, 6.25kHz, 8.33kHz, 9kHz, 10kHz, 12.kHz, 15kHz, 25kHz, 50kHz, 100kHz, 250kHz, 500kHz, 1MHz
-
+Community-maintained and country-specific freqman files are available at:
+https://github.com/portapack-mayhem/mayhem-freqman-files
