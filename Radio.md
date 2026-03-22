@@ -67,6 +67,8 @@ DAB/DAB+ is therefore only receivable with a dedicated DAB receiver or a PC-base
 > - **Japan:** 76–95 MHz — note the different lower band edge; tune accordingly
 > - **Regions with DAB+ rollout (Germany, UK, Norway, Switzerland, Australia etc.):** FM and DAB+ often run in parallel. FM remains receivable with WFM; DAB+ is not.
 > - **Regions where FM is still dominant (most of Africa, South/Central America, Southeast Asia):** WFM works as expected with no DAB interference to consider.
+>
+> **DAB/DAB+ via PC:** When the PortaPack is switched to [[HackRF|HackRF mode]] and connected to a PC via USB, DAB/DAB+ reception becomes possible using PC-based SDR software such as **Welle.io** (Windows/Linux/macOS, supports HackRF natively). The HackRF has more than enough bandwidth for a full DAB multiplex (1.536 MHz channel). In this case the PC handles all demodulation and decoding — the PortaPack itself does nothing beyond acting as an RF frontend.
 
 ### Other unsupported digital audio standards
 
