@@ -1,7 +1,4 @@
 
-[[img/screenshots/Transmit_TouchTune.png]]
-
-
 TouchTunes is a jukebox platform found in bars, pubs, and restaurants across North America. TouchTunes jukeboxes (Gen 2 and above) use a wireless remote that transmits NEC-encoded messages via ASK/OOK at 433.92 MHz. These remotes are used for basic jukebox functions such as power, skip, volume, etc. The wireless messages are addressed using PINs 000–255 to prevent multiple units from interfering with each other. **The default PIN is 000 in most deployments.**
 
 This app emulates TouchTunes wireless remotes (Gen 2 and newer) and supports both single-address and brute-force (scan) modes.
