@@ -1,37 +1,54 @@
-## WARNING
+> [!WARNING]
+> This application is intended solely for experimental purposes on equipment you own or have permission to test. You are responsible for complying with all applicable laws.
 
-* This application is intended solely for **experimental** purposes. It should not be used for **any other reason**.
-* It is your responsibility to adhere to all local, state, national, and international laws while conducting **experiments** with this application. Any illegal activities are strictly prohibited.
-* This application is not designed for use by individuals under the age of 18. By conducting an **experiment** with this application, you confirm that you are of legal age in your jurisdiction.
-* All **experiments** conducted using this application are done at your own risk. We are not liable for any damages or losses that may occur as a result of your use.
-* We do not and had never provide(d) any form of assistance or support for your **experiments**. You are solely responsible for any outcomes or consequences that may arise.
-* By using this application, you agree to indemnify and hold harmless the developers and all associated parties from any and all claims, damages, losses, liabilities, costs, and expenses (including legal fees) arising out of your use of this application or your violation of these terms.
-* This application is provided "as is" without warranty of any kind, either express or implied, including, but not limited to, the warranties of any case.
-* We reserve the right to modify these terms and conditions at any time without prior notice. Your continued use of this application following any changes signifies your acceptance of our updated terms.
+OOK TX transmits On-Off Keying signals using pre-defined encoder chip protocols. It is commonly used for testing remote controls, gate openers, and similar 315 MHz / 433.92 MHz OAM devices. The app has two tabs: **Config** (manual frame construction) and **de Bruijn** (automated code scanning).
 
-On–off keying (OOK) denotes the simplest form of amplitude-shift keying (ASK) modulation that represents digital data as the presence or absence of a carrier wave. OOK system often have a coding sequence. OOK is often used in remote garage and gate keys, often operating at  315 MHz or 433.92 MHz.  Most modern systems though use a rolling code system to prevent Replay attacks.
+# Config Tab
 
-The App has a number of Pre-configured Device types such as 2260,2262,16 Bit, 1527, 526E, T12E, 5026, UM3750, BA5104,145026, HT6***, TC9148.
+* **Type**: Encoder chip protocol. 14 types are supported:
 
-There are 2 Tabs. Key Items on each of the App tabs, that can be selected with the cursor and changed with the encoder knob are:
+  | Name | Chip | Address symbols | Data symbols | Word length | Default clk |
+  |------|------|----------------|-------------|------------|-------------|
+  | 2260-R2 | PT2260-R2 | 0, 1, F | 0, 1 | 12 | 150 kHz |
+  | 2260-R4 | PT2260-R4 | 0, 1, F | 0, 1 | 12 | 150 kHz |
+  | 2262 | PT2262 | 0, 1, F | 0, 1, F | 12 | 20 kHz |
+  | 16-bit | — | 0, 1 | 0, 1 | 16 | 25 kHz |
+  | 1527 | RT1527 | 0, 1 | 0, 1 | 24 | 100 kHz |
+  | 526E | HK526E | 0, 1 | 0, 1 | 12 | 20 kHz |
+  | 12E | HT12E | 0, 1 | 0, 1 | 12 | 3 kHz |
+  | 5026 | VD5026 | 0, 1, 2, 3 | 0, 1, 2, 3 | 12 | 100 kHz |
+  | UM3750 | UM3750 | 0, 1 | 0, 1 | 12 | 100 kHz |
+  | UM3758 | UM3758 | 0, 1, F | 0, 1 | 18 | 160 kHz |
+  | BA5104 | BA5104 | 0, 1 | 0, 1 | 9 | 455 kHz |
+  | 145026 | MC145026 | 0, 1, F | 0, 1 | 9 | 455 kHz |
+  | HT6*** | HT6xxx | 0, 1, F | 0, 1 | 18 | 80 kHz |
+  | TC9148 | TC9148 | 0, 1 | 0, 1 | 12 | 455 kHz |
 
-### Common to all TABs
+* **Repeat** (1–99): Minimum number of times the frame is repeated per transmission. Automatically set to the encoder's default when the type changes.
 
-* **Title bar:** The usual items may be changed and displayed.
-* **Frequency:** At the lower part of the App is the Frequency setting. This is stored in persistent memory 
-* **Step size:** This is next to the frequency and allows the selection of the standard step sizes.
-* **Gain:** The gain setting are below the frequency and marked (0-47) LNA(IF) and AMP 0=0db or 1=14dB.
-* **Start:** This button starts the transmission and if pressed again can stop the transmission.
+* **Clk** (1–1000 kHz): Encoder oscillator clock frequency. Changing this updates **Frame** automatically. Step size is set by the adjacent **Step** selector (1 / 10 / 100 kHz).
 
-### Config Tab
+* **Frame** (300–99,999 µs): Frame duration in microseconds. Changing this updates **Clk** automatically. Step size is set by its adjacent **Step** selector (1 / 10 / 100 / 1000 µs). Clock and frame are interlinked: `frame_µs = clk_period_µs × word_length`.
 
-* **Type:** This is the selection of a pre-Configured Encoder/ decoder chip Type.
-* **Clk:** Selects the frequency of the OOK switching rate. This is interlinked to  the frame rate for example 1kHz clock is 36000 10^6 s frame rate. Range of clock is 1-500KHz.
-* **Frame:** This can be selected but as stated above sets the clock and frame rate. The settings go from 30 10^6s to 36000 10^6s.
-* **Symbols:** This is the pattern of the symbol message sent. The 0/1 can be change to alter the OOK pattern. Note the pattern is made  up as shown  in the letters line of A for Address,  D for DATA,  S for Sync .
-* **Waveform:** This shows the diagrammatic view of the waveform sent.
-* **Progress Bar:** When the transmission is started it shows the progress of the transmission while sending. Not many of the transmission are very short and looks like they are not sent.
+* **Symbols**: The bit pattern to transmit. Each position corresponds to a symbol in the word format shown on the line below (A = Address, D = Data, S = Sync). Symbols are selectable per encoder type — for example `0`, `1`, and `F` (float) for tri-state encoders.
 
-### Scan Tab
+* **Waveform**: Live preview of the generated OOK waveform for the current symbol pattern.
 
-This is not implemented.
+* **Progress bar / status**: Shows repeat count (`n/total`) and transmission progress.
+
+# de Bruijn Tab
+
+Transmits a de Bruijn sequence — a cyclic bit sequence that contains every possible n-bit combination exactly once. This is used to scan all possible codes for a given bit length without needing to enumerate them individually.
+
+* **Length** (3–24 bits): The code word length `n`. A length-`n` de Bruijn sequence covers all `2ⁿ` combinations.
+
+* **Bit length** (two fields): The duration of each bit in microseconds, entered as tens + units (e.g. `40` + `0` = 400 µs per bit). Range: 10–889 µs.
+
+# Common Controls
+
+* **Frequency / Gain / AMP**: Standard TX controls in the bottom bar. Default frequency: 433.920 MHz.
+* **Start / Stop**: Begins or aborts transmission. When the de Bruijn tab is active, starts a scan; when the Config tab is active, transmits the configured frame.
+
+# Settings Persistence
+
+Settings are saved to `tx_ook.ini`.
