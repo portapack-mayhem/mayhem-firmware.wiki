@@ -1,57 +1,48 @@
-"RDS" stands for "Radio Data System" and it allows FM broadcasters to send far more than just an analogue audio signal out over the air waves. Using a 57 kHz "subcarrier," stations can transmit digital RDS data for reception by RDS-equipped FM tuners. This technology opens up a whole new range of features help to the listener with RDS reception capability. Typical information can you expect depends on what the broadcaster transmits and what your device can pick up. There are two categories, Static and Dynamic. 
+RDS TX transmits Radio Data System (RDS) data on the 57 kHz subcarrier of an FM broadcast signal. It allows broadcasting of station name, program type, program ID, traffic flags, and scrolling text to RDS-capable FM receivers.
 
-A full description of the system is [here.](https://en.wikipedia.org/wiki/Radio_Data_System)
+The app uses 4 tabs: **Name**, **Text**, **Time**, and **Audio**. Only the Name and Text tabs are currently functional; Time and Audio display "Not yet implemented."
 
-## RDS "Static" services include:
+# RF Parameters
 
-Program Service Name (PS): This is a displays a name instead of frequency.
-Program Type Code (PTY): This identifies a particular type of broadcast (Rock, Jazz, Sports, Talk, News, Classical, etc.) So far, 24 categories have been defined and assigned in the RDS system.
-Program Identification Codes (PI): Is a four-digit hexadecimal code. It is allocated on a country basis and usually made up of a Country Identifier followed by 3 ID unique characters. This is one of the rarely-seen "hidden" RDS features .
-Alternate Frequency (AF): If PI is one of RDS’ "back office" functions, AF is what you’ll see in action all the time. Alternate Frequency Switching (AF) automatically returns your FM tuner to the strongest signal carrying that program.
-Traffic Program (TP): This symbol alerts you to the fact that the station you’re listening too regularly broadcasts special traffic information. Think of TP as the "indicator " for Traffic Announcement (TA). 
+| Parameter | Value |
+|---|---|
+| Default frequency | Stored in persistent memory |
+| Frequency step | 50 kHz |
+| Bandwidth | 1.75 MHz |
+| Sample rate | 2.28 MSps |
+| TX gain | 0–47 dB (LNA), 0/14 dB (AMP) |
 
-## RDS "Dynamic" services:
+Settings are saved to `tx_rds.ini`.
 
-Traffic Announcement (TA): This is the active side of TP capability. This guarantees up-to-the-minute information sent to the driver.
-Radio Text (RT): This feature allows a broadcaster to send up to a 64-character message that could scroll across your radio’s display, things like sports scores, song titles, artist or album names, even advertisements.
-Clock Time (CT): An RDS-equipped station broadcasts a time and date synch signal once a minute. 
-Emergency Alert System (EAS): PTY code # 31 If your RDS tuner senses an emergency code, it will flash an ALERT message.
+# Common Controls (all tabs)
 
-## The Function in RDS App
+These controls appear at the top of the screen regardless of the active tab:
 
-The RDS App has 4 Tabs: Name:  Text: Time: Audio:. In the Current App V 1.4.3 only Name: and Text: are implemented.
-Key Items on each of the App tabs, that can be selected with the cursor and changed with the encoder knob are:
+* **Program type (PTY):** Dropdown with 32 options (codes 0–31): None, News, Affairs, Info, Sport, Educate, Drama, Culture, Science, Varied, Pop, Rock, Easy, Light, Classics, Other, Weather, Finance, Children, Social, Religion, PhoneIn, Travel, Leisure, Jazz, Country, National, Oldies, Folk, Docs, AlarmTst, Alarm.
+* **Program ID (PI):** 4-digit hex value (0000–FFFF). Identifies the station globally.
+* **TP (Traffic Program):** Checkbox — signals that the station regularly broadcasts traffic information.
 
-### Common to all TAB
-* **Title bar:** The usual items may be changed and displayed.
-* **Program Type:** There are 31 pre-set Program types.
-* **Program ID:** The Program ID is 4-character Hex from 0000 to FFFF.
-* **TP:** This tick box select the sending of a Traffic Program Symbol.
+# Name Tab
 
-At the Bottom of the App Page are settings related to the RF configuration these being:
+* **Transmit PSN** (checkbox): Enables transmission of the Program Service Name.
+* **PSN:** The station name shown on FM receivers. Maximum 8 characters. Default: `TEST1234`. Press **Set** to open the text entry keyboard.
+* **Stereo:** Checkbox — sets the DI (Decoder Identification) bit to indicate stereo audio.
+* **Music:** Checkbox — sets the MS (Music/Speech) bit.
+* **Traffic announcement (TA):** Checkbox — signals an active traffic announcement on this channel.
 
-* **Frequency:** At the lower part of the App is the Frequency setting. This is stored in persistent memory. 
-* **Step size:** This is next to the frequency, it allows the selection of the standard step sizes.
-* **Gain:** The gain setting are below the frequency and marked (0-47) LNA(IF) and AMP 0=0db or 1=14dB.
-* **Start:** This button starts the transmission, and if pressed again, can stop the transmission.
+# Text Tab
 
+* **Transmit Radiotext** (checkbox): Enables transmission of the RadioText (RT) message.
+* **Text:** Free-form scrolling text displayed on receivers. Maximum 28 characters in this implementation. Default: `Radiotext test ABCD1234`. Press **Set** to open the text entry keyboard.
 
-### Name Tab
+# Time Tab
 
-* **Transmit PSN:** The program service name can be sent if the tick Box is selected.
-* **PSN:** This is the Program Service Name. This is added by selecting the Set Button. This brings up the text Keypad so the name can be entered. (maximum limit of 8 characters)
-* **Stereo:** A tick box to select this function. (Not known if this works).
-* **Music:** A tick box to select this function.  (Not known if this works).
-* **Traffic Announcement:** A tick box to select this function.  (Not known if this works).
+Displays "Not yet implemented." Date and time transmission (RDS group type 4A / CT) is not functional.
 
-### Text Tab
+# Audio Tab
 
-* **Transmit Radiotext:** This tick box enables the sending of Radio text.
-* **Set:** The Set button brings up the Text Keypad and allows text to be entered up to 28 characters.
+Displays "Not yet implemented." Audio-related RDS data transmission is not functional.
 
-### Time Tab
+# Starting Transmission
 
-* **Transmit Date & Time:** This is a tick box to enable, but the page states that it is “Not yet Implemented”.
-
-### Audio Tab
-* **Transmit Audio:** This is a tick box to enable, but the page states that it is “Not yet Implemented”.
+Press **Start** at the bottom of the screen to begin transmitting. Press it again to stop. All enabled tabs (PSN and/or Radiotext) are transmitted in rotation.
