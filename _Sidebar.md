@@ -179,7 +179,6 @@
     * [Digital Rain](Digital-Rain)
     * [Dino Game](Dino-Game)
     * [Doom](Doom)
-    * [Morse Practice](Morse-Practice)
     * [Morse P](Morse-P)
     * [Pac-Man](Pac%E2%80%90Man)
     * [Snake](Snake)
