@@ -1,59 +1,49 @@
-# Main Menu:
+BLE TX transmits Bluetooth Low Energy advertisement packets loaded from a `.TXT` file. It supports two modes: single transmit (sends each packet once) and loop mode (repeats continuously for the number of repeats specified in the file). A file must be loaded before transmitting — unless arriving directly from the [BLE RX](Bluetooth-Low-Energy-Receiver) app, which transfers the captured packet automatically.
 
-The BLETX application is intended for importing a BLE Advertisement file, parsed by the application and transmit it OTA.
+# Settings
 
-The BLETX application has two modes, both which can be used after importing a file.
+* **Open file**: Select a `.TXT` packet file from the SD card. Files are stored in the `BLETX/` directory by default.
+* **?? Mac**: When checked, a randomised MAC address is used instead of the one defined in the file.
+* **Loop**: When checked, the app transmits the full packet file repeatedly until stopped. The progress bar and **Packets Left** indicator show how many packets remain in the current pass.
+* **Speed**: Controls the transmit interval between packets, based on display frame timer ticks (≈16 ms each):
+  + **1** — 2 ticks (~32 ms per packet)
+  + **2** — 4 ticks (~64 ms per packet)
+  + **3** — 6 ticks (~96 ms per packet)
+  + **4** — 8 ticks (~128 ms per packet)
+  + **5** — 12 ticks (~192 ms per packet)
+* **Channel**: BLE advertising channel — **Ch.37**, **Ch.38**, **Ch.39**, or **Auto** (cycles through all three).
+* **Advertisement PDU Type**: The BLE packet type to transmit — set in the UI, not read from the file: `DISCOVERY`, `ADV_IND`, `ADV_DIRECT`, `ADV_NONCONN`, `ADV_SCAN_IND`, `SCAN_REQ`, `SCAN_RSP`, `CONNECT_REQ`. To make a packet visible on a BLE scanner app, use `ADV_NONCONN`.
+* **Marked Data sequence**: When bytes are marked in the data editor, controls how they change between transmissions — **Ascend**, **Descend**, or **Random**.
+* **Long-press on packet data**: Hold a value in the data packet display to edit it in real time using the encoder knob and buttons.
+* **Clear Marked**: Removes all marked bytes from the data editor.
+* **Save Packet**: Saves the current packet list to a new file in `BLETX/` named `BLETX_XXXX.TXT`.
+* **Switch to Rx**: Switches directly to the [BLE RX](Bluetooth-Low-Energy-Receiver) app.
 
-1. Single transmit mode. (This mode transmits a single BLE packet OTA given the file parameters.)
-2. Loop Mode (This mode continuously transmits by the total number of repeats given by the file.)
+# File Format
 
-A file must be present, unless moving from the BLE RX app, in order to transmit a packet. Use the **Open file** button to select which file to transmit. Information on file format is found below. Once loaded, the screen will update the UI with the current packet to send. If there are multiple packets in the file, the screen will update this information based on which packet is being transmitted.
+Each line in the `.TXT` file defines one packet with three space-separated fields. All fields must be separated by a single space.
 
-1. The **Speed** setting allows the user to adjust how fast the transmit occurs. 
+```
+  
+```
 
-     Current Speed table is as follows:
+* **MAC**: Exactly 12 hex characters, no separators (e.g. `010203040506`)
+* **AdvertisementData**: Up to 62 hex characters of raw advertisement payload (max 31 bytes per BLE spec)
+* **RepeatCount**: Number of times to transmit this packet (integer)
 
-   * **Speed 1**: 16ms per packet.
-   * **Speed 2**: 32ms per packet.
-   * **Speed 3**: 48ms per packet.
-   * **Speed 4**: 100ms per packet.
-   * **Speed 5**: 200ms per packet.
+Up to 32 packets per file are supported. Each packet goes on its own line.
 
-   **Note:** Values are approximate based on a 16ms timer period.
+**Example — two packets, 500 repeats each:**
 
-2. The **Channel** setting allows you to select which channel to transmit on.
-
-3. The **Advertisement PDU Type** setting allows you to select between various types of advertisement types.
-
-4. The **Random** toggle allows you to randomize the MAC Address that you send out with each packet.
-
-5. The **Save Packet** saves to file the current packet list in TX format to the name you specify.
-
-6. The **Switch to RX** button will send you to the BLE RX App. See BLE RX App for more information.
-
-7. Long pressing individual values in the data packet will allow you to use the encoder, and keys, to change the value of the data in real time.
-
-The progress bar will update, (in Loop Mode), to show how many of the current packets are left to be transmitted. This is also seen by the **Packets Left** indicator on screen.
-
-# **Example of file:**
-Below is an example of how the text file show be formatted in order for it to be correctly parsed by the application. To get this transmission to show up on a BLE Scanner app set the toggle to ADV_NONCONNECT
-
-010203040506 190953445220426c7565746f6f7468204c6f7720456e65726779 1000
-
-010203040506 (MAC Address you want to be transmitted. Must be exactly 12 characters)
-
-190953445220426c7565746f6f7468204c6f7720456e65726779 (Packet Data you want to be transmitted. Must be less than 62 characters, 31 byte max advertisement length per BLE spec.) In this case we are transmitting a packet with data: **SDR Bluetooth Low Energy**
-
-1000 (Number of times you want the packet to be repeated.)
-
-Its important to note all parameters must be delimited by a single space.
-
-**Note:** Each line must follow this format for each packet.
-
+```
 010203040506 190953445220426c7565746f6f7468204c6f7720456e65726779 500
 010203040507 190953445220426c7565746f6f7468204c6f7720456e65726779 500
+```
 
-# References:
-BLE Rx App: https://github.com/portapack-mayhem/mayhem-firmware/wiki/Bluetooth-Low-Energy-Receiver
+The advertisement data in this example decodes to the ASCII string `SDR Bluetooth Low Energy`.
 
-Advertisement PDU Types: https://novelbits.io/bluetooth-low-energy-advertisements-part-1/
+Files captured by the [BLE RX](Bluetooth-Low-Energy-Receiver) app are already in this format and can be loaded directly.
+
+# Settings Persistence
+
+Settings are saved to `tx_ble.ini`.
