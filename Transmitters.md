@@ -7,21 +7,25 @@ Transmitter apps generate and broadcast RF signals. The list below covers all tr
 | App | Description |
 |-----|-------------|
 | [ADS-B(S) TX](ADS-B(S)) | Transmits ADS-B Mode S aircraft transponder frames — for simulation and testing only |
+| [Adult Toys](Adult-Toys) | Transmits BLE control packets compatible with Love Spouse brand Bluetooth devices |
 | [APRS TX](APRS-TX) | Transmits APRS position reports and messages using Bell 202 AFSK at 1200 baud |
-| [BHT Xy/EP](BHT) | Transmits BHT pager protocol (Xy and EP variants) |
+| [BHT Xy/EP](BHT) | Transmits BHT streetlight management protocol (Xylos and EPAR variants) |
 | [BLE TX](Bluetooth-Low-Energy-Transmitter) | Transmits Bluetooth Low Energy 2.4 GHz advertisement packets |
 | [BLESpam](BLESpam) | Transmits spoofed BLE advertisement packets (Apple, Google, Samsung pairing popups) |
 | [Burger Pager](Burger-Pager) | Transmits signals for restaurant guest pager systems |
 | [CVS Spam](CVS-Spam) | Transmits CVS pharmacy pager / call system signals |
-| [EPIRB TX](EPIRB-TX) | Transmits 406 MHz EPIRB (Emergency Position-Indicating Radio Beacon) test signals |
+| [EPIRB TX](EPIRB-TX) | Transmits 406 MHz EPIRB distress beacon test signals |
 | [FlipperTX](FlipperTX) | Transmits sub-GHz signals from Flipper Zero `.sub` capture files |
 | [GPS Sim](GPS-Sim) | Transmits a simulated GPS L1 C/A signal to spoof GPS receiver position |
 | [Hopper](Hopper) | Frequency hopper: transmits a carrier that sweeps across a configurable frequency list |
 | [Jammer](Jammer) | Transmits noise across a frequency range to disrupt communications — use responsibly and legally |
+| [KeeLoq TX](KeeLoq-TX) | Retransmits KeeLoq rolling-code signals loaded from `.keeloq` capture files |
+| [Key fob TX](Key-fob-TX) | Transmits fixed-code remote keyless entry signals (currently Subaru only) |
 | [LGE Tool](LGE-Tool) | Transmits LG Electronics service signals |
 | [MDC TX](MDC-TX) | Transmits MDC-1200 ANI/PTT ID bursts used in analogue radio systems |
 | [Morse TX](Morse-TX) | Encodes text to Morse code (CW) and transmits it as a keyed carrier |
 | [OOK](OOK) | Transmits raw On-Off Keying (OOK/ASK) patterns for sub-GHz remote control signals |
+| [OOK Brute](OOK-Brute) | Sequentially brute-forces OOK remote control code spaces (CAME, Nice, Holtek, Princeton) |
 | [OOK Editor](OOK-Editor) | Graphical editor for composing and transmitting custom OOK bit patterns |
 | [P25 TX](P25-Tx) | Transmits Project 25 (APCO P25) Phase 1 FDMA digital voice frames |
 | [POCSAG TX](POCSAG-Tx) | Transmits POCSAG pager messages (numeric and alphanumeric) at 512 / 1200 / 2400 baud |
@@ -34,6 +38,7 @@ Transmitter apps generate and broadcast RF signals. The list below covers all tr
 | [SSTV](SSTV) | Transmits Slow Scan Television (SSTV) image transmissions (Scottie, Martin modes) |
 | [TEDI/LCR](LCR) | Transmits TEDI/LCR train identification and signalling protocol messages |
 | [TouchTunes](TouchTunes) | Transmits TouchTunes jukebox IR-over-RF remote control signals |
+| [TPMS TX](TPMS-TX) | Transmits simulated TPMS tyre pressure sensor signals at 315 / 433.9 MHz |
 
 ## HackRF Transmit Power
 
@@ -51,6 +56,6 @@ Through most of the range below 4 GHz the output power falls between 0 and 10 dB
 
 ## TX Gain Controls
 
-HackRF provides two TX gain stages: the **LNA (IF) gain** (0 to 47 dB in 1 dB steps) and the **RF amplifier** (0 dB or 14 dB). Both are adjustable in Mayhem's transmitter apps via the Amp and LNA fields in the title bar area.
+HackRF provides two TX gain stages: the **LNA (IF) gain** (0 to 47 dB in 1 dB steps) and the **RF amplifier** (0 dB or 14 dB). Both are adjustable in Mayhem's transmitter apps via the Amp and LNA fields.
 
 The output power is sufficient for close-range over-the-air experiments and for driving an external power amplifier. If you add an external amplifier, also add an external bandpass filter matched to your operating frequency — HackRF has no built-in filtering and will otherwise radiate harmonics and spurious emissions.
