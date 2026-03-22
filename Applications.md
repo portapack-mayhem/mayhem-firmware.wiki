@@ -1,24 +1,29 @@
 ### Categories
-There are separate categories for the applications
+
+The main menu is organized into the following categories:
+
 * Receive
 * Transmit
+* Transceiver
+* Recon
 * Capture
 * Replay
-* Search
-* Scanner
-* Microphone
+* Remote
 * Looking Glass
-* Tools
-* Options
-* Debug
+* Utilities
+* Games
+* Settings
 * HackRF
 
 ### Colors
-For each application there is a color associated with the application
-* Green - mostly fully implemented.
-* Yellow - Working with some features missing.
-* Orange - Beta/in development, most likely not working.
-* Red - Destructive Utility. (i.e. Wipe SD Card)
+
+Each application icon has a color indicating its implementation status:
+
+* Green — mostly fully implemented.
+* Yellow — working, but some features are missing.
+* Orange — beta / in development, may not work reliably.
+* Red — destructive utility (e.g. Wipe SD Card).
 
 ### External Apps
-External Apps (.ppma files) are placed in the APPS folder on the SD Card, and their versions must match the currently-running firmware.  Mayhem developers may move some lesser-used and incomplete apps from internal to external to make room in the firmware flash ROM for new applications.
+
+External apps (`.ppma` files) are placed in the `APPS/` folder on the SD card. Their version must match the currently running firmware. Developers may move lesser-used or incomplete apps from internal flash to external to free up space for new applications.
