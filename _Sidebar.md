@@ -204,7 +204,7 @@
     * [M0 Stack Dump](Debug#m0-stack-dump)
     * [Memory Usage](Debug#memory-usage)
     * [Memory Dump](Debug#memory-dump)
-    * [P.Memory](Debug#p-memory)
+    * [P.Memory](Debug#pers-memory)
     * [Peripherals](Debug#peripherals)
     * [Reboot](Debug#reboot)
     * [SD Card](Debug#sd-card)
