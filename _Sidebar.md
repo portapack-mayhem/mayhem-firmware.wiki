@@ -5,9 +5,15 @@
 [**How to ask questions correctly**](How-to-ask-questions-in-correct-way)  
 
 ## Hardware
+* [PortaPack Versions (which one to buy)](PortaPack-Versions)
+* HackRF Versions
+  * [Original GSG HackRF One](GSG-hackrf)
+  * [Clifford's-version](Clifford's-version)
+  * [HackRF Pro](HackRF-Pro)
 * [Description of the hardware](Hardware-overview)
   * Enclosure/cases
      * [3d printed enclosure](3d-printed-enclosure)
+* [Features](Features)
 * Repairs
   * [Replace AMP](Preamplifier-IC-replacement)
   * [SMD buttons and caps](Push-buttons-and-button-caps)
@@ -20,17 +26,11 @@
 
 
 ## User manual
+* [Intended use and Legality](Intended-Use-and-Legality)
+* [Usage cautions](Usage-cautions)
 * [First steps](First-steps)
   * [About firmwares](About-firmwares)
   * [Redirections on this manual/project](Redirections)
-* [Usage cautions](Usage-cautions)
-* [Intended use and Legality](Intended-Use-and-Legality)
-* [Features](Features)
-* [PortaPack Versions (which one to buy)](PortaPack-Versions)
-* HackRF Versions
-  * [Original GSG HackRF One](GSG-hackrf)
-  * [Clifford's-version](Clifford's-version)
-  * [HackRF Pro](HackRF-Pro)
 * [Firmware update procedure](Update-firmware)
   * [Flash Mayhem onto bare HackRF](Flash-Mayhem-onto-bare-HackRF)
   * [Updating the Xilinx CPLD on hackrf board](Updating-the-Xilinx-CPLD-on-hackrf-board)
