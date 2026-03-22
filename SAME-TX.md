@@ -1,10 +1,82 @@
-<h1 data-path-to-node="0">SAME TX (Specific Area Message Encoding)</h1><h2 data-path-to-node="1">Overview</h2><p data-path-to-node="2"><b data-path-to-node="2" data-index-in-node="0">SAME</b> (Specific Area Message Encoding) is the digital protocol used by the <b data-path-to-node="2" data-index-in-node="74">United States Emergency Alert System (EAS)</b> and <b data-path-to-node="2" data-index-in-node="121">NOAA Weather Radio (NWR)</b>.</p><p data-path-to-node="3">Its primary purpose is to broadcast emergency information—such as severe weather warnings, civil emergencies, or amber alerts—to specific geographic areas. By using digital codes, SAME-compatible receivers (like weather radios) can stay silent unless an alert is issued for the user's specific county, preventing unnecessary alarms.</p><hr data-path-to-node="4"><h2 data-path-to-node="5">The SAME TX Application</h2><p data-path-to-node="6">The <b data-path-to-node="6" data-index-in-node="4">SAME TX</b> app is a transmission tool designed for the PortaPack/Mayhem firmware. It allows users to generate and broadcast custom SAME-encoded digital headers.</p><h3 data-path-to-node="7">Key Features</h3><ul data-path-to-node="8"><li><p data-path-to-node="8,0,0"><b data-path-to-node="8,0,0" data-index-in-node="0">Customizable Alerts:</b> Choose from 26 different event codes (e.g., Tornado Warnings, Hurricane Warnings, or Weekly Tests).</p></li><li><p data-path-to-node="8,1,0"><b data-path-to-node="8,1,0" data-index-in-node="0">Geographic Targeting:</b> Input specific State and County FIPS codes.</p></li><li><p data-path-to-node="8,2,0"><b data-path-to-node="8,2,0" data-index-in-node="0">Live Preview:</b> See the raw digital string update in real-time as you change settings.</p></li><li><p data-path-to-node="8,3,0"><b data-path-to-node="8,3,0" data-index-in-node="0">Automatic Formatting:</b> Handles the complex digital "preamble" and "bit-reversal" required for the message to be recognized by official receivers.</p></li></ul><hr data-path-to-node="9"><h2 data-path-to-node="10">How to Use SAME TX</h2><h3 data-path-to-node="11">1. Accessing the App</h3><ul data-path-to-node="12"><li><p data-path-to-node="12,0,0">Navigate to the <b data-path-to-node="12,0,0" data-index-in-node="16">TX</b> (Transmitter) menu on your device.</p></li><li><p data-path-to-node="12,1,0">Look for the <b data-path-to-node="12,1,0" data-index-in-node="13">SAME TX</b> icon (an orange alert symbol <code data-path-to-node="12,1,0" data-index-in-node="50">!</code>).</p></li></ul><h3 data-path-to-node="13">2. Configuring the Message</h3><p data-path-to-node="14">The interface is organized into rows for easy setup:</p><div class="horizontal-scroll-wrapper"><div class="table-block-component"><response-element class="" ng-version="0.0.0-PLACEHOLDER"><!----><!----><!----><!----><!----><!----><!----><!----><!----><!----><!----><!----><!----><!----><!----><!----><!----><!----><!----><!----><!----><!----><!----><!----><!----><!----><!----><!----><!----><!----><!----><!----><!----><!----><!---->
-Field | Description | Examples
--- | -- | --
-Organization | The agency "sending" the alert. | WXR (Weather), CIV (Civil), EAS (Emergency Alert)
-Event | The type of emergency or test. | TOR (Tornado), HUW (Hurricane), RWT (Weekly Test)
-State FIPS | The 2-digit federal code for the state. | 39 (Ohio), 06 (California)
-County FIPS | The 3-digit code for the specific county. | 007 (Ashtabula), 001 (First county in state)
-Duration | How long the alert remains active. | 00 Hours : 30 Minutes
+SAME TX generates and transmits Specific Area Message Encoding (SAME) digital headers — the protocol used by the US Emergency Alert System (EAS) and NOAA Weather Radio. SAME-capable receivers use these headers to selectively activate for alerts targeting their programmed county.
 
-</div><div _ngcontent-ng-c366137040="" hide-from-message-actions="" class="table-footer hide-from-message-actions"><!----></div></div></table-block></response-element></div></div>
+# Controls
+
+| Field | Description | Range / Options | Default |
+|---|---|---|---|
+| **Org** | Originator code | WXR, EAS, CIV, PEP | WXR |
+| **Evt** | Event type (index 0–25) | See table below | RWT (index 0) |
+| **FIPS State** | 2-digit US state FIPS code | 00–99 | 39 (Ohio) |
+| **FIPS County** | 3-digit county FIPS code | 000–999 | 007 (Ashtabula) |
+| **Dur H** | Alert duration — hours | 00–99 | 00 |
+| **Dur M** | Alert duration — minutes | 00–59 | 30 |
+
+A live preview of the message string updates on screen as fields are changed.
+
+# Originator Codes
+
+| Code | Meaning |
+|---|---|
+| **WXR** | National Weather Service |
+| **EAS** | EAS Participant (broadcaster or cable system) |
+| **CIV** | Civil Authorities |
+| **PEP** | Primary Entry Point System (presidential-level) |
+
+# Event Codes
+
+| # | Code | Event |
+|---|---|---|
+| 0 | RWT | Required Weekly Test |
+| 1 | RMT | Required Monthly Test |
+| 2 | NPT | National Periodic Test |
+| 3 | NST | National Silent Test |
+| 4 | NMT | National Periodic Test |
+| 5 | EAN | Emergency Action Notification |
+| 6 | EAT | Emergency Action Termination |
+| 7 | NIC | National Information Center |
+| 8 | ADR | Administrative Message |
+| 9 | AVA | Avalanche Watch |
+| 10 | AVW | Avalanche Warning |
+| 11 | BZW | Blizzard Warning |
+| 12 | CFW | Coastal Flood Watch |
+| 13 | CFS | Coastal Flood Statement |
+| 14 | DSW | Dust Storm Warning |
+| 15 | EQW | Earthquake Warning |
+| 16 | EVI | Evacuation Immediate |
+| 17 | FFW | Flash Flood Warning |
+| 18 | FFS | Flash Flood Statement |
+| 19 | FFH | Flash Flood Watch |
+| 20 | FRW | Fire Warning |
+| 21 | HLS | Hurricane Statement |
+| 22 | HUW | Hurricane Warning |
+| 23 | HUH | Hurricane Watch |
+| 24 | SVR | Severe Thunderstorm Warning |
+| 25 | TOR | Tornado Warning |
+
+# Message Format
+
+The transmitted header has the form:
+
+```
+ZCZC-ORG-EVT-SS0CCC+HHMM-0010000-SAMETX--
+```
+
+where `SS` is the state FIPS, `0CCC` is the county FIPS (the leading `0` is literal, part of the SAME county encoding), `HHMM` is the duration, and `-0010000-SAMETX-` are fixed placeholder fields for issue time and station ID. The full message is preceded by 16 preamble bytes and transmitted **3 times** automatically, as required by the SAME standard.
+
+# RF Parameters
+
+| Parameter | Value |
+|---|---|
+| Default frequency | 162.550 MHz (NOAA Weather Radio) |
+| Bandwidth | 1.75 MHz |
+| Sample rate | 1.536 MSps |
+| Modulation | AFSK / FM |
+| Mark tone | 2083 Hz |
+| Space tone | 1563 Hz |
+| Baud rate | ~520.83 bps |
+| FM deviation | 5 kHz |
+| Repeats | 3× |
+
+# Settings Persistence
+
+Settings are saved to `tx_same.ini`.
