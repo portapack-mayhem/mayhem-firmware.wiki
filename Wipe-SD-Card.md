@@ -1,4 +1,27 @@
-Fast fill 512 random block into your sdcard to destroy all data that it has. Do not use this tool unless you are sure you currently need to destroy all the data and you wanted it not recoverable <sub>[1]</sub>.  
-Warning: This tool is not for formatting or cleaning sdcard. As long as you wiped your SD Card with this tool, you would need to format it again with a computer or other similar devices (But not your hackrf or portapack) before you can use it again (save things into it).
+The **Wipe SD Card** app overwrites the FAT (File Allocation Table) region of the SD card with pseudo-random data, destroying the filesystem structure. This makes the card appear blank and unreadable without reformatting.
 
-> p.s. [1] ^ This is not a guarantee.
+This is an [[External-apps-informations|external app]] (`.ppma` file on the SD card).
+
+> [!WARNING]
+> **This is not a secure data erasure tool.** Only the FAT area (~256 KB) is overwritten — the actual file data on the card remains physically intact and may be recoverable with data recovery software. Do not rely on this tool to securely destroy sensitive captures or recordings.
+
+> [!WARNING]
+> **After wiping, the SD card must be reformatted on a PC** before it can be used again. The PortaPack itself cannot reformat the card.
+
+## What it does
+
+When launched, a confirmation dialog appears:
+
+> *"Wipe FAT of SD card?"*
+
+Selecting **Yes** starts the wipe. The app writes 512 blocks of pseudo-random data (512 bytes each = 256 KB total) over the FAT base sectors of the filesystem. A progress bar is shown during the process. The app exits automatically when done.
+
+Selecting **No** returns to the menu without making any changes.
+
+## When to use it
+
+This tool is useful when you want to quickly render the card's contents unnavigable — for example, to prevent casual browsing of captures and recordings. It is **not** suitable as a privacy or security measure if the data must not be recoverable.
+
+## After wiping
+
+The SD card will need to be reformatted (FAT32) on a computer before the PortaPack can use it again. See [[How-to-Format-SDCard]] for instructions.
