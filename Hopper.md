@@ -1,42 +1,65 @@
-# WARNING
-This application is intended solely for experimental purposes. It should not be used for any other reason.
-It is your responsibility to adhere to all local, state, national, and international laws while conducting experiments with this application. Any illegal activities are strictly prohibited.
-This application is not designed for use by individuals under the age of 18. By conducting an experiment with this application, you confirm that you are of legal age in your jurisdiction.
-All experiments conducted using this application are done at your own risk. We are not liable for any damages or losses that may occur as a result of your use.
-We do not and had never provide(d) any form of assistance or support for your experiments. You are solely responsible for any outcomes or consequences that may arise.
-By using this application, you agree to indemnify and hold harmless the developers and all associated parties from any and all claims, damages, losses, liabilities, costs, and expenses (including legal fees) arising out of your use of this application or your violation of these terms.
-This application is provided "as is" without warranty of any kind, either express or implied, including, but not limited to, the warranties of any case.
-We reserve the right to modify these terms and conditions at any time without prior notice. Your continued use of this application following any changes signifies your acceptance of our updated terms.
+> [!WARNING]
+> This application transmits RF signals that may cause interference. Use only for authorised testing on equipment you own or have explicit permission to test. Jamming is illegal in most jurisdictions.
 
-# Hopper
+Hopper transmits on a user-defined list of frequencies, cycling through all of them using the jammer baseband. All listed channels are active simultaneously within the baseband; the "hop" interval controls how long each transmission burst lasts before moving to the next channel. It is designed for testing multi-channel interference resilience on systems you own.
 
-The Hopper app is a specialised transmission tool designed for Frequency Hopping. The Hopper app allows you to transmit on a specific, pre-defined list of channels in a sequence or pattern.
+# SD Card Setup
 
-## Core Functionality
-The Hopper app acts as a list-based transmitter. Instead of manually changing frequencies to jam or test different channels, you load a "hopping list" from your SD card, and the HackRF will cycle through them automatically.
+Frequency lists are stored as `.PHOP` files in the `HOPPER/` directory at the root of the SD card. Each line in the file contains one frequency in Hz. Lines starting with `#` are treated as comments and skipped.
 
-Frequency Lists: It reads .txt files stored in the /HOPPER/ directory on your microSD card.
+**Example file (`HOPPER/mylist.PHOP`):**
+```
+# My test frequencies
+433920000
+315000000
+868000000
+```
 
-Transmission Patterns: You can set it to cycle through these frequencies in different orders (e.g., sequential, random, or custom patterns).
+Up to **80 frequencies** can be loaded. Additional entries beyond the limit are ignored.
 
-Dwell Time: You can control how long the radio stays on each frequency before "hopping" to the next one.
+# Controls
 
-## Key Use Cases
+* **📁 (Load)**: Opens a file browser in `HOPPER/`, filtered to `.PHOP` files. Replaces the current list.
+* **💾 (Save)**: Prompts for a filename and saves the current frequency list as a `.PHOP` file in `HOPPER/`.
+* **➕ (Add)**: Opens the frequency keypad to add a single frequency to the current list.
+* **🗑 (Delete)**: Removes the currently highlighted frequency from the list.
+* **🧹 (Clear)**: Clears the entire frequency list after confirmation.
+* **START / STOP**: Begins or ends transmission.
 
-Testing FHSS Resilience: If you are developing a radio system that uses Frequency Hopping Spread Spectrum (FHSS), you can use the Hopper app to simulate interference on specific channels to see how well your system handles the "noise."
+# Settings
 
-Targeted Multi-Channel pen testing: If you know a target uses three specific frequencies (e.g., three different LoRa channels), you can set the Hopper to only transmit on those three, rather than wasting power over the entire 868 MHz band.
+* **Type**: Signal type generated on each channel. Options (with defaults in bold):
+  * `Rand FSK` — Random FSK noise
+  * `FM tone` — FM-modulated tone
+  * `CW sweep` — Continuous wave sweep
+  * **`Rand CW`** — Random amplitude CW (default)
+  * `Sine` — Sine wave
+  * `Square` — Square wave
+  * `Sawtooth` — Sawtooth wave
+  * `Triangle` — Triangle wave
+  * `Chirp` — Linear frequency chirp
+  * `Gauss` — Gaussian noise
+  * `Brute` — Broadband noise
 
-## How to Use It
-Create a List: Create a text file on your PC with one frequency per line (in Hz, e.g., 2412000000).
+* **Speed**: Modulation speed / symbol rate within each channel:
+  * `10 Hz`, `100 Hz`, `1 kHz`, **`10 kHz`** (default), `100 kHz`
 
-Change the file extension from .txt to .PHOP and save the file to SD: Place the file in the HOPPER folder on your PortaPack's SD card.
+* **Hop**: Dwell time per channel before switching:
+  * **`0ms !!`** — Fastest possible; **causes the HackRF UI to freeze**. Press the hardware RESET button to recover.
+  * `1ms`, `10ms`, **`50ms`** (default), `100ms`, `1s`, `2s`, `5s`, `10s`
 
-Launch the App: Open Hopper from the Transmit menu.
+* **TX** (1–180 seconds): How long the app transmits before entering the sleep/pause period.
 
-Select File: Use the file browser within the app to load your list.
+* **Sle3p** (1–60 seconds): Duration of the pause (cooldown) between TX bursts. During the pause the transmitter is disabled. This TX→pause cycle repeats continuously while running.
 
-Adjust Timing: Set the "Hop Speed" (how fast it switches) and the transmission power (Gain).
+* **Jitter** (1–60, unit: /60 seconds): A random offset applied to the TX and pause timers using an LFSR sequence, preventing a perfectly regular duty cycle. Higher values mean more timing variation.
 
-![Hopper_Screenshot](https://github.com/user-attachments/assets/1f256657-bf3f-406b-901e-86e0e0c18798)
+* **Gain** (0–47): TX gain.
+* **A** (0/1): RF amplifier on/off.
 
+# Frequency Counter
+
+The display shows the current channel number and total number of active channels (e.g. `03/05`) as the baseband cycles through them.
+
+> [!NOTE]
+> Hopper has no settings persistence — frequency lists must be reloaded from SD card after each app launch.
