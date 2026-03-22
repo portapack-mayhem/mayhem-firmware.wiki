@@ -1,37 +1,70 @@
+# Main Controls
+
+This page describes the common controls that appear across most receiver and transmitter apps.
+
 ## Frequency
-When a Frequency field is selected, the frequency can be updated in several ways: Turning the encoder dial will adjust the frequency by the Step size. A short press of the select button will bring up a screen where the frequency can be entered directly. A long press of the Select button allows enters a mode where individual digits may be adjusted using the dial (press Select again to exit this tuning mode).
+
+When the frequency field is selected, the frequency can be changed in three ways:
+
+- **Encoder dial:** Adjusts the frequency by the currently set step size.
+- **Short press of Select:** Opens the direct frequency entry screen, where a frequency can be typed in.
+- **Long press of Select:** Toggles *digit mode*. In digit mode, the cursor highlights a single digit of the frequency. Left/Right move the cursor between digit positions; Up/Down (or the encoder) adjust the value of the selected digit. Long press again to exit digit mode.
+
+The nine digit positions represent: 1 GHz, 100 MHz, 10 MHz, 1 MHz, **·** (decimal), 100 kHz, 10 kHz, 1 kHz, 100 Hz.
 
 ## Step size
-The step size when changing frequency can be changed as a secondary function when the frequency is selected. The range of settings are: 10M,1M,500k,250(N2),100k(FM2),50k(FM1),25k(EU NFM),12k5(EU NFM),10k(US AM),9k(EU AM),8.33k(AIR),6k3 (EU DIG),5k(SA AM),3k,1k,100Hz, 50Hz and 10Hz.
+
+The step size used when turning the encoder dial can be changed as a secondary option when the frequency field is focused. The available steps are:
+
+`10Hz` · `50Hz` · `0.1kHz` · `1kHz` · `5kHz (SA AM)` · `6.25kHz (NFM)` · `8.33kHz (AIR)` · `9kHz (EU AM)` · `10kHz (US AM)` · `12.5kHz (NFM)` · `15kHz (HFM)` · `25kHz (N1)` · `30kHz (OIRT)` · `50kHz (FM1)` · `100kHz (FM2)` · `250kHz (N2)` · `500kHz (WFM)` · `1MHz`
 
 ## Bandwidth
-It is often the case that the PortaPack user does not know the filter bandwidth to use or what they have selected. The system uses: Finite  Impulse Response (FIR) Filters and the settings are held in the dsp_fir_tap_hpp file, and are selected from the use interface.  They can be selected for different modulation modes.
 
-* **NFM:** It should be noted for the NFM, there are 3 emission types 16KF3E (16k),11KF3E (11k)and 8K5F3E (8k5) .The 16k option should be selected when the channel spacing is 25kHz. For 12.5kHz then normally 8.5kHz should be used, but some over modulated system may benefit with using the 11kHz bandwidth filter. 
+The IF filter bandwidth selects which FIR filter is applied to the received signal. Available options depend on the modulation mode:
 
-* **WFM:** This is emission types 200KF8E emission type. The Wide Band filter is limited to 96kHz stereo signal and then combined to a 48Khz mono signal.
+**AM:** `DSB 9k` · `DSB 6k` · `USB+3k` · `LSB-3k` · `CW`
 
+- `DSB 9k` and `DSB 6k` are standard double-sideband AM (9K00A3E and 6K00A3E).
+- `USB+3k` and `LSB-3k` are single-sideband (2K80J3E), upper and lower respectively.
+- `CW` uses a 200 Hz filter centred at 700 Hz.
 
-* **AM:**  The AM emission types supported are:
+**NFM:** `8k5` · `11k` · `12k5` · `16k`
 
-* _9K00A3E for AM double sideband 9kHz._
-* _6K00A3E for AM double sideband 6kHz._
-* _2K80J3E for AM Lower Side Band LSB -3 - 0kHz._
-* _2K80J3E for AM Lower Side Band USB 0 - 3kHz._
-* _150HA1A / 150HJ2A for AM Continuous Wave. The filter is 200 Hz wide and centred around 700Hz._
+- `16k` (16KF3E) is for 25 kHz channel spacing.
+- `12k5` is standard for 12.5 kHz channels; overmodulated systems may benefit from `11k`.
+- `8k5` (8K5F3E) is for narrow 12.5 kHz spacing where tighter filtering is needed.
 
-* **TPMS:** This is a non standard specialized shaped filter that is 200kHz wide. 
+**WFM:** `80k` · `180k` · `200k`
 
-## Gain Controls 
-**The Gain Controls are  critical to the best use of the PortaPack / HackRf.**  HackRF provides three different analogue gain controls on RX and two on TX. The three RX gain controls are  RF “amp”, 0dB or +14 dB),”IF“ 0 to 40 dB in 8 dB steps), and baseband Vga ( 0 to 62 dB in 2 dB steps). The two TX gain controls are at the RF (0 or 14 dB) and IF (0 to 47 dB in 1 dB steps) stages.
- 
-HackRF has two RF amplifiers close to the antenna port, one for TX and one for RX. These amplifiers have two settings: on or off. In the off state, the amps are completely bypassed. They nominally provide 14 dB of gain when on, but the actual amount of gain varies by frequency. In general, expect less gain at higher frequencies. For fine control of gain, use the IF and/or baseband gain options.
- 
-It should be noted in the PortaPack, **the RF settings are called either “Amp” or not labelled**, and may be shown next to the IF / Baseband setting as a “0” or “1”  for RX or in the case of Audio App it appears when you select either IF/ Baseband gain as "Amp" on the line below. For the TX then its shown as “0” or “14" this adds 14dB of gain to the output signal. 
+- `200k` covers a full stereo FM broadcast signal.
+- `80k` is a narrower option useful for weaker stations or reduced bandwidth.
 
-A good default setting for RX is to start with is RF (Amp=0) i.e. RF amp is off, IF=16, Baseband=16. Increase or decrease the IF and baseband gain controls roughly equally to find the best settings for your situation. Turn on the RF amp if you need help picking up weak signals. If your gain settings are too low, your signal may be buried in the noise. If one or more of your gain settings is too high, you may see distortion (look for unexpected frequencies that pop up when you increase the gain) or the noise floor may be amplified more than your signal.
+## Gain controls
 
-![294762980-a47d5c5f-9080-40ba-82e3-04851a09e210](https://github.com/portapack-mayhem/mayhem-firmware/assets/13151053/d0eea0c2-097f-4a71-a498-4ceb03bdaa67)
+The HackRF has three independent RX gain stages and two TX gain stages. The image below shows their position in the Audio receiver app — the layout is the same across all receiver apps.
 
+![Gain controls in the Audio receiver app](https://github.com/portapack-mayhem/mayhem-firmware/assets/13151053/d0eea0c2-097f-4a71-a498-4ceb03bdaa67)
 
-To get the optimal level use the radio saturation monitor in the radio section of the [DFU Overlay](DFU-overlay).
+### RX gain
+
+| Label in UI | Stage | Range | Step |
+|---|---|---|---|
+| **AMP** | RF amplifier (at antenna port) | 0 dB or +14 dB | on/off |
+| **LNA** | IF / low-noise amplifier | 0 – 40 dB | 8 dB |
+| **VGA** | Baseband variable gain amplifier | 0 – 62 dB | 2 dB |
+
+The RF amp is shown as `0`/`1` in most RX apps. In the Audio app, it appears as `Amp` on the line below LNA/VGA when one of those fields is selected.
+
+A good starting point for most signals is: **AMP off, LNA 16, VGA 16**. Increase LNA and VGA roughly equally until the signal is clear. Enable AMP only for very weak signals — it can degrade SNR if the noise floor is already high, or if a strong signal is present.
+
+> [!NOTE]
+> Setting gain too high causes ADC saturation, which appears as broadband noise or spurious signals across the waterfall. The **Satu%** field in the [[DFU-overlay]] shows the current saturation percentage in real time and helps dial in the optimal setting.
+
+### TX gain
+
+| Label in UI | Stage | Range | Step |
+|---|---|---|---|
+| **AMP** | RF amplifier (at antenna port) | 0 dB or +14 dB | on/off |
+| **Gain** | TX VGA | 0 – 47 dB | 1 dB |
+
+The TX amp is shown as `0` or `14` in TX apps.
