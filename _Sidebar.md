@@ -4,7 +4,7 @@
 [**Contributing Guidelines**](Contributing-Guidelines)  
 [**How to ask questions correctly**](How-to-ask-questions-in-correct-way)  
 
-## Hardware
+## <u>Hardware</u>
 * [PortaPack Versions (which one to buy)](PortaPack-Versions)
 * [Features](Features)
 * HackRF Versions
@@ -25,7 +25,7 @@
   * [USB‐C charging modification for older HackRF boards](USB‐C-charging-modification-for-older-HackRF-boards)
 
 
-## User manual
+## <u>User manual</u>
 ### * [Intended use and Legality](Intended-Use-and-Legality)
 * [Usage cautions](Usage-cautions)
 * [First steps](First-steps)
@@ -59,7 +59,7 @@
   * [SolveBoard](Troubleshooting#solveboard)
   * [How to Format SDCard](How-to-Format-SDCard)
   * [What if I don't like some of the apps](What-if-I-don't-like-some-of-the-apps)
-### * [Applications](Applications)
+###  <u>[Applications](Applications)</u>
   * [Receivers](Receivers)
     * [ACARS](ACARS)
     * [ADS-B](Automatic-dependent-surveillance–broadcast-(ADS-B))
@@ -210,10 +210,10 @@
     * [Space Invaders](Space-Invaders)
     * [Tetris](Tetris)
   * [HackRF Mode](HackRF)
-## Misc
+## <u>Misc</u>
   * [USB Serial Console](usb-serial-console)
   * [Waterfalls Colors](waterfalls-color-schemes)
-## Developer Manual
+## <u>Developer Manual</u>
   * [Compilation of the firmware](Compile-firmware)
      * [Compile on WSL with ninja](Compile-on-WSL-with-ninja)
      * [How to compile on Windows faster with WSL 2](How-to-compile-faster-with-WSL-2)
