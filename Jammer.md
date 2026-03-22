@@ -1,49 +1,73 @@
-## WARNING
+> [!WARNING]
+> Intentional radio jamming is illegal in most countries, including all EU member states and the United States. Use only for authorised testing on equipment you own in a shielded environment. You are solely responsible for compliance with all applicable laws.
 
-* This application is intended solely for **experimental** purposes. It should not be used for **any other reason**.
-* It is your responsibility to adhere to all local, state, national, and international laws while conducting **experiments** with this application. Any illegal activities are strictly prohibited.
-* This application is not designed for use by individuals under the age of 18. By conducting an **experiment** with this application, you confirm that you are of legal age in your jurisdiction.
-* All **experiments** conducted using this application are done at your own risk. We are not liable for any damages or losses that may occur as a result of your use.
-* We do not and had never provide(d) any form of assistance or support for your **experiments**. You are solely responsible for any outcomes or consequences that may arise.
-* By using this application, you agree to indemnify and hold harmless the developers and all associated parties from any and all claims, damages, losses, liabilities, costs, and expenses (including legal fees) arising out of your use of this application or your violation of these terms.
-* This application is provided "as is" without warranty of any kind, either express or implied, including, but not limited to, the warranties of any case.
-* We reserve the right to modify these terms and conditions at any time without prior notice. Your continued use of this application following any changes signifies your acceptance of our updated terms.
+Jammer TX transmits interference signals across up to three independently configured frequency ranges simultaneously. Each range is split into 1 MHz segments (hops), and the jammer cycles through them sequentially. All three ranges are active at the same time when enabled.
 
+# Range Tabs (Range 1 / Range 2 / Range 3)
 
+Each tab configures one independent frequency range. The three ranges operate together when transmitting.
 
-## About
-The App can transmit various forms of noise to cause a denial of service in radio devices. This includes cell phones, cordless phones, Wi-Fi, remote controls, and other devices. A number of people have tested the jamming capability and found it to work though very dependent on the configuration the interference source, and the power of the signal. The jamming range of the system due to the low transmit power will be in the range of a few meters. Good antennas and power amplifiers can increase the strength of the jamming signal.
+* **Enable range** (checkbox): Activates this range. At least one range must be enabled to start.
+* **Load range**: Opens the Freqman frequency manager to load a saved range from the `FREQMAN/` directory on the SD card.
+* **Start / Stop buttons**: Set the lower and upper bound of the range directly. Can also be set by loading a range.
+* **Center / Width buttons**: Alternative way to define the range by center frequency and bandwidth.
 
-The App has three tabs for Range 1, Range 2, Range 3. These can be separately enabled and work in a sequential way moving from range 1,2,3. This will limit the scan time in each range and of the interfering signal that is generated. The total for the interference range is a maximum limit of 24Mhz.
-The movement of the jamming signal across the band is carried out in 1MHz chunks (Hops) and the hop time is set to move to the next band segment in sequential order.
+The combined bandwidth across all enabled ranges must not exceed **80 MHz** in total (80 × 1 MHz segments). Exceeding this limit shows an error and prevents transmission from starting.
 
-The output power of the Jammer is set at the maximum level posible, typicall 5-10dBm.
- 
-## Settings
-The items described below are applicable to each of the 3 Range Tabs. Key Items on each of the Range App tabs, that can be selected with the cursor and changed with the encoder knob are:
+The hop counter (e.g. `03/12`) next to the Type field shows which 1 MHz segment is currently being transmitted and the total number of segments across all active ranges.
 
-* **Title bar:** The usual items may be changed and displayed.
-* **Enable range:** This tick box enables this range.
-* **Load Range:** This brings up the frequency ranges stored in FREQMAN directory in the SD card. Each category can be selected and then the individual ranges selected. It is good to select ranges with in the Jammer category and that you make sure they are less than 24MHz for the start to end range.
-* **Start:** This sets the start range. It can be manually completed or loaded as part of the load range.
-* **Centre:** This sets the center of the range. It can be manually completed or loaded as  part of the load range.
-* **Stop:** This sets the stop range. It can be manually completed or loaded as part of the load range 
-* **Range:** This sets the range (Max 24MHz).It can be manually completed or loaded as  part of the load range
-* **Type:** This is the type of jamming signal of: Random CW, SW sweep, FM tone, Random FSK. 
-* **Speed:** This is the speed that the jamming signal is moved across the hop segment selected.
-* **Hop:** This is the hopping interval between the 1MHz segment that the jamming signal is transmitting. There are 6 values from 10ms to 10s. The information next to Type: (see above) e.g. 1/ 4 indicates that is the jamming signal is in the first 1MHz Hop; there are 4 Hops. If the frequency is a fraction of a Hop then it will generate the jamming signal in that Hop for the same time as other Hops
-* **TX:** The Time the Jammer App is Transmitting
-* **Sle3p:** The sleep time between Transmission. 
-* **Jitter:** This setting alters the deviation from true periodicity of the signal and is used to increase the spectral density of the jamming signal. It can be set between 1 and 60.
-* **Start:** This enables the start of the jamming signal an after the TX time, it will pause for the Sleep time, and then restart. If the button is pressed it will stop the transmission.
+# Settings
 
-## USE 
-The jamming effect is very dependent on the configuration of the above settings. It is recommended that you start with a small frequency range; if possible. But lets take Wi-Fi in the 2.4GHz range channels 1, 6, or 11. As an example, we can generate more than 24Mhz wide of the start frequency of  2.400GHz start to 2.424GHz.  We can set:
-* Type: Rand CW, 
-* Speed: 10Hz, 
-* Hop 10ms, 
-* TX: 10Secs, 
-* Sle3p: 2Secs 
-* Jitter: 20/60. 
+* **Type**: Signal type generated in each hop segment:
 
-This signal, unless it is very close to the device, will not jam the target signals even though the average power across the band is +7dBm. If the target is in a narrower frequency range, then it has a greater affect, in terms of jamming due to the increase of Spectral density of the jamming signal.
+  | Option | Description |
+  |--------|-------------|
+  | `Rand FSK` | Random FSK noise |
+  | `FM tone` | FM-modulated tone |
+  | `CW sweep` | Continuous wave sweep |
+  | `Noise` | Random amplitude noise |
+  | `Sine` | Sine wave |
+  | `Square` | Square wave |
+  | `Sawtooth` | Sawtooth wave |
+  | `Triangle` | Triangle wave |
+  | `Chirp` | Linear frequency chirp |
+  | `Gauss` | Gaussian noise |
+  | `Brute` | Broadband noise |
+
+* **Speed**: Modulation rate within each hop segment: `10 Hz`, `100 Hz`, `1 kHz`, `10 kHz`, `100 kHz`
+
+* **Hop**: Dwell time per 1 MHz segment before moving to the next:
+  `Off`, `10ms`, `50ms`, `100ms`, `1s`, `2s`, `5s`, `10s`
+  — `Off` disables segment hopping; the jammer stays on each segment indefinitely.
+
+* **TX** (1–180 seconds): How long the jammer transmits before entering the sleep pause.
+
+* **Sleep** (0–60 seconds): Pause duration between TX bursts. When **Sleep = 0**, the TX/pause cycle is disabled entirely and the jammer transmits continuously without stopping. When Sleep > 0, the jammer alternates between TX and pause, with the button label changing to `PAUSED` during the sleep period.
+
+* **Jitter** (0–60, unit: /60 seconds): Adds a random LFSR-based offset to the TX and sleep timers to prevent a perfectly periodic duty cycle. `0` = no jitter.
+
+* **Gain** (0–47): TX gain.
+* **A** (0/1): RF amplifier on/off.
+
+# Transmission Parameters
+
+| Parameter | Value |
+|-----------|-------|
+| Baseband bandwidth | 28,000,000 Hz (max TX LPF) |
+| Sampling rate | 3,072,000 Hz |
+
+# Example Configuration (2.4 GHz Wi-Fi)
+
+To target Wi-Fi channels 1, 6, and 11 (2.400–2.483 GHz):
+
+* Range 1: Start `2400000000`, Stop `2483000000`
+* Type: `Noise`
+* Speed: `10 kHz`
+* Hop: `10ms`
+* TX: 30 Secs, Sleep: 0 (continuous)
+* Jitter: 0
+
+Note that the HackRF's low transmit power (~5–10 dBm) limits effective jamming range to a few metres without an external amplifier.
+
+> [!NOTE]
+> Jammer TX has no settings persistence — all settings reset when the app is closed.
