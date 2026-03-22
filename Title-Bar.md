@@ -17,7 +17,7 @@ The right side contains a configurable set of icons, added left to right in this
 
 | Icon | What it shows | When tapped | Active colour |
 |---|---|---|---|
-| **Camera** | — | Takes a [[Screenshots\|screenshot]] | — |
+| **Camera** | — | Takes a [[Screenshot\|screenshot]] | — |
 | **Sleep** (moon) | — | Activates [[Sleep-mode\|sleep mode]] | — |
 | **Stealth** | Stealth mode on/off | Toggles [[Stealth-Mode\|stealth mode]] | Green |
 | **Converter** (up/down arrow) | Up- or down-converter selected | Toggles converter on/off | **Red** when active |
