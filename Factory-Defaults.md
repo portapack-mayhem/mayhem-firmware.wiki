@@ -1,39 +1,67 @@
-# Why a reset to factory defaults
+# Factory Defaults
 
-Sometimes with an update some settings management is changed and render the actual settings set in various place not working correctly or clearly killing some apps.
+## Why reset to factory defaults
 
-To resolve this you can try to reset these settings. For that, you'll have to clear the persistent settings and clean some directories on your SDCARD.
+After a firmware update, some settings may be stored in an incompatible format, causing apps to malfunction or the device to behave unexpectedly. Resetting to factory defaults clears these settings and returns the device to a known-good state.
 
-# Guide
+There are two separate stores that may need to be reset:
 
-The best way to achieve the reset is to take out the SDCARD and do the cleanings on it on computer.
- 
-Boot the unit without the SDCARD (you may need to press your boot key), get into the 'Settings' / 'P.Memory Mgmt' menu and clean the persistent memory using the button. 
+- **Persistent memory (P.Mem):** Stores device-wide settings such as frequency, corrections, UI options, and radio configuration. Held in battery-backed RAM (requires a working coin cell battery).
+- **SETTINGS directory on SD card:** Stores per-app settings saved by the "App Load and Save" feature.
 
-Shutdown. 
+## Resetting persistent memory (P.Mem)
 
-While you're at it update the SDCARD content to latest if not done. 
+### Via the Settings menu
 
-Put back the SDCARD.
+Navigate to **Settings → P.Memory Mgmt**. The following options are available:
 
-Boot (may need boot key). 
+| Button / Control | Function |
+|---|---|
+| Use SD card for P.Mem | Store P.Mem on SD card instead of coin-cell-backed RAM (useful if coin cell is dead or missing) |
+| Save P.Mem to SD card | Back up current P.Mem contents to SD card |
+| Load P.Mem from SD Card | Restore P.Mem from a previously saved SD card backup |
+| Reset P.Mem to defaults | Reset all persistent memory settings to factory defaults |
 
-You can now use your device like if it was installed first.
+Pressing **Reset P.Mem to defaults** opens a confirmation dialog:
 
-## SDCARD
+> *"This will reset the P.Mem to default settings."*
 
-### 'SETTINGS' directory
+Confirm with **Yes** to apply the reset. The status bar refreshes immediately.
 
-Delete all the files under 'SETTINGS' to reset "App Load and Save" settings as well as the configuration of the "P.Mem" menu. (note: this does not reset the persistent memory itself).
+### Via button combination at boot
 
-### 'hardware' directory
-NOTE FIRST: this reset the saved boot config key. 
-In case you think it's not booting because of a bad saved detection, delete the file under that directory.
+If the device is in a state where it cannot be navigated normally, persistent memory can be bypassed at startup. Hold the **Left** and **Right** buttons simultaneously while powering on or pressing reset. The device will boot as if P.Mem is empty, loading factory defaults without modifying the stored contents.
 
-## PERSISTENT MEMORY
+> [!NOTE]
+> This bypass is temporary — P.Mem is not permanently cleared by this method. To permanently reset, use the Settings menu as described above.
 
-Get into 'Settings' , 'P.Memory Mgmt' and click on the '! reset p.mem, load defaults !'. This resets all configuration settings that are stored in persistent memory.  Note that persistent memory settings are sometimes reset automatically following a firmware upgrade or downgrade, specifically if there is a firmware change that affects the persistent memory data format, or if the coin cell battery is discharged.  For a complete list of settings stored in persistent memory, the "Debug Dump" app can be used to create a file listing all persistent memory settings.
+### Automatic reset
 
-In case the p.mem contents somehow block the startup (the screen stays black and the RX led blinks rapidly that typically happen after flashing a different build) the p.mem can be ignored during startup by holding down the left and right buttons while starting up the device.
+P.Mem is reset to defaults automatically in two cases:
+- After a firmware upgrade or downgrade that changes the P.Mem data structure version
+- When the coin cell battery is discharged (P.Mem loses power and becomes invalid)
 
-### 
+## Resetting SD card settings
+
+### SETTINGS directory
+
+Delete all files under the `SETTINGS/` directory on the SD card. This resets all per-app settings saved via "App Load and Save", as well as the P.Memory Mgmt configuration (e.g. the SD pmem flag file). It does **not** reset the persistent memory itself.
+
+> [!NOTE]
+> Updating the SD card content to the latest release is a good opportunity to do this cleanup. The firmware does not automatically remove old or incompatible settings files.
+
+## Full reset procedure
+
+For a complete reset (both P.Mem and SD card settings):
+
+1. Remove the SD card and connect it to a computer.
+2. Delete all files under `SETTINGS/`.
+3. Optionally update the SD card content to the latest release.
+4. Reinsert the SD card.
+5. Boot the device without the SD card first (hold the boot key if required), go to **Settings → P.Memory Mgmt**, and press **Reset P.Mem to defaults**.
+6. Shut down, reinsert the SD card, and boot normally.
+
+The device will now behave as if freshly set up.
+
+> [!NOTE]
+> The "Debug Dump" app (under **Settings → Debug → Debug Dump**) can generate a file listing all current persistent memory settings — useful for diagnosing issues before resetting.
