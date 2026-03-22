@@ -1,63 +1,65 @@
-This app allows captured signals to be replayed.
 
 # The UI
 
 ![Playlist](https://github.com/portapack-mayhem/mayhem-firmware/assets/3761006/8e494c6a-bed6-43f8-8af0-aca58f7958ff)
 
-Top controls
-* The top line is the name of the currently selected capture file to play (*.C8 or *.C16) .
-* The second line has the Frequency (which can be modified) and the capture's sample rate.
-* At the end of the second line, there are two progress bars. The top indicates the progress in playlist, and the bottom indicates the transmit progress of the current item.
-* The third line indicates the length in seconds of the current item. You can set the TX gain (0-47), TX amp (0|14), loop mode, and toggle playback.
-* The fourth line indicates in the left part , the current item number / from total items in that list , (example 1/2) , and in the right ,  the current playlist file name (could be new if we want to save later , or existing one if we are pre-loading it ).
+Replay transmits captured IQ files (`.C16` or `.C8`) over the air. Files can be played individually or organized into a playlist (`.PPL`) for sequential playback with optional delays between entries.
 
-Buttons
-* Left/Right buttons allow you to change the currently selected track.
-* "+ File" button will open the file picker to select a new C8/C16 (capture) file to add at the *END* of the playlist.
-* X button will delete the currently selected item from the playlist.
-* Open button will open the file picker to select a new PPL (playlist) file. This will overwrite the current playlist.
-* Save button will save the modification to the current playlist.
+# Display
 
-Tips and Quirks
-- When "Loop" is checked, it will continue to play the entire playlist until stopped.
-- Playback always restarts from the beginning of the playlist.
-- Once a capture has been added to the playlist, you can modify the playback center frequency. This is done on a per-track basis and is _NOT_ saved as part of the playlist.
-- If a capture file is missing its metadata (partner) file, then the TX frequency and 500K sample rate are assumed.
-- A new, unique file name is created when a new capture file is added to an empty playlist. This playlist is not saved unless you press save.
-- You can also browse to a Capture (C8/C16) or Playlist (PPL) file in the FileMan and select it to open it in Replay.
-- NB: Delay (see below) hangs the UI thread and will appear to freeze the device. You have to restart to interrupt the delay.
+* **Line 1**: Name of the currently loaded capture file.
+* **Line 2**: Frequency (editable) and sample rate of the current track. Two stacked progress bars on the right — the top shows position within the playlist, the bottom shows transmit progress of the current file.
+* **Line 3**: Duration of the current track in seconds. TX gain (0–47), TX amp (0/14), Loop checkbox (default: on), and the play/stop button.
+* **Line 4**: Current track number / total tracks (e.g. `1/2`) on the left, current playlist filename on the right.
 
-# Replay Single File
+A live waterfall is displayed below the controls during transmission.
 
-When the app starts, you have an empty playlist and the "+ File" button is focused. If you just want to play back a single item, press the "+ File" button and select a C8/C16 file with the file picker.
-The play button will be automatically focused once you've made a selection. This allows for fast, 2-click, playback.
+# Controls
 
-# Playlist
+* **◄ / ►**: Navigate to the previous or next track in the playlist.
+* **📄 (Add file)**: Opens the file picker to select a `.C16` or `.C8` capture file and append it to the end of the playlist.
+* **🗑 (Delete)**: Removes the currently selected track from the playlist.
+* **📂 (Open)**: Opens the file picker to load a `.PPL` playlist file. This replaces the current playlist.
+* **💾 (Save)**: Saves the current playlist to the active `.PPL` file.
+* **Loop** (checkbox, default: on): When enabled, the playlist restarts from the beginning after the last track finishes.
+* **▶ / ■**: Start or stop playback.
 
-A sample TESLA.PPL file is included in the SD card.
+The frequency field is editable per-track and is not saved to the playlist file.
 
-The file with PPL extension is just text file, you could edit it with any of the text editor.
+# Playing a Single File
 
-Playlist files are comma delimited and have the following structure:
+When the app opens with an empty playlist, the Add file button is automatically focused. Press it, select a `.C16` or `.C8` file, and the play button receives focus immediately — allowing fast two-button playback.
 
+You can also open a capture or playlist file directly from the File Manager app, which will launch Replay with that file pre-loaded.
+
+# Playlist Files
+
+Playlist files use the extension `.PPL` and are stored in the `PLAYLIST/` directory on the SD card. They are plain text, comma-delimited files.
+
+**Format:**
 ```
-ABSOLUTE_PATH_TO_C16_FILE,DELAY  
-#COMMENTS
+ABSOLUTE_PATH_TO_FILE,DELAY_MS
+# Comment lines starting with # are ignored
 ```
 
-For example, a valid playlist file could contain:
+The delay (in milliseconds) is optional. If omitted, no pause is inserted between tracks.
+
+> [!WARNING]
+> The pre-delay is implemented as a blocking sleep on the UI thread. Setting a long delay will cause the device to appear frozen for that duration. There is no way to interrupt it other than resetting the device.
+
+**Example:**
 ```
-# Playlist file example
-# capture path, pre-delay milliseconds (optional)
+# Playlist file
 /SAMPLES/TeslaChargePort_US.C16
 /SAMPLES/TeslaChargePort_EU_AU.C16,100
 ```
 
-It will do:  
-1. Play SAMPLES/TeslaChargePort_US.C16 referring the freq and rate config of its partner file 
-2. pause 100 ms  
-3. Play SAMPLES/TeslaChargePort_EU_AU.C16 referring the freq and rate config of its partner file  
-4. over.  
+This plays the US file, then pauses 100 ms, then plays the EU/AU file.
 
-When "Loop" is checked, the playlist will be repeated until you manually stop it by press the "stop" button.
-Once stopped, playback will start over from the beginning of the list.  
+When a new capture file is added to an empty playlist, a new playlist file is created automatically with the name `PLAY_XXXX.PPL` in `PLAYLIST/`. The playlist is not saved to disk until you press the Save button.
+
+**Metadata fallback:** If a capture file has no matching `.TXT` metadata file, the current transmit frequency and a sample rate of 500,000 Hz are assumed.
+
+# Settings Persistence
+
+Settings are saved to `tx_replay.ini`.
