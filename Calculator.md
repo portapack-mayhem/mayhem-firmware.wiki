@@ -1,6 +1,5 @@
 The **Calculator** is a FORTH-programmable scientific RPN (Reverse Polish Notation) calculator based on the [IVT (IVEE-TINY)](https://github.com/zooxo/ivee) engine by zooxo/deetee.
 
-This is an [[External-apps-informations|external app]] (`.ppma` file on the SD card).
 
 ## What is RPN?
 
