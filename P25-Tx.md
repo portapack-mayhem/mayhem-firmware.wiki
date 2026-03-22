@@ -1,58 +1,47 @@
-# 🎯 Overview
+> [!WARNING]
+> P25 TX transmits a simulated trunked radio control channel. Transmitting on frequencies you are not licensed for is illegal and may interfere with public safety communications. Use only on licensed frequencies, in RF-shielded environments, or with a dummy load.
 
-**P25 Control Channel TX** is an application that simulates a **Project 25 (P25) trunked radio control channel**. It allows users to generate and transmit a configurable P25 control channel for testing radios, receivers, and decoding software.
+P25 TX generates a continuous P25 Phase 1 trunked control channel (TSCC). It cycles through TSBK (Trunked System Block) packets that identify the network and assign voice channels to talkgroups, allowing P25 radios and decoders to lock onto and follow the simulated system. Frames are transmitted continuously in a loop until stopped.
 
-<img height="360" alt="P25 Control Channel Emulator Image" src="[INSERT IMAGE HERE]" />
+# Transmission Parameters
 
-The application allows users to configure core trunking parameters such as:
+| Parameter | Value |
+|-----------|-------|
+| Default frequency | 155.000 MHz |
+| Bandwidth | 12,500 Hz (12.5 kHz) |
+| Sample rate | 2,400,000 Hz |
+| Modulation | C4FM, 9600 baud |
+| Frame type | TSBK (DUID 0x07) |
 
-* **NAC (Network Access Code)**
-* **WACN (Wide Area Communication Network ID)**
-* **System ID**
-* **RFSS (RF Subsystem ID)**
-* **Site ID**
-* **Talkgroup IDs (TG)**
-* **Voice Channel (VCH) assignments**
+# Controls
 
-When **Voice Channel (VCH) emulation** is enabled, the system will simulate **active voice calls** by generating trunking channel grant messages that instruct radios to move to the configured voice channel. This allows radios to behave as if a real P25 system is operating.
+All fields are hexadecimal.
 
-This makes the application useful for:
+| Field | Digits | Description | Default |
+|-------|--------|-------------|---------|
+| **NAC** | 3 hex | Network Access Code | `293` |
+| **SYS** | 3 hex | System ID | `001` |
+| **WACN** | 5 hex | Wide Area Communication Network ID | `BEEF0` |
+| **RFSS** | 2 hex | RF Subsystem ID | `01` |
+| **SITE** | 2 hex | Site ID | `01` |
+| **TG** | 4 hex | Talkgroup ID included in voice channel grant messages | `0001` |
+| **VCH** | 3 hex | Voice Channel number assigned in group voice grant messages | `001` |
 
-* **Testing P25 receivers**
-* **Developing trunking decoders**
-* **Radio firmware experimentation**
-* **Lab environments for SDR development**
+* **Frequency / Gain / AMP**: Standard TX controls. The configured frequency is also embedded into the IDEN\_UP TSBK packet as the channel centre frequency.
+* **Start / Stop**: Begins or halts continuous TSBK transmission. Status shows `TX TSCC` while running.
 
----
+# TSBK Sequence
 
-## :warning: **Warning** :warning:
+The app transmits a repeating 5-packet cycle:
 
-This application **transmits a simulated P25 trunked control channel**.
+1. `IDEN_UP` (0x3D) — Channel identifier with frequency
+2. `NET_STATUS` (0x3B) — WACN and System ID
+3. `RFSS_STATUS` (0x3A) — RFSS and Site identification
+4. `GRP_V_GRANT` (0x00) — Group voice channel grant for the configured TG / VCH
+5. `NET_STATUS` (0x3B) — repeated
 
-Transmitting on frequencies that you are **not licensed or authorized to use may be illegal** and could interfere with real radio systems, including **public safety communications**.
+Each packet is BCH(63,16)-encoded, 1/2-rate trellis-encoded, interleaved, and status-symbol-inserted per the P25 Phase 1 standard before transmission.
 
-Only use this software:
+# Settings Persistence
 
-* On **licensed frequencies**
-* On **amateur bands where permitted**
-* Inside **RF shielded environments**
-* With **dummy loads or lab setups**
-
-The author assumes **no responsibility for misuse** of this software. Always follow **local radio regulations and licensing requirements**.
-
----
-
-## 📶 Protocol
-
-P25 Phase 1 control channels use **C4FM modulation at 9600 baud** and broadcast continuous trunking data that coordinates activity across the system.
-
-This application generates key P25 trunking elements including:
-
-* **Network Access Code (NAC)**
-* **Wide Area Communication Network (WACN)**
-* **System ID**
-* **RFSS / Site identification**
-* **Talkgroup channel grants**
-* **Voice channel assignments**
-
-The generated control channel behaves similarly to a real P25 trunked system, allowing radios and decoders to lock onto the signal and follow simulated traffic.
+Settings are saved to `tx_p25_tx.ini`.
