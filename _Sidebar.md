@@ -199,7 +199,7 @@
     * [Buttons Test](Debug#buttons-test)
     * [Debug Dump](Debug#debug-dump)
     * [Ext Module](Debug#ext-module)
-    * [ExtSensor](Debug#ext-sensor)
+    * [ExtSensor](Debug#extsensor)
     * [Font Viewer](Debug#fonts-viewer)
     * [M0 Stack Dump](Debug#m0-stack-dump)
     * [Memory Usage](Debug#memory-usage)
