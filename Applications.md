@@ -2,7 +2,7 @@
 
 The main menu is organized into the following categories:
 
-* [[Receivers|Receive]]
+* [[Receivers|Receivers]]
 * [[Transmitters|Transmit]]
 * [[Microphone-Transceiver|Transceiver]]
 * [[Recon]]
