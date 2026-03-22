@@ -1,6 +1,5 @@
 The **Wipe SD Card** app overwrites the FAT (File Allocation Table) region of the SD card with pseudo-random data, destroying the filesystem structure. This makes the card appear blank and unreadable without reformatting.
 
-This is an [[External-apps-informations|external app]] (`.ppma` file on the SD card).
 
 > [!WARNING]
 > **This is not a secure data erasure tool.** Only the FAT area (~256 KB) is overwritten — the actual file data on the card remains physically intact and may be recoverable with data recovery software. Do not rely on this tool to securely destroy sensitive captures or recordings.
