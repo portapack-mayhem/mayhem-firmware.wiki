@@ -1,27 +1,53 @@
-![title-bar](https://github.com/user-attachments/assets/bb6afed7-7b87-4c68-8516-085f1725ee6a)
+# Title Bar
 
-The PortaPack Mayhem title bar consists of a number of icons, some of which trigger actions and some of which are used to indicate the status of certain subsystems. In some older versions, the title bar also contained either the application name or firmware name and version in the form **MAYHEM vX.Y.Z** where the versioning is consistent with the standard semantic versioning (major.minor.release) format. This was moved to the footer in latest versions.
+![title-bar](https://github.com/portapack-mayhem/mayhem-firmware/assets/3157857/bb6afed7-7b87-4c68-8516-085f1725ee6a)
 
-Actionable icons can be accessed by touch, or by using the directional buttons (H2) or the directional ring (H1) to move the highlight that indicates which icon is selected. If the highlight is on the main menu, using the *up* button will move it to the title bar.
+The title bar appears at the top of every screen and contains navigation controls, quick-action buttons, and status indicators. It is 16 pixels tall and is always visible.
 
-Infrequently used icons may be hidden using Settings -> User Interface, if desired.
+## Navigation
 
-The sections of the title bar, along with their functionality, are (from left to right):
+The left side of the title bar contains two fixed elements:
 
-|Image|Function|Actionable|
-|-----|--------|----------|
-|Back |Back arrow to previous screen/Return to menu| Yes |
-|Name|Application name, when click -> same with Back| Yes |
-|![icon_camera](https://github.com/portapack-mayhem/mayhem-firmware/assets/129641948/de4c98c5-ef15-4d83-980b-c9b69ecf3ca2)|Take [screenshot](screenshots)  | Yes |
-|![MoonIcon](https://github.com/portapack-mayhem/mayhem-firmware/blob/master/firmware/graphics/icon_sleep.png)|Activate [sleep mode](sleep-mode) | Yes |
-|![icon_stealth](https://github.com/portapack-mayhem/mayhem-firmware/assets/129641948/95ee64ef-f532-4c57-b07b-963028fec204)|Toggle [stealth mode](stealth-mode). Green if selected | Yes |
-|![icon_upconvert](https://github.com/portapack-mayhem/mayhem-firmware/assets/129641948/9e8e7d5c-25cc-46aa-ae7e-fffb5742a2ce) / ![icon_downconvert](https://github.com/portapack-mayhem/mayhem-firmware/assets/129641948/8e699c14-0269-426a-9b7b-60814be5fd7b)|Toggle [Up conversion or Down conversion](https://github.com/portapack-mayhem/mayhem-firmware/wiki/Settings#converter). Green if activated. | Yes |
-|![icon_biast_on](https://github.com/portapack-mayhem/mayhem-firmware/assets/129641948/333a819b-ec41-4f2a-89e4-addb9c795c80) / ![icon_biast_off](https://github.com/portapack-mayhem/mayhem-firmware/assets/129641948/555e08a9-6e4f-447f-8879-05f185cd6c41) |Toggle DC power on antenna port. Yellow if selected | Yes |
-|![ExtClockOffIcon](https://github.com/portapack-mayhem/mayhem-firmware/blob/master/firmware/graphics/icon_clk_ext.png)|Indicate status of external clock. Green if selected | Yes |
-|![icon_speaker_and_headphones](https://github.com/portapack-mayhem/mayhem-firmware/assets/129641948/6bbbaaf0-9977-43aa-b664-19d1570e5fca) / ![icon_speaker_and_headphones_mute](https://github.com/portapack-mayhem/mayhem-firmware/assets/129641948/6634c52f-f208-4033-b66b-976e0b776829)|Enable/mute audio (speaker & headphone)|Yes|
-|![icon_speaker](https://github.com/portapack-mayhem/mayhem-firmware/assets/129641948/0ec4d2c5-c487-4519-b68b-0df9628651a9) / ![icon_speaker_mute](https://github.com/portapack-mayhem/mayhem-firmware/assets/129641948/07526e75-612b-4b02-b7de-424fb39b6f03) |Enable speaker output on PortaPack with AK4951 codec. Green if activated. Warning: Do not enable if speaker already works when disabled, as on OpenSourceSDRLab PortaPack H2.| Yes |
-|![Brightness](https://github.com/user-attachments/assets/9d7b0ce9-bbd0-4757-bd25-dd7fb0f3e736)|Brightness adjust|Yes|
-|![BatteryIcon](https://github.com/user-attachments/assets/188eb27a-54e0-47e0-bf37-9109eeec4524) / ![BatteryPercentage](https://github.com/user-attachments/assets/08fb4007-c740-441e-a3af-bff6051f8ef4)|Indicate battery level if supported|Yes|
-|![SDCardOKIcon](https://github.com/portapack-mayhem/mayhem-firmware/blob/master/firmware/graphics/sd_card_ok.png)|Indicate presence of SD card. Green if SD card was found | No |
+- **Back arrow** — returns to the previous screen or main menu. Also functions as a back button when tapped.
+- **App name / title** — displays the current application name. Tapping it has the same effect as the back arrow.
 
+## Status icons
 
+The right side contains a configurable set of icons, added left to right in this order. Most can be individually hidden via **Settings → User Interface**.
+
+| Icon | What it shows | When tapped | Active colour |
+|---|---|---|---|
+| **Camera** | — | Takes a [[Screenshots\|screenshot]] | — |
+| **Sleep** (moon) | — | Activates [[Sleep-mode\|sleep mode]] | — |
+| **Stealth** | Stealth mode on/off | Toggles [[Stealth-Mode\|stealth mode]] | Green |
+| **Converter** (up/down arrow) | Up- or down-converter selected | Toggles converter on/off | **Red** when active |
+| **Bias Tee** | DC power on antenna port on/off | Toggles antenna bias with confirmation | **Yellow** when active |
+| **Clock** (int/ext icon) | Current clock reference source (internal or external) | Toggles clock output (CLKOUT) on/off | Green when CLKOUT is enabled |
+| **Mute** (speaker/headphone) | Audio mute on/off | Toggles audio mute | Green when muted |
+| **Speaker** | Speaker output on/off | Toggles speaker output | Green when enabled |
+| **Brightness** (sun) | — | Cycles through brightness levels | Green when fake brightness is active |
+| **Battery icon** | Battery level and charging status | Opens battery details | — |
+| **Battery %** | Numeric battery percentage | Opens battery details | — |
+| **SD card** | SD card present/absent | Opens SD card info screen | Green when card is detected |
+
+> [!NOTE]
+> The **Speaker** icon only appears on PortaPack models with an AK4951 audio codec where the speaker can be independently controlled. Do not enable it if the speaker already works without it enabled — on some OpenSourceSDRLab H2 models this can cause a conflict.
+
+> [!WARNING]
+> The **Bias Tee** supplies DC voltage on the SMA antenna port. Only enable it if your antenna or LNA is designed to accept DC power via the coax. Applying DC to unprepared equipment can cause damage.
+
+## Converter icon detail
+
+The converter icon switches between an up-arrow (`icon_upconvert`) and a down-arrow (`icon_downconvert`) based on the up/down converter setting in **Settings → Converter**. The icon turns **red** when the converter is enabled, regardless of direction.
+
+## Clock icon detail
+
+The clock icon switches between `icon_clk_int` (internal reference) and `icon_clk_ext` (external reference) based on the currently active clock source. The icon turns **green** when the clock output (CLKOUT on the expansion port) is enabled. Tapping it toggles CLKOUT on/off — it does not switch between internal and external clock sources.
+
+## Navigating the title bar with hardware buttons
+
+On H1/H2 models, pressing **Up** while the focus is on the main menu area moves the highlight into the title bar. Icons can then be selected using the directional buttons. On H4M, the touchscreen is the primary method.
+
+## Hiding icons
+
+All status icons can be individually shown or hidden via **Settings → User Interface**. This is useful for decluttering the title bar on small screens or hiding features that are not needed.
