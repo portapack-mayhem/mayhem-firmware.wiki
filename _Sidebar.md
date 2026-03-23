@@ -26,7 +26,7 @@
 
 
 ## <u>User manual</u>
-### * [Intended use and Legality](Intended-Use-and-Legality)
+###  [Intended use and Legality](Intended-Use-and-Legality)
 * [Usage cautions](Usage-cautions)
 * [First steps](First-steps)
   * [About firmwares](About-firmwares)
