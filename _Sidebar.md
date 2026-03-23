@@ -1,5 +1,5 @@
 ## <u>[Start here](Home)</u>
-[Contributors](Contributors)
+### [Contributors](Contributors)
 
 [**How to collaborate**](How-to-collaborate)  
 [**Contributing Guidelines**](Contributing-Guidelines)  
