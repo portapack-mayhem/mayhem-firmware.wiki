@@ -121,7 +121,7 @@
     * [POCSAG TX](POCSAG-Tx)
     * [RDS](RDS)
     * [RTTY](RTTY-TX)
-    * [SAME-TX](SAME-TX)
+    * [SAME TX](SAME-TX)
     * [Signal gen](Signal-Generator)
     * [Soundboard](Soundboard)
     * [Spectrum Painter](Spectrum-Painter)
