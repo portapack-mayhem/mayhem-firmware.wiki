@@ -112,7 +112,7 @@
     * [KeeLoq TX](KeeLoq-TX)
     * [Key fob TX](Key-fob-TX)
     * [LGE Tool](LGE-Tool)
-    * [MDC](MDC-TX)
+    * [MDC-1200 TX](MDC-TX)
     * [Morse TX](Morse-TX)
     * [OOK](OOK)
     * [OOK Brute](OOK-Brute)
