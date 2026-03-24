@@ -1,6 +1,5 @@
 The **KISS TNC** app turns the PortaPack into a bidirectional **KISS TNC** (Terminal Node Controller) over the USB serial port. It receives APRS/AX.25 packets from radio and forwards them to a connected PC as KISS frames, and transmits KISS frames received from the PC over radio as AFSK 1200 baud AX.25.
 
-This is an [[External-apps-informations|external app]] (`.ppma` file on the SD card).
 
 ## What is KISS TNC?
 
