@@ -2,7 +2,7 @@
 
 ![alt](https://img.lightshot.app/-YmBUwtjTx2rfEhDnZmPtQ.png)
 
-KeeLoq TX retransmits KeeLoq rolling-code signals loaded from `.keeloq` capture files. These files are created by the [SubGhzD](SubGhzD) receiver app when the Save button is used on a received KeeLoq packet. The app reconstructs and transmits the encrypted rolling-code payload based on the captured serial number, counter value, button code, and the KeeLoq learning variant used by the target device.
+KeeLoq TX retransmits KeeLoq rolling-code signals loaded from `.keeloq` capture files. These files are created by the [SubGhzD](SubGhzD) receiver app when the Save button is used on a received KeeLoq packet. The app reconstructs and transmits the encrypted rolling-code payload based on the captured serial number, counter value, button code, and the KeeLoq learning variant used by the target device. Currently only supports KeeLoq simple and normal learning modes, with more modes and a built in keystore coming soon
 
 # Settings
 
