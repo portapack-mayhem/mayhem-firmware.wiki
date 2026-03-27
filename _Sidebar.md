@@ -61,9 +61,9 @@
   * [How to Format SDCard](How-to-Format-SDCard)
   * [What if I don't like some of the apps](What-if-I-don't-like-some-of-the-apps)
 ###  <u>[Applications](Applications)</u>
-  * <big><b>[Receivers](Receivers)</b></big>
-      * [ACARS](ACARS)
-      * [ADS-B](Automatic-dependent-surveillance–broadcast-(ADS-B))
+  * [Receivers](Receivers)
+    * [ACARS](ACARS)
+    * [ADS-B](Automatic-dependent-surveillance–broadcast-(ADS-B))
     * [AFSK](AFSK)
     * [AIS Boats](AIS-Boats)
     * [Analog TV](Analog-TV-Receiver)
