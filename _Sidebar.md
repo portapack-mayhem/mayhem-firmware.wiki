@@ -62,8 +62,8 @@
   * [What if I don't like some of the apps](What-if-I-don't-like-some-of-the-apps)
 ###  <u>[Applications](Applications)</u>
   * ## [Receivers](Receivers)
-    * [ACARS](ACARS)
-    * [ADS-B](Automatic-dependent-surveillance–broadcast-(ADS-B))
+      * [ACARS](ACARS)
+      * [ADS-B](Automatic-dependent-surveillance–broadcast-(ADS-B))
     * [AFSK](AFSK)
     * [AIS Boats](AIS-Boats)
     * [Analog TV](Analog-TV-Receiver)
