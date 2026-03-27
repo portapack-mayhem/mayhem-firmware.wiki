@@ -6,24 +6,24 @@
 [**How to ask questions correctly**](How-to-ask-questions-in-correct-way)  
 
 ## <u>Hardware</u>
-* [PortaPack Versions (which one to buy)](PortaPack-Versions)
-* [Features](Features)
-* HackRF Versions
-  * [Original GSG HackRF One](GSG-hackrf)
-  * [Clifford's-version](Clifford's-version)
-  * [HackRF Pro](HackRF-Pro)
-* [Description of the hardware](Hardware-overview)
-  * Enclosure/cases
-     * [3d printed enclosure](3d-printed-enclosure)
-* Repairs
-  * [Replace AMP](Preamplifier-IC-replacement)
-  * [SMD buttons and caps](Push-buttons-and-button-caps)
-  * [Encoder knob](Encoder)
-  * [SMA Connector replacement or removal](SMA-connector-replacement-or-removal)
-* Mods
-  * [Add GPIO TO H2](Add-GPIO-to-H2)
-  * [Internal speaker](Internal-speaker)
-  * [USB‐C charging modification for older HackRF boards](USB‐C-charging-modification-for-older-HackRF-boards)
+* **[PortaPack Versions (which one to buy)](PortaPack-Versions)**
+* **[Features](Features)**
+* **HackRF Versions**
+    * [Original GSG HackRF One](GSG-hackrf)
+    * [Clifford's-version](Clifford's-version)
+    * [HackRF Pro](HackRF-Pro)
+* **[Description of the hardware](Hardware-overview)**
+    * Enclosure/cases
+       * [3d printed enclosure](3d-printed-enclosure)
+* **Repairs**
+    * [Replace AMP](Preamplifier-IC-replacement)
+    * [SMD buttons and caps](Push-buttons-and-button-caps)
+    * [Encoder knob](Encoder)
+    * [SMA Connector replacement or removal](SMA-connector-replacement-or-removal)
+* **Mods**
+    * [Add GPIO TO H2](Add-GPIO-to-H2)
+    * [Internal speaker](Internal-speaker)
+    * [USB‐C charging modification for older HackRF boards](USB‐C-charging-modification-for-older-HackRF-boards)
 
 
 ## <u>User manual</u>
