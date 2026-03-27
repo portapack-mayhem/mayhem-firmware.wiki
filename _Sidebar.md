@@ -67,7 +67,7 @@
     * [AFSK](AFSK)
     * [AIS Boats](AIS-Boats)
     * [Analog TV](Analog-TV-Receiver)
-    * [APRS](APRS-RX)
+    * [APRS RX](APRS-RX)
     * [Audio](Audio-Receivers)
     * [BLE RX](Bluetooth-Low-Energy-Receiver)
     * [Detector](Detector)
