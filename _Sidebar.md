@@ -211,30 +211,30 @@
       * [User Interface](Settings#user-interface)
   * **[HackRF Mode](HackRF)**
 ## <u>Misc</u>
-  * [USB Serial Console](usb-serial-console)
-  * [Waterfalls Colors](waterfalls-color-schemes)
+  * **[USB Serial Console](usb-serial-console)**
+  * **[Waterfalls Colors](waterfalls-color-schemes)**
 ## <u>Developer Manual</u>
-  * [Compilation of the firmware](Compile-firmware)
-     * [Compile on WSL with ninja](Compile-on-WSL-with-ninja)
-     * [How to compile on Windows faster with WSL 2](How-to-compile-faster-with-WSL-2)
-     * [Using Docker and Kitematic](Compile-firmware#using-docker-hub-and-kitematic)
-     * [Docker command-line reference](Compile-firmware#docker---command-line-reference)
-     * [Using Buddyworks and other CI platforms](Compile-firmware#using-buddyworks-and-other-ci-platforms)
-     * [Notes for Buddy.Works (and other CI platforms)](Compile-firmware#notes-for-buddyworks-and-other-ci-platforms)
-     * [Using ARM on Debian host](Compile-firmware#using-arm-on-debian)
-     * [All in one script for ARM on Debian host](Compile-firmware#all-in-one-script-for-arm-on-debian-host)
-     * [Compile on Arch based distro (exclude Asahi), or other weird distros](Compile-on-Arch-based-distro-(exclude-Asahi))
-     * [Dev build versions](Dev-build-versions)
-     * [Notes About ccache](Notes-About-ccache)
-  * [Create a custom map](Create-a-Custom-Map-with-Offline-Map-Maker)
-  * [Code formatting](Code-formatting)
-  * [PR process](PR-process)
-* [Description of the Structure](Description-of-the-Structure)
-  * [At First Glance](At-first-glance)
-  * [Boot Process](Boot-Process)
-  * [Firmware Architecture](Firmware-Architecture)
-  * [Persistent Memory](Persistent-Memory)
-  * [ChibiOS Notes](ChibiOS-Notes)
+  * **[Compilation of the firmware](Compile-firmware)**
+       * [Compile on WSL with ninja](Compile-on-WSL-with-ninja)
+       * [How to compile on Windows faster with WSL 2](How-to-compile-faster-with-WSL-2)
+       * [Using Docker and Kitematic](Compile-firmware#using-docker-hub-and-kitematic)
+       * [Docker command-line reference](Compile-firmware#docker---command-line-reference)
+       * [Using Buddyworks and other CI platforms](Compile-firmware#using-buddyworks-and-other-ci-platforms)
+       * [Notes for Buddy.Works (and other CI platforms)](Compile-firmware#notes-for-buddyworks-and-other-ci-platforms)
+       * [Using ARM on Debian host](Compile-firmware#using-arm-on-debian)
+       * [All in one script for ARM on Debian host](Compile-firmware#all-in-one-script-for-arm-on-debian-host)
+       * [Compile on Arch based distro (exclude Asahi), or other weird distros](Compile-on-Arch-based-distro-(exclude-Asahi))
+       * [Dev build versions](Dev-build-versions)
+       * [Notes About ccache](Notes-About-ccache)
+  * **[Create a custom map](Create-a-Custom-Map-with-Offline-Map-Maker)**
+  * **[Code formatting](Code-formatting)**
+  * **[PR process](PR-process)**
+* **[Description of the Structure](Description-of-the-Structure)**
+  * **[At First Glance](At-first-glance)**
+  * **[Boot Process](Boot-Process)**
+  * **[Firmware Architecture](Firmware-Architecture)**
+  * **[Persistent Memory](Persistent-Memory)**
+  * **[ChibiOS Notes](ChibiOS-Notes)**
 * Software Dev Guides
   * [Code contribution rules](Code-contribution-rules)
   * [Create a Simple App](Create-a-simple-app)
