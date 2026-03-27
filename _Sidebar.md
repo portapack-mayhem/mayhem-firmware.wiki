@@ -98,7 +98,7 @@
   * [Transmitters](Transmitters)
     * [ADS-B(S) TX](ADS-B(S))
     * [Adult Toys](Adult-Toys)
-    * [APRS](APRS-TX)
+    * [APRS TX](APRS-TX)
     * [BHT Xy/EP](BHT)
     * [BLE TX](Bluetooth-Low-Energy-Transmitter)
     * [BLESpam](BLESpam)
