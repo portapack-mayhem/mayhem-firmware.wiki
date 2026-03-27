@@ -230,40 +230,40 @@
   * **[Code formatting](Code-formatting)**
   * **[PR process](PR-process)**
 * **[Description of the Structure](Description-of-the-Structure)**
-  * **[At First Glance](At-first-glance)**
-  * **[Boot Process](Boot-Process)**
-  * **[Firmware Architecture](Firmware-Architecture)**
-  * **[Persistent Memory](Persistent-Memory)**
-  * **[ChibiOS Notes](ChibiOS-Notes)**
-* Software Dev Guides
-  * [Code contribution rules](Code-contribution-rules)
-  * [Create a Simple App](Create-a-simple-app)
-  * [Create a Simple External App](Create-a-simple-external-app)
-  * [External Apps informations](External-apps-informations)
-  * [Widgets](Widgets)
-  * [SD Card](SD-Card-(DEV))
-  * [Access Radio Hardware](Access-Radio-Hardware)
-  * [Interpret Guru meditation crashes](Interpret-Guru-meditation-crashes)
-  * Create a Complex App
-  * [Theme-system](Theme-system)
-  * [Debug via SWD & JTAG](Debug-via-SWD-&-JTAG)
-  * [Debug with serial](Debug-with-serial)
-  * [I2C drivers](I2C-external-device-driver-integration)
-* Tools
-  * [make_airlines_db.py](Make-airlines-db)
-  * [make_icao24_db.py](Make-icao24-db)
-  * [world_map.bin](World-map-generation)
-  * [Bitmap converters](Splash-and-other-images)
-  * [Bitmap reverse decode](Bitmap-reverse-decode)
-  * [GUI Widget Preview](GUI-Widget-Preview)
-* Research
-  * [Dissecting the Temperature Logger](Dissecting-the-Temperature-logger)
-  * [Differences between H1 and H2](Differences-Between-H1-and-H2-models)
-* [UI Screenshots](UI-Screenshots)
-* Maintaining
-  * [Creating a prod/stable release](Creating-a-prod-stable-release) (Maintainers only)
-  * [Maintaining rules](Maintaining-rules)
-* Development States Notes
-  * [Work Needed (Future Enhancement Suggestions)](Work-needed)
-  * [External App Roadmap](External-App-Roadmap)
-  * [SD card](SD-card)
+  * [At First Glance](At-first-glance)
+  * [Boot Process](Boot-Process)
+  * [Firmware Architecture](Firmware-Architecture)
+  * [Persistent Memory](Persistent-Memory)
+  * [ChibiOS Notes](ChibiOS-Notes)
+* **Software Dev Guides**
+    * [Code contribution rules](Code-contribution-rules)
+    * [Create a Simple App](Create-a-simple-app)
+    * [Create a Simple External App](Create-a-simple-external-app)
+    * [External Apps informations](External-apps-informations)
+    * [Widgets](Widgets)
+    * [SD Card](SD-Card-(DEV))
+    * [Access Radio Hardware](Access-Radio-Hardware)
+    * [Interpret Guru meditation crashes](Interpret-Guru-meditation-crashes)
+    * Create a Complex App
+    * [Theme-system](Theme-system)
+    * [Debug via SWD & JTAG](Debug-via-SWD-&-JTAG)
+    * [Debug with serial](Debug-with-serial)
+    * [I2C drivers](I2C-external-device-driver-integration)
+* **Tools**
+    * [make_airlines_db.py](Make-airlines-db)
+    * [make_icao24_db.py](Make-icao24-db)
+    * [world_map.bin](World-map-generation)
+    * [Bitmap converters](Splash-and-other-images)
+    * [Bitmap reverse decode](Bitmap-reverse-decode)
+    * [GUI Widget Preview](GUI-Widget-Preview)
+* **Research**
+    * [Dissecting the Temperature Logger](Dissecting-the-Temperature-logger)
+    * [Differences between H1 and H2](Differences-Between-H1-and-H2-models)
+* **[UI Screenshots](UI-Screenshots)**
+* **Maintaining**
+    * [Creating a prod/stable release](Creating-a-prod-stable-release) (Maintainers only)
+    * [Maintaining rules](Maintaining-rules)
+* **Development States Notes**
+    * [Work Needed (Future Enhancement Suggestions)](Work-needed)
+    * [External App Roadmap](External-App-Roadmap)
+    * [SD card](SD-card)
