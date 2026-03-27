@@ -142,7 +142,7 @@
       * [Antenna length](antennas)
       * [Calculator](Calculator)
       * [Cart Lock](Cart-Lock)
-      * **[Debug Menu](Debug)**
+      * 🐛 **[Debug Menu](Debug)**
           * [Audio Test](Debug#audio-test)
           * [Buttons Test](Debug#buttons-test)
           * [Debug Dump](Debug#debug-dump)
