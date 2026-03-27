@@ -61,7 +61,7 @@
     * [How to Format SDCard](How-to-Format-SDCard)
     * [What if I don't like some of the apps](What-if-I-don't-like-some-of-the-apps)
 ###  <u>[Applications](Applications)</u>
-  * 🟢 **[Receivers](Receivers)**
+  * 📥 **[Receivers](Receivers)**
       * [ACARS](ACARS)
       * [ADS-B](Automatic-dependent-surveillance–broadcast-(ADS-B))
       * [AFSK](AFSK)
@@ -129,16 +129,16 @@
       * [TEDI/LCR](LCR)
       * [TouchTunes](TouchTunes)
       * [TPMS TX](TPMS-TX)
-  * **[Transceivers](Transceivers)**
+  * 🔄 **[Transceivers](Transceivers)**
       * [Microphone Transceiver](Microphone-Transceiver)
       * [KISS TNC](KISS-TNC)
-  * **[Recon](Recon)**
-  * **[Capture](Capture)**
+  * 🟡 **[Recon](Recon)**
+  * 🔴 **[Capture](Capture)**
       * [C16 Format](C16-format)
-  * **[Replay](Replay)**
-  * **[Remote](Remote)**
-  * **[Looking Glass](Looking-Glass)**
-  * **[Utilities](Utilities)**
+  * ▶️ **[Replay](Replay)**
+  * 🖲️ **[Remote](Remote)**
+  * 🔍 **[Looking Glass](Looking-Glass)**
+  * 🛠️ **[Utilities](Utilities)**
       * [Antenna length](antennas)
       * [Calculator](Calculator)
       * [Cart Lock](Cart-Lock)
@@ -173,7 +173,7 @@
     * [Waterfall Designer](Waterfall-Designer)
     * [Wav Viewer](Wav-viewer)
     * [Wipe SD card](Wipe-SD-Card)
-  * **[Games](Games)**
+  * 🎮 **[Games](Games)**
       * [Battleship](Battleship)
       * [Blackjack](Blackjack)
       * [Breakout](Breakout)
@@ -186,7 +186,7 @@
       * [Snake](Snake)
       * [Space Invaders](Space-Invaders)
       * [Tetris](Tetris)
-  * **[Settings](Settings)**
+  * ⚙️ **[Settings](Settings)**
       * [App Manager](Settings#app-manager)
       * [App Settings](Settings#app-settings)
       * [Audio](Settings#audio)
@@ -209,7 +209,7 @@
       * [Theme](Settings#theme)
       * [TX Limit](Settings#tx-limit)
       * [User Interface](Settings#user-interface)
-  * **[HackRF Mode](HackRF)**
+  * 💻 **[HackRF Mode](HackRF)**
 ## <u>Misc</u>
   * **[USB Serial Console](usb-serial-console)**
   * **[Waterfalls Colors](waterfalls-color-schemes)**
