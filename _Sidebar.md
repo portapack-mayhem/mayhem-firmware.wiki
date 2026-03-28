@@ -88,7 +88,7 @@
       * [RTTY RX](RTTY-RX)
       * [Scanner](Scanner)
       * [Search](Search)
-      * [SSTV Rx](SSTV-Rx)
+      * [SSTV RX](SSTV-RX)
       * [SubCar](SubCar)
       * [SubGhzD](SubGhzD)
       * [Time Sink](Time-Sink)
