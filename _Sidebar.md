@@ -92,7 +92,7 @@
       * [SubCar](SubCar)
       * [SubGhzD](SubGhzD)
       * [Time Sink](Time-Sink)
-      * [TPMS RX](TPMS-Rx)
+      * [TPMS RX](TPMS-RX)
       * [Weather](Weather)
       * [WeFax](WeatherFax)
   * 📤 **[Transmitters](Transmitters)**
