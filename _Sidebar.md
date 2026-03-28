@@ -73,7 +73,7 @@
       * [Detector](Detector)
       * [EPIRB RX](EPIRB-RX)
       * [ERT Meter](ERT)
-      * [Flex Rx](Flex-Rx)
+      * [Flex RX](Flex-RX)
       * [Radio](Radio)
       * [Fox-Hunt](Fox-Hunt)
       * [FPV-Detect](FPV-Detect)
