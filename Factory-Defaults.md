@@ -28,6 +28,8 @@ Pressing **Reset P.Mem to defaults** opens a confirmation dialog:
 
 Confirm with **Yes** to apply the reset. The status bar refreshes immediately.
 
+:warning: ! if you are using "Use SD card for P.Mem" option because your coin battery is dead or absent, don't forget to hit "Save P.Mem to SD card" after clicking on "Reset P.Mem to defaults", else you are going to have old settings at reboot ! :warning: 
+
 ### Via button combination at boot
 
 If the device is in a state where it cannot be navigated normally, persistent memory can be bypassed at startup. Hold the **Left** and **Right** buttons simultaneously while powering on or pressing reset. The device will boot as if P.Mem is empty, loading factory defaults without modifying the stored contents.
