@@ -30,7 +30,6 @@ Transmitter apps generate and broadcast RF signals. The list below covers all tr
 | [P25 TX](P25-Tx) | Transmits Project 25 (APCO P25) Phase 1 FDMA digital voice frames |
 | [POCSAG TX](POCSAG-Tx) | Transmits POCSAG pager messages (numeric and alphanumeric) at 512 / 1200 / 2400 baud |
 | [RDS](RDS) | Transmits Radio Data System (RDS) data embedded in an FM carrier |
-| [Replay](Replay) | Replays a previously captured `.C16` or `.C8` IQ recording |
 | [RTTY TX](RTTY-TX) | Transmits RTTY (Baudot/ITA2) text at standard baud rates |
 | [SAME TX](SAME-TX) | Transmits Specific Area Message Encoding (SAME/EAS) emergency alert headers |
 | [Soundboard](Soundboard) | Transmits FM-modulated audio from `.WAV` files stored on the SD card |
