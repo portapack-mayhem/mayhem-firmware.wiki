@@ -1,5 +1,3 @@
-# 2-Tone RX
-
 ## Introduction
 
 Receives Motorola / QCII style two-tone paging sequences from FM voice channels and logs detected tone pairs on screen. The app can optionally require a matching CTCSS tone before detection starts, which helps reduce false detections on shared or noisy channels.
