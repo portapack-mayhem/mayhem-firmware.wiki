@@ -6,6 +6,7 @@ Transmitter apps generate and broadcast RF signals. The list below covers all tr
 
 | App | Description |
 |-----|-------------|
+| [2-Tone-TX] (2-Tone-TX | Transmits a Motorola / QCII style two-tone page with configurable Tone A, Tone B |
 | [ADS-B(S) TX](ADS-B(S)) | Transmits ADS-B Mode S aircraft transponder frames — for simulation and testing only |
 | [Adult Toys](Adult-Toys) | Transmits BLE control packets compatible with Love Spouse brand Bluetooth devices |
 | [APRS TX](APRS-TX) | Transmits APRS position reports and messages using Bell 202 AFSK at 1200 baud |
