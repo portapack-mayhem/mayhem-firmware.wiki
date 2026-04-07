@@ -62,6 +62,7 @@
     * [What if I don't like some of the apps](What-if-I-don't-like-some-of-the-apps)
 ###  <u>[Applications](Applications)</u>
   * 📥 **[Receivers](Receivers)**
+      * [2-Tone-RX](2-Tone-RX)
       * [ACARS](ACARS)
       * [ADS-B](Automatic-dependent-surveillance–broadcast-(ADS-B))
       * [AFSK](AFSK)
@@ -96,6 +97,7 @@
       * [Weather](Weather)
       * [WeFax](WeatherFax)
   * 📤 **[Transmitters](Transmitters)**
+      * [2-Tone-TX](2-Tone-TX)
       * [ADS-B(S) TX](ADS-B(S))
       * [Adult Toys](Adult-Toys)
       * [APRS TX](APRS-TX)
