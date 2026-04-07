@@ -4,6 +4,7 @@ Receiver apps decode, display, or log radio signals. The list below covers all r
 
 | App | Description |
 |-----|-------------|
+| [2-Tone-RX](2-Tone-RX) | Decodes Motorola/QCII style 2-tone paging frequencies. |
 | [ACARS](ACARS) | Decodes ACARS aircraft data link messages on VHF (default 131.825 MHz): registration, flight ID, label, and free-text payload |
 | [ADS-B](Automatic-dependent-surveillance–broadcast-(ADS-B)) | Decodes 1090 MHz ADS-B aircraft transponder broadcasts: callsign, position, altitude, speed |
 | [AFSK](AFSK) | Decodes Audio Frequency Shift Keying (Bell 202 / 1200 baud) — used for APRS and similar packet radio |
