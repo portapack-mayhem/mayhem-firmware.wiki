@@ -1,5 +1,3 @@
-# # ## ## ### ### # # 1. 1. * * ``__****![alt](url)****__``
-***
 ## <u>[Start here](Home)</u>
 ### [Contributors](Contributors)
 
