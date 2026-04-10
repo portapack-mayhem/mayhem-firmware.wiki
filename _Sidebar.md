@@ -196,7 +196,6 @@
       * [Blacklist](Settings#blacklist)
       * [Button Speed](Settings#button-speed)
       * [Calibration](Settings#calibration)
-      * [Touchscreen Threshold](Settings#touchscreen-threshold)
       * [Config Mode](Settings#config-mode)
       * [Converter](Settings#converter)
       * [Date/time](Settings#datetime)
@@ -209,6 +208,7 @@
       * [SD Card](Settings#sd-card)
       * [Splash settings](Settings#splash-settings)
       * [Theme](Settings#theme)
+      * [Touchscreen Threshold](Settings#touchscreen-threshold)
       * [TX Limit](Settings#tx-limit)
       * [User Interface](Settings#user-interface)
   * 💻 **[HackRF Mode](HackRF)**
