@@ -12,14 +12,6 @@ Settings for each app are saved in corresponding .ini files in the /SETTINGS fol
 ![SCR_0046](https://github.com/portapack-mayhem/mayhem-firmware/assets/129641948/06c05ef9-d599-49c0-8c7c-9afd2a1c4a70)
 ![SCR_0048](https://github.com/portapack-mayhem/mayhem-firmware/assets/129641948/e101d06c-7f5e-4112-a635-cbbf8c6d9bea)
 
-### Blacklist
-To disable specific apps completely, a text file named "blacklist" can be created manually in the SETTINGS folder using the Notepad application.
-Unwanted applications should be listed in this file using their case-sensitive application name (text that appears under the app's screen icon), and they will be disabled (hidden) effective on the next boot.
-List one application per line. (Requires 1.8.0+ firmware and an SD card)
-
-![SCR_0044](https://github.com/portapack-mayhem/mayhem-firmware/assets/129641948/9687c092-6c7d-42bd-b075-bb81b3871245)
-![SCR_0045](https://github.com/portapack-mayhem/mayhem-firmware/assets/129641948/876df1ef-2faa-4051-9e8c-475337b584b4)
-
 ## Audio
 This setting allows adjustment of the following audio parameters:
 
@@ -46,6 +38,14 @@ The IC 'learns' when the battery is full or empty and provides the % based on th
 
 <img width="240" height="320" alt="SCR_0006" src="https://github.com/user-attachments/assets/8c3101ba-e7d2-4a03-a4c8-5bec3db06b40" />
 
+### Blacklist
+To disable specific apps completely, a text file named "blacklist" can be created manually in the SETTINGS folder using the Notepad application.
+Unwanted applications should be listed in this file using their case-sensitive application name (text that appears under the app's screen icon), and they will be disabled (hidden) effective on the next boot.
+List one application per line. (Requires 1.8.0+ firmware and an SD card)
+
+![SCR_0044](https://github.com/portapack-mayhem/mayhem-firmware/assets/129641948/9687c092-6c7d-42bd-b075-bb81b3871245)
+![SCR_0045](https://github.com/portapack-mayhem/mayhem-firmware/assets/129641948/876df1ef-2faa-4051-9e8c-475337b584b4)
+
 ## Button Speed
 
 <img width="240" height="320" alt="SCR_0007" src="https://github.com/user-attachments/assets/85467b55-3367-4aa9-b9e6-8fd07076d2be" />
@@ -61,18 +61,6 @@ Adjusts the response time when a button is held down. Three options can each be 
 This provides an app for the calibration of the touch screen and alignment by following on screen instruction.
 
 You have to keep pressed for at least a second on each target for the app to guess the touch area correctly and show next target on release.
-
-## Touchscreen Threshold
-
-<img width="240" height="320" alt="SCR_0008" src="https://github.com/user-attachments/assets/e92dd5c5-ba58-4601-91d9-7660afd3f925" />
-
-The touchscreen's resistance detection layer can be eventually wore out (it's inside the soft layer so use screen protector won't slow it down) by using it, or it's originally bad quality, so you maybe need to tune the threshold if you can't touch an area, or some region are kept pressing even if you are not pressing it (which causes the back light keeps on forever because the device think you are keep touching the screen)
-
-In the best case the threshold should be 1, but considering the most case that the layer already kind of damaged, we default it to 32. The threshold value range is 1 to 1023.
-
-If you are having issues listed above, just press Auto detect, and follow the guide, and it will automatically tune to a value that good for your device.
-
-When auto detecting, don't touch the screen, until count down finished. otherwise it will give you a bad value. But don't worry if you mistakenly touched, just need to start over and nothing bad would happen.
 
 ## Config Mode
 In some cases a PortaPack may start up intermittently in Config Menu mode, such as when the power button is pressed twice rapidly, or if a little electrical noise occurs when a USB cable is attached. If this occurs frequently (dark screen and blinking LEDs), the Config Menu code can be disabled using the Settings -> Config Mode app (which sets a flag in persistent memory to disable Config Menu activation).
@@ -215,6 +203,18 @@ Configures the splash screen shown at power-up.
 - Override "Menu Color" with the theme one, or keep the one selected in "Menu Color"
 
 ![image](https://github.com/user-attachments/assets/cc46c4df-53a7-402e-96c8-7ee3befda184)
+
+## Touchscreen Threshold
+
+<img width="240" height="320" alt="SCR_0008" src="https://github.com/user-attachments/assets/e92dd5c5-ba58-4601-91d9-7660afd3f925" />
+
+The touchscreen's resistance detection layer can be eventually wore out (it's inside the soft layer so use screen protector won't slow it down) by using it, or it's originally bad quality, so you maybe need to tune the threshold if you can't touch an area, or some region are kept pressing even if you are not pressing it (which causes the back light keeps on forever because the device think you are keep touching the screen)
+
+In the best case the threshold should be 1, but considering the most case that the layer already kind of damaged, we default it to 32. The threshold value range is 1 to 1023.
+
+If you are having issues listed above, just press Auto detect, and follow the guide, and it will automatically tune to a value that good for your device.
+
+When auto detecting, don't touch the screen, until count down finished. otherwise it will give you a bad value. But don't worry if you mistakenly touched, just need to start over and nothing bad would happen.
 
 ## TX Limit
 Limits the RF transmit gain globally across all applications.
