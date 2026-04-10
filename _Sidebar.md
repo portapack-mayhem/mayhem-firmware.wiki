@@ -189,7 +189,7 @@
       * [Space Invaders](Space-Invaders)
       * [Tetris](Tetris)
   * ⚙️ **[Settings](Settings)**
-      * [App Manager](Settings#app-manager)
+      * [App Manager](Settings#appmanager)
       * [App Settings](Settings#app-settings)
       * [Audio](Settings#audio)
       * [Battery](Settings#battery)
