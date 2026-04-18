@@ -3,6 +3,7 @@
 
 [**How to collaborate**](How-to-collaborate)  
 [**Contributing Guidelines**](Contributing-Guidelines)  
+[**Trusted contributors**](Trusted-Contributors)  
 [**How to ask questions correctly**](How-to-ask-questions-in-correct-way)  
 
 ## <u>Hardware</u>
