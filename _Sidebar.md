@@ -107,7 +107,7 @@
       * [BLESpam](BLESpam)
       * [Burger Pager](Burger-Pager)
       * [CVS Spam](CVS-Spam)
-      * [EPIRB](EPIRB-TX)
+      * [EPIRB TX](EPIRB-TX)
       * [Flex TX](Flex-TX)
       * [FlipperTX](FlipperTX)
       * [GPS Sim](GPS-Sim)
