@@ -115,7 +115,7 @@ The first tab displays a list of recently received beacons.
 </table>
 
 ### 🔍 Detail Tab
-Detail tab gives detailed information on the currently selected beacon.
+This tab provides detailed information about the selected beacon.
 <table>
   <tbody>
     <tr>
@@ -124,13 +124,13 @@ Detail tab gives detailed information on the currently selected beacon.
 </td>
       <td style="border: none">
 <u>Controls:</u><br>
-Encoder can be used to change currently selected beacon.<br>
+The encoder can be used to change the selected beacon.<br>
 <u>Beacon details:</u><br>
-- Beacon type (EPIRB/ELT/PLB etc), beacon mode (real/test) and beacon reception time<br>
-- Beacon Protocol (Standard/User/National etc), Protocol description, and additional data<br>
-- Beacon Emergency (if available) : distress reason encoded in the message (Fire, Flooding, Collision, Grounding, Sinking, Disabled etc.)<br>
-- Country of the beacon<br>
-- Beacon location (if available) in 3 formats<br>
+- Beacon type (EPIRB/ELT/PLB etc), mode (real/test) and reception time<br>
+- Protocol (Standard/User/National etc), Protocol description, and additional data<br>
+- Emergency type (if available): distress reason encoded in the message (Fire, Flooding, Collision, Grounding, Sinking, Disabled etc.)<br>
+- Country of origin<br>
+- Location (if available) in 3 formats<br>
 &nbsp;&nbsp;&nbsp;&nbsp;o Maidenhead Locator,<br>
 &nbsp;&nbsp;&nbsp;&nbsp;o DMS coordinates,<br>
 &nbsp;&nbsp;&nbsp;&nbsp;o Decimal coordinates.<br>
@@ -145,8 +145,8 @@ Encoder can be used to change currently selected beacon.<br>
 </table>
 
 ### 🗺️ Map Tab
-Map tab is used to display currently selected beacon onto a map.
-If other beacons in the list also have a location that is in the range of the current map, they will be displayed too.
+Displays the selected beacon on a map.
+Other beacons within the visible map area are also displayed.
 <table>
   <tbody>
     <tr>
@@ -155,15 +155,15 @@ If other beacons in the list also have a location that is in the range of the cu
 </td>
       <td style="border: none">
 <u>Controls:</u><br>
-- Keys can be used to move the map<br>
-- Encoder can be used to adjust zoom<br>
+- Arrow keys to move the map<br>
+- Encoder to adjust zoom<br>
       </td>
     </tr>
   </tbody>
 </table>
 
 ### 🔗 QR Tab
-QR tab shows a QR code that can be scanned to access beacon's location or beacon details from [SARSAT Beacon Hex Decoder service](https://decoder2.herokuapp.com/decode)
+Display QR codes that can be scanned to access location or details from [SARSAT Beacon Hex Decoder service](https://decoder2.herokuapp.com/decode)
 <table>
   <tbody>
     <tr>
@@ -175,7 +175,7 @@ QR tab shows a QR code that can be scanned to access beacon's location or beacon
 - QR option field can be used to chose between <code>Map</code> and <code>Detail</code> QR code:<br>
 &nbsp;&nbsp;&nbsp;&nbsp;o <code>Map</code> QR code can be scanned to link to the beacon's coordinates in Maps<br>
 &nbsp;&nbsp;&nbsp;&nbsp;o <code>Detail</code> QR code can be scanned to link to the beacon's details in  <a href="https://decoder2.herokuapp.com/decode">SARSAT Beacon Hex Decoder service</a><br>
-- <code>Data</code> area is used to display the actual data content of the beacon's frame<br>
+- <code>Data</code> shows raw beacon frame data<br>
       </td>
     </tr>
   </tbody>
@@ -190,9 +190,9 @@ This settings include:
 
 ### 📝 <code>EPIRN/FREQ.TXT</code> file
 The list of frequencies available from the frequency selector comes from <code>EPIRN/FREQ.TXT</code> file.
-This file can be edited if one wants to listen for beacons on a frequency not already listed.
+You can edit this file to add custom frequencies.
 
-Default frequencies are:
+Default frequencies:
 + **406.025 MHz** (406025000)
 + **406.028 MHz** (406028000)
 + **406.037 MHz** (406037000)
