@@ -1,5 +1,5 @@
 # 🎯 Overview
-**EPIRB RX** application receives and decodes **ELT/EPIRB/PLB** [COSPAS/SARSAT](https://www.sarsat.noaa.gov/cospas-sarsat-system-overview/) emergency beacon frames.
+The **EPIRB RX** application receives and decodes **ELT/EPIRB/PLB** [COSPAS/SARSAT](https://www.sarsat.noaa.gov/cospas-sarsat-system-overview/) emergency beacon frames.
 
 <img height="360" alt="image" src="https://github.com/user-attachments/assets/5f740f62-1994-4a5b-9312-b2d4295238d9" />
 
@@ -8,48 +8,52 @@
 -->
 
 ## 🆘 Beacons
-**EPIRB RX** application decodes 406 MHz distress beacon transmissions from EPIRBs (Emergency Position-Indicating Radio Beacons), PLBs (Personal Locator Beacons), and ELTs (Emergency Locator Transmitters).
-COSPAS/SARSAT [emergency beacons](https://www.sarsat.noaa.gov/emergency-406-beacons/) are used in boats (**EPIRB**), planes (**ELT**) or by individuals (**PLB**) to facilitate Search And Rescue (**SAR**) missions by helping to locate accident sites.<br>
+The **EPIRB RX** application decodes 406 MHz distress beacon transmissions from EPIRBs (Emergency Position-Indicating Radio Beacons), PLBs (Personal Locator Beacons), and ELTs (Emergency Locator Transmitters).
+COSPAS/SARSAT [emergency beacons](https://www.sarsat.noaa.gov/emergency-406-beacons/) are used in boats (**EPIRB**), planes (**ELT**) or by individuals (**PLB**) to support Search And Rescue (**SAR**) operations by helping to locate accident sites.<br>
 
 ## 🦺 Correction code
-Received beacons are decoded using BCH error detection and single-bit correction. Each beacon state is color-coded: **green** = valid packet, **yellow** = corrected (1-bit error fixed), **red** = unrecoverable error.
-
+Received beacons are decoded using BCH error detection and single-bit correction. Each beacon state is color-coded:
+* **Green** = valid packet
+* **Yellow** = corrected (1-bit error fixed)
+* **Red** = unrecoverable error
 
 # 🎁 Features
-RX parameters can be set with classical RF amp / LNA gain / VGA gain.
-Frequency can be selected from an option list with values stored in the <code>EPIRB/FREQ.TXT</code> file.
+RX parameters can be configured using standard RF settings: RF amplifier, LNA gain, and VGA gain.
+Frequencies can be selected from a predefined list stored in the <code>EPIRB/FREQ.TXT</code> file.
 
-**EPIRB RX** application also outputs audio of the monitored frequency with both squelch and audio volume settings.
+The **EPIRB RX** application also outputs audio of the monitored frequency, with adjustable squelch and volume settings.
 
-**EPIRB RX** application status header displays a time counter showing the number of seconds since application start or a 50 sec countdown after each frame.
-Then number of beacon frames is also displayed, along with statistics of valid, corrected and invalid frames.
-The last line of status header displays the currently selected beacon.
+The application status header displays:
+* A time counter showing seconds since startup, or a 50-second countdown after each frame
+* The total number of received beacon frames
+* Statistics for valid, corrected, and invalid frames
+* The currently selected beacon information
 
-The application uses a 4 tab layout:
-* List Tab: displays a summary of the lastly received beacons
-* Detail tab: shows detailed information of the currently selected beacon
-* Map tab: shows the location of the currently selected beacon
-* QR tab: shows a QR code that can be scanned to access beacon's location or beacon details from [SARSAT Beacon Hex Decoder service](https://decoder2.herokuapp.com/decode)
+The application uses a 4-tab layout:
+* List Tab: displays a summary of recently received beacons
+* Detail tab: shows detailed information about the selected beacon
+* Map tab: displays the beacon's location
+* QR tab: shows a QR code linking to the beacon location or details from [SARSAT Beacon Hex Decoder service](https://decoder2.herokuapp.com/decode)
 
-**EPIRB RX** application decoding algorithm is very sensitive to frequency alignment.
+The **EPIRB RX** application decoding algorithm is very sensitive to frequency alignment.
 Due to size limitation of Mayhem applications, the **EPIRB RX** application does not provide a spectrum waterfall view.
-Just because you can ear the beacon frame doesn't mean you are montoring the correct frequency, since COSPAS/SARSAT channels are very close to each other.
-If decoding does not work, it might be a good idea to use [Audio](Audio-Receivers) app's waterfall to check for frequency alignment.
+Hearing a beacon frame does not necessarily mean you are tuned to the correct frequency, as COSPAS/SARSAT channels are very close to each other.
+If decoding fails, it is recommended to use the [Audio](Audio-Receivers) application's waterfall view to verify frequency alignment.
 
 # 📶 Protocol
 Beacon frame data is encoded using **Manchester BPSK modulation** at **400 bits per second**, with a phase of **±63°**, in accordance with COSPAS/SARSAT specifications.
 
-Each frame is preceded by a 160ms empty carrier.
+Each frame is preceded by a 160 ms carrier.
 
 # 📻 Baseband
-A dedicated proc_epirb **baseband processor** has been implemented with a state machine used to:
-- Detect the 160ms carrier,
-- Detect first phase jump and start Manchester bit reading at each phase change,
-- Read packets with a dedicated PacketBuilder.
+A dedicated proc_epirb **baseband processor** has been implemented using a state machine to:
+- Detect the 160 ms carrier
+- Detect the first phase transition and start Manchester decoding at each phase change
+- Read packets using a dedicated PacketBuilder
 
 # ❓ User Guide
 ### 📡 Receiver section
-This section is used to adjust receiver parameters for better decoding.
+This section is used to adjust receiver parameters for optimal decoding.
 <table>
   <tbody>
     <tr>
@@ -62,14 +66,14 @@ This section is used to adjust receiver parameters for better decoding.
 - <code>LNA</code>: <b>LNA gain</b> (0–40)<br>
 - <code>VGA</code>: <b>VGA gain</b> (0–62)<br>
 - <code>SQL</code>: <b>Squelch</b> level for audio output (0-99)<br>
-- <code>Audio</code>: <b>Level</b> for audio output (0-99)<br>
+- <code>Audio</code>: <b>Audio output level</b> (0-99)<br>
       </td>
     </tr>
   </tbody>
 </table>
 
 ### ℹ️ Application status
-This section is used to display current application status.
+This section displays the current application status.
 <table>
   <tbody>
     <tr>
@@ -78,20 +82,20 @@ This section is used to display current application status.
       </td>
       <td style="border: none">
 <u>Application status:</u><br>
-- <code>TIME</code>: shows the number of seconds since the application started or a countdown to next beacon (50 sec.)<br>
-- <code>COUNT</code>: shows the index of currently selected beacon <b>/</b> the total number of received beacons<br>
-- <code>STATS</code>: shows the number of received valid beacons / corrected beacons / error beacons<br>
-- <code>ID</code>: shows the short ID of the currently selected beacon<br>
-- <code>TYPE</code>: shows the type of the currently selected beacon<br>
-- <code>LOC</code>: shows the Maidenhead Locator of the currently selected beacon<br>
-- <code>STATE</code>: shows the state (OK/KO) of the currently selected beacon<br>
+- <code>TIME</code>: shows seconds since startup or the countdown to the next beacon (50 s)<br>
+- <code>COUNT</code>: index of the selected beacon <b>/</b> total received beacons<br>
+- <code>STATS</code>: number of valid / corrected / invalid beacons<br>
+- <code>ID</code>: short ID of the selected beacon<br>
+- <code>TYPE</code>: type of the selected beacon<br>
+- <code>LOC</code>: Maidenhead Locator of the selected beacon<br>
+- <code>STATE</code>: satus (OK/KO) of the selected beacon<br>
       </td>
     </tr>
   </tbody>
 </table>
 
 ### 📓 List Tab
-The first tab of the application show a list of latest beacons.
+The first tab displays a list of recently received beacons.
 <table>
   <tbody>
     <tr>
@@ -100,11 +104,11 @@ The first tab of the application show a list of latest beacons.
 </td>
       <td style="border: none">
 <u>Each entry gives:</u><br>
-- Reception time of the beacon<br>
-- Beacon's short ID<br>
-- Beacon's type<br>
-- Beacon's location if available (Maidenhead locator)<br>
-- Beacon's status (OK if BCH1 and BCH2 codes are valid, KO otherwise ; if OK is displayed in yellow, it means that the frame has been corrected to match BCH1 and/or BCH2 code)
+- Reception time<br>
+- Beacon short ID<br>
+- Beacon type<br>
+- Location (if available): Maidenhead locator<br>
+- Status (<code>OK</code> if BCH1 and BCH2 codes are valid, <code>KO</code> otherwise ; if <code>OK</code> is displayed in yellow, it means that the frame has been corrected to match BCH1 and/or BCH2 code)
       </td>
     </tr>
   </tbody>
