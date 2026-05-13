@@ -95,11 +95,10 @@ Detail tab gives detailed information on the currently selected beacon.
       <td style="border: none">
 <u>Controls:</u><br>
 Encoder can be used to change currently selected beacon.<br>
-
 <u>Beacon details:</u><br>
 - Beacon type (EPIRB/ELT/PLB etc), beacon mode (real/test) and beacon reception time<br>
 - Beacon Protocol (User/National etc), Protocol description, and additional data<br>
-- Beacon Emergency (if available)<br>
+- Beacon Emergency (if available) : distress reason encoded in the message (Fire, Flooding, Collision, Grounding, Sinking, Disabled etc.)<br>
 - Country of the beacon<br>
 - Beacon location (if available) in 3 formats<br>
 &nbsp;&nbsp;&nbsp;&nbsp;o Maidenhead Locator,<br>
@@ -115,7 +114,7 @@ Encoder can be used to change currently selected beacon.<br>
   </tbody>
 </table>
 
-### 🗺️ Map tab
+### 🗺️ Map Tab
 Map tab is used to display currently selected beacon onto a map.
 If other beacons in the list also have a location that is in the range of the current map, they will be displayed too.
 <table>
@@ -130,18 +129,35 @@ If other beacons in the list also have a location that is in the range of the cu
 - Map View is then displayed to allow beacon location adjustment<br>
 - Edit coordinates or move the cursor on the map<br>
 - Press the <code>OK</code> button to validate coordinates and return to the main screen<br>
-
 <u>Controls:</u><br>
 - Keys can be used to move the map<br>
 - Encoder can be used to adjust zoom<br>
+      </td>
+    </tr>
+  </tbody>
+</table>
 
+### 🔗 QR Tab
+QR tab shows a QR code that can be scanned to access beacon's location or beacon details from [SARSAT Beacon Hex Decoder service](https://decoder2.herokuapp.com/decode)
+<table>
+  <tbody>
+    <tr>
+      <td style="border: none" width="270">
+<img width="240" height="320" alt="image" src="https://github.com/user-attachments/assets/11ce1e35-374b-436f-a44e-7a4b85be086f" />
+</td>
+      <td style="border: none">
+<u>QR Tab:</u><br>
+- QR option field ca be used to chose between <code>Map</code> and <code>Detail</code> QR code:<br>
+&nbsp;&nbsp;&nbsp;&nbsp;o <code>Map</code> QR code can be scanned to link to the beacon's coordinates in Maps<br>
+&nbsp;&nbsp;&nbsp;&nbsp;o <code>Detail</code> QR code can be scanned to link to the beacon's details in  <a href="https://decoder2.herokuapp.com/decode">SARSAT Beacon Hex Decoder service</a><br>
+- Data area is used to display the actual data content of the beacon's frame<br>
       </td>
     </tr>
   </tbody>
 </table>
 
 
-# Settings
+# ⚙️ Settings
 
 * **Freq**: Selectable from a fixed list:
   + **406.028 MHz** (default — primary Cospas-Sarsat frequency)
