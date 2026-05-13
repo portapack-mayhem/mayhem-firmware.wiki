@@ -9,9 +9,10 @@ The **EPIRB RX** application receives and decodes **ELT/EPIRB/PLB** [COSPAS/SARS
 
 ## 🆘 Beacons
 The **EPIRB RX** application decodes 406 MHz distress beacon transmissions from EPIRBs (Emergency Position-Indicating Radio Beacons), PLBs (Personal Locator Beacons), and ELTs (Emergency Locator Transmitters).
+
 COSPAS/SARSAT [emergency beacons](https://www.sarsat.noaa.gov/emergency-406-beacons/) are used in boats (**EPIRB**), planes (**ELT**) or by individuals (**PLB**) to support Search And Rescue (**SAR**) operations by helping to locate accident sites.<br>
 
-## 🦺 Correction code
+## 🦺 Error Correction
 Received beacons are decoded using BCH error detection and single-bit correction. Each beacon state is color-coded:
 * **Green** = valid packet
 * **Yellow** = corrected (1-bit error fixed)
@@ -19,6 +20,7 @@ Received beacons are decoded using BCH error detection and single-bit correction
 
 # 🎁 Features
 RX parameters can be configured using standard RF settings: RF amplifier, LNA gain, and VGA gain.
+
 Frequencies can be selected from a predefined list stored in the <code>EPIRB/FREQ.TXT</code> file.
 
 The **EPIRB RX** application also outputs audio of the monitored frequency, with adjustable squelch and volume settings.
@@ -190,6 +192,7 @@ This settings include:
 
 ### 📝 <code>EPIRN/FREQ.TXT</code> file
 The list of frequencies available from the frequency selector comes from <code>EPIRN/FREQ.TXT</code> file.
+
 You can edit this file to add custom frequencies.
 
 Default frequencies:
