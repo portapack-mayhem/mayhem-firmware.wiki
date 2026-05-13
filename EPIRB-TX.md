@@ -54,7 +54,7 @@ The **121.5 MHz AM emergency signal** is an audio signal using a **3Hz frequency
   </tbody>
 </table>
 
-### 🗺️ Map VIew
+### 🗺️ Map View
 <table>
   <tbody>
     <tr>
