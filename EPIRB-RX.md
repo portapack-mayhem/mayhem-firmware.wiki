@@ -7,19 +7,23 @@
 <img height="360" alt="image" src="https://github.com/user-attachments/assets/b9e7a682-1fb9-4837-8588-0949720eb493" />&nbsp;&nbsp;&nbsp;&nbsp;[![Demo vidéo](https://img.youtube.com/vi/fgVSkCUypg8/0.jpg)](https://www.youtube.com/watch?v=fgVSkCUypg8)
 -->
 
-## 📡 Beacons
-**EPIRB RX** application decodes 406 MHz distress beacon transmissions from EPIRBs (Emergency Position-Indicating Radio Beacons), PLBs (Personal Locator Beacons), and ELTs (Emergency Locator Transmitters). Received beacons are displayed in a scrolling console with beacon type, location (if encoded), and packet status. Up to 50 beacons are kept in memory at a time.
-
-Received beacons are decoded using BCH error detection and single-bit correction. Each entry in the console is colour-coded: **green** = valid packet, **yellow** = corrected (1-bit error fixed), **red** = uncorrectable error.
-
+## 🆘 Beacons
+**EPIRB RX** application decodes 406 MHz distress beacon transmissions from EPIRBs (Emergency Position-Indicating Radio Beacons), PLBs (Personal Locator Beacons), and ELTs (Emergency Locator Transmitters).
 COSPAS/SARSAT [emergency beacons](https://www.sarsat.noaa.gov/emergency-406-beacons/) are used in boats (**EPIRB**), planes (**ELT**) or by individuals (**PLB**) to facilitate Search And Rescue (**SAR**) missions by helping to locate accident sites.<br>
- is used to listen and decode these beacons.
+
+## 🦺 Correction code
+Received beacons are decoded using BCH error detection and single-bit correction. Each beacon state is color-coded: **green** = valid packet, **yellow** = corrected (1-bit error fixed), **red** = unrecoverable error.
+
 
 # 🎁 Features
 RX parameters can be set with classical RF amp / LNA gain / VGA gain.
 Frequency can be selected from an option list with values stored in the <code>EPIRB/FREQ.TXT</code> file.
 
 **EPIRB RX** application also outputs audio of the monitored frequency with both squelch and audio volume settings.
+
+**EPIRB RX** application status header displays a time counter showing the number of seconds since application start or a 50 sec countdown after each frame.
+Then number of beacon frames is also displayed, along with statistics of valid, corrected and invalid frames.
+The last line of status header displays the currently selected beacon.
 
 The application uses a 4 tab layout:
 * List Tab: displays a summary of the lastly received beacons
@@ -29,11 +33,12 @@ The application uses a 4 tab layout:
 
 **EPIRB RX** application decoding algorithm is very sensitive to frequency alignment.
 Due to size limitation of Mayhem applications, the **EPIRB RX** application does not provide a spectrum waterfall view.
-Just because you can ear the beacon frame doesn't mean you are montoring the correct frequency, since COSPAS/SARSAT channels are very close to eachother.
-If decoding does not work, it might be a good idea to use Audio app's waterfall to check for frequency alignlent.
+Just because you can ear the beacon frame doesn't mean you are montoring the correct frequency, since COSPAS/SARSAT channels are very close to each other.
+If decoding does not work, it might be a good idea to use [Audio](Audio-Receivers) app's waterfall to check for frequency alignment.
 
 # 📶 Protocol
 Beacon frame data is encoded using **Manchester BPSK modulation** at **400 bits per second**, with a phase of **±63°**, in accordance with COSPAS/SARSAT specifications.
+
 Each frame is preceded by a 160ms empty carrier.
 
 # 📻 Baseband
@@ -41,7 +46,6 @@ A dedicated proc_epirb **baseband processor** has been implemented with a state 
 - Detect the 160ms carrier,
 - Detect first phase jump and start Manchester bit reading at each phase change,
 - Read packets with a dedicated PacketBuilder.
-
 
 # ❓ User Guide
 ### 📡 Receiver section
@@ -54,11 +58,11 @@ This section is used to adjust receiver parameters for better decoding.
       </td>
       <td style="border: none">
 <u>Receiver parameters:</u><br>
-- RFA: **RF Amplifier** (0 or 1)<br>
-- LNA: **LNA gain** (0–40)<br>
-- VGA: **VGA gain** (0–62)<br>
-- SQL: Squelch level for audio output (0-99)<br>
-- Audio: Level for audio output (0-99)<br>
+- <code>RFA</code>: <b>RF Amplifier</b> (0 or 1)<br>
+- <code>LNA</code>: <b>LNA gain</b> (0–40)<br>
+- <code>VGA</code>: <b>VGA gain</b> (0–62)<br>
+- <code>SQL</code>: <b>Squelch</b> level for audio output (0-99)<br>
+- <code>Audio</code>: <b>Level</b> for audio output (0-99)<br>
       </td>
     </tr>
   </tbody>
@@ -74,13 +78,13 @@ This section is used to display current application status.
       </td>
       <td style="border: none">
 <u>Application status:</u><br>
-- TIME: shows the number of seconds since the application started or a countdown to next beacon (50 sec.)<br>
-- COUNT: shows the index of currently selected beacon **/** the total number of received beacons<br>
-- STATS: shows the number of received valid beacons / corrected beacons / error beacons<br>
-- ID: the short ID of the currently selected beacon<br>
-- TYPE: the type of the currently selected beacon<br>
-- LOC: the Maidenhead Locator of the currently selected beacon<br>
-- STATE: the state (OK/KO) of the currently selected beacon<br>
+- <code>TIME</code>: shows the number of seconds since the application started or a countdown to next beacon (50 sec.)<br>
+- <code>COUNT</code>: shows the index of currently selected beacon <b>/</b> the total number of received beacons<br>
+- <code>STATS</code>: shows the number of received valid beacons / corrected beacons / error beacons<br>
+- <code>ID</code>: shows the short ID of the currently selected beacon<br>
+- <code>TYPE</code>: shows the type of the currently selected beacon<br>
+- <code>LOC</code>: shows the Maidenhead Locator of the currently selected beacon<br>
+- <code>STATE</code>: shows the state (OK/KO) of the currently selected beacon<br>
       </td>
     </tr>
   </tbody>
@@ -119,7 +123,7 @@ Detail tab gives detailed information on the currently selected beacon.
 Encoder can be used to change currently selected beacon.<br>
 <u>Beacon details:</u><br>
 - Beacon type (EPIRB/ELT/PLB etc), beacon mode (real/test) and beacon reception time<br>
-- Beacon Protocol (User/National etc), Protocol description, and additional data<br>
+- Beacon Protocol (Standard/User/National etc), Protocol description, and additional data<br>
 - Beacon Emergency (if available) : distress reason encoded in the message (Fire, Flooding, Collision, Grounding, Sinking, Disabled etc.)<br>
 - Country of the beacon<br>
 - Beacon location (if available) in 3 formats<br>
@@ -146,11 +150,6 @@ If other beacons in the list also have a location that is in the range of the cu
 <img width="240" height="320" alt="image" src="https://github.com/user-attachments/assets/9d608cfd-50d3-4af6-bc36-605e8466f13c" />
 </td>
       <td style="border: none">
-<u>Map View:</u><br>
-- In Manual mode, beacon location can be set using the <code>Set pos.</code> button<br>
-- Map View is then displayed to allow beacon location adjustment<br>
-- Edit coordinates or move the cursor on the map<br>
-- Press the <code>OK</code> button to validate coordinates and return to the main screen<br>
 <u>Controls:</u><br>
 - Keys can be used to move the map<br>
 - Encoder can be used to adjust zoom<br>
@@ -169,40 +168,35 @@ QR tab shows a QR code that can be scanned to access beacon's location or beacon
 </td>
       <td style="border: none">
 <u>QR Tab:</u><br>
-- QR option field ca be used to chose between <code>Map</code> and <code>Detail</code> QR code:<br>
+- QR option field can be used to chose between <code>Map</code> and <code>Detail</code> QR code:<br>
 &nbsp;&nbsp;&nbsp;&nbsp;o <code>Map</code> QR code can be scanned to link to the beacon's coordinates in Maps<br>
 &nbsp;&nbsp;&nbsp;&nbsp;o <code>Detail</code> QR code can be scanned to link to the beacon's details in  <a href="https://decoder2.herokuapp.com/decode">SARSAT Beacon Hex Decoder service</a><br>
-- Data area is used to display the actual data content of the beacon's frame<br>
+- <code>Data</code> area is used to display the actual data content of the beacon's frame<br>
       </td>
     </tr>
   </tbody>
 </table>
 
-
 # ⚙️ Settings
+### 📝 <code>SETTINGS/rx_epirb.ini</code> file
+In addition to receiver settings, that are available from the UI, other settings can accessed by editing `SETTINGS/rx_epirb.ini` file when **App Settings** is enabled in the global [Settings](Settings#app-settings) menu.
 
-* **Freq**: Selectable from a fixed list:
-  + **406.028 MHz** (default — primary Cospas-Sarsat frequency)
-  + **406.025 MHz**
-  + **406.037 MHz**
-  + **433.025 MHz**
-  + **144.875 MHz**
-* **RF Amp** (0 or 1): Enabled by default on launch.
-* **LNA gain** (0–40): Default 32.
-* **VGA gain** (0–62): Default 32.
+This settings include:
+* <code>countdown</code>: duration (in seconds) of the countdown that starts after receiving a frame
 
-# Decoded Beacon Fields
+### 📝 <code>EPIRN/FREQ.TXT</code> file
+The list of frequencies available from the frequency selector comes from <code>EPIRN/FREQ.TXT</code> file.
+This file can be edited if one wants to listen for beacons on a frequency not already listed.
 
-Tapping a beacon entry in the console opens a detail view showing:
-
-* **Beacon ID**: Hexadecimal identifier encoded in the frame.
-* **Type**: Beacon category — `OLB` (Orbiting Location Beacon), `PLB` (Personal Locator Beacon), `ELT` (Emergency Locator Transmitter), `S-ELT` (Serial ELT), `N-ELT` (National ELT), or `Other`.
-* **Emergency**: Distress reason encoded in the message — Fire, Flooding, Collision, Grounding, Sinking, Disabled, Abandoning, Piracy, MOB (Man Overboard), or Other.
-* **Latitude / Longitude**: GPS coordinates decoded from the frame, in decimal degrees. Shown as "Unknown" if no location data is present in the frame.
-* **Country**: ITU country code (numeric) extracted from bits 1–10 of the frame.
-* **Time**: RTC timestamp of when the packet was received.
-* **Status**: Packet integrity result — `OK`, `CORR` (corrected, with error count), or `ERR`.
-
-# Settings Persistence
-
-App settings (frequency selection, gain) are saved to `rx_epirb.ini` when **App Settings** is enabled in the global [Settings](Settings#app-settings) menu.
+Default frequencies are:
++ **406.025 MHz** (406025000)
++ **406.028 MHz** (406028000)
++ **406.037 MHz** (406037000)
++ **406.040 MHz** (406040000)
++ **406.049 MHz** (406049000)
++ **406.052 MHz** (406052000)
++ **406.061 MHz** (406061000)
++ **406.064 MHz** (406064000)
++ **433.025 MHz** (433025000)
++ **144.875 MHz** (144875000)
++ **406.022 MHz** (406022000)
