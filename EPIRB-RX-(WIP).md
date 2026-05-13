@@ -49,8 +49,8 @@ This section is used to adjust receiver parameters for better decoding.
 <table>
   <tbody>
     <tr>
-      <td style="border: none" width="320">
-      <img width="300" alt="image" src="https://github.com/user-attachments/assets/a5f10895-5594-4554-a214-cb3e602f744c" />
+      <td style="border: none" width="360">
+      <img width="350" alt="image" src="https://github.com/user-attachments/assets/a5f10895-5594-4554-a214-cb3e602f744c" />
       </td>
       <td style="border: none">
 <u>Receiver parameters:</u><br>
@@ -59,6 +59,28 @@ This section is used to adjust receiver parameters for better decoding.
 - VGA: **VGA gain** (0–62)<br>
 - SQL: Squelch level for audio output (0-99)<br>
 - Audio: Level for audio output (0-99)<br>
+      </td>
+    </tr>
+  </tbody>
+</table>
+
+### ℹ️ Application status
+This section is used to display current application status.
+<table>
+  <tbody>
+    <tr>
+      <td style="border: none" width="400">
+<img width="390" alt="image" src="https://github.com/user-attachments/assets/c223a44b-459b-4c48-b7b3-413b6768f721" />
+      </td>
+      <td style="border: none">
+<u>Application status:</u><br>
+- TIME: shows the number of seconds since the application started or a countdown to next beacon (50 sec.)<br>
+- COUNT: shows the index of currently selected beacon **/** the total number of received beacons<br>
+- STATS: shows the number of received valid beacons / corrected beacons / error beacons<br>
+- ID: the short ID of the currently selected beacon<br>
+- TYPE: the type of the currently selected beacon<br>
+- LOC: the Maidenhead Locator of the currently selected beacon<br>
+- STATE: the state (OK/KO) of the currently selected beacon<br>
       </td>
     </tr>
   </tbody>
