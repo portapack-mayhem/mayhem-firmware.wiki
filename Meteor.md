@@ -1,5 +1,6 @@
 <!-- Optional: add a screenshot after first stable release -->
-<!-- ![image](https://github.com/user-attachments/assets/....png) -->
+
+<img width="800" height="564" alt="meteor-m2en" src="https://github.com/user-attachments/assets/6e6710e5-e036-4a98-98cd-fea26e48b5d5" />
 
 **Meteor LRPT** is an **external receive app** for **Meteor M2-series** satellites that transmit **LRPT** (Low Rate Picture Transmission) near **137 MHz**. It runs the radio in a **wideband capture–style** configuration, decodes the LRPT bitstream on the **M4 baseband** processor, and can **record** decoded data to the SD card. Optional **MSU-MR** processing (visible imaging) runs on the **M0** application core and can write **BMP** files and a small **LCD preview**.
 
