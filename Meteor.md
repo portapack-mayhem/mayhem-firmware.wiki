@@ -12,6 +12,10 @@
 
 * **Meteor M2-3 / M2-4** LRPT is commonly received near **137.9 MHz** (primary). A **backup** downlink near **137.1 MHz** may appear on some passes; check current satellite information for your pass.
 * The repository includes a Freqman preset file you can copy to the SD card: `sdcard/FREQMAN/METEOR_LRPT.TXT`. See [Freqman manager](Freqman-manager) and [SD Card Content](SD-Card-Content).
+* **these might help 👇🏻**
+
+<img width="1707" height="459" alt="antennas" src="https://github.com/user-attachments/assets/29289c6c-a9f3-47b2-8d7e-e12ac5a4c5b7" />
+<img width="2048" height="380" alt="sawfilters" src="https://github.com/user-attachments/assets/f6385419-66c4-4f33-89ee-d58753d6b283" />
 
 # Main controls
 
