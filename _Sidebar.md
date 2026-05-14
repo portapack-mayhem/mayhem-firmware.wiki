@@ -81,6 +81,7 @@
       * [FPV-Detect](FPV-Detect)
       * [gfxEQ](gfxEQ)
       * [Level](Level)
+      * [Meteor](Meteor)
       * [Morse RX](Morse-RX)
       * [NOAA](NOAA)
       * [NRF](decoder-for-NRF24L01)
