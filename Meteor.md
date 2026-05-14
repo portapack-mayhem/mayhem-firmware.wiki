@@ -8,6 +8,12 @@
 
 **Receive → Meteor LRPT**
 
+
+> [!NOTE]
+> **Pull** : https://github.com/portapack-mayhem/mayhem-firmware/pull/3175
+> **Tools** : https://github.com/user-attachments/files/27760145/tools_meteor_lrpt.zip
+> **Binaries** : https://github.com/user-attachments/files/27731032/hackrf_usb.zip
+
 # Antenna and frequency
 
 * **Meteor M2-3 / M2-4** LRPT is commonly received near **137.9 MHz** (primary). A **backup** downlink near **137.1 MHz** may appear on some passes; check current satellite information for your pass.
