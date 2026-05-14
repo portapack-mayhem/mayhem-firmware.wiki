@@ -81,7 +81,7 @@ The **121.5 MHz AM emergency signal** is an audio signal using a **3Hz frequency
       <td style="border: none">
 <u>File (<code>BEACONS.TXT</code>) mode:</u><br>
 - Select a beacon from the samples stored in <code>EPIRB/BEACONS.TXT</code> file on the SD card<br>
-- Enable <code>Slideshow</code> checkbox to have the application automatically move to the next beacon in <code>BEACONS.TXT</code> file after each send.<br> 
+- Enable <code>Slideshow</code> checkbox to have the application automatically move to the next beacon in <code>BEACONS.TXT</code> file after each send<br> 
 <br>
 <u><code>BEACONS.TXT</code> file format:</u><br>
 - <b>3-columns CSV file</b> using <code>;</code> as separator<br>
@@ -110,10 +110,9 @@ Columns:<br>
 - Enable <code>AM signal</code> checkbox to transmit the <b>121 MHz emergency signal</b> between frames<br>
 - Set the emergency signal frequency using the <code>AM frequency</code> input (Manual channel)<br>
 - Enable <code>Send on change</code> checkbox to automatically retransmit when frame content is modified<br>
-- Use the <code>Start</code>/<code>Stop</code> button to activate/deactivate the beacon simulation
-- Use <code>AM chan</code> to select the frequency for AM signal
-- Use <code>BPSK chan</code> to select the frequency for BPSK signal
-
+- Use the <code>Start</code>/<code>Stop</code> button to activate/deactivate the beacon simulation<br>
+- Use <code>AM chan</code> to select the channel for AM signal<br>
+- Use <code>BPSK chan</code> to select the channel for BPSK signal<br>
       </td>
     </tr>
   </tbody>
