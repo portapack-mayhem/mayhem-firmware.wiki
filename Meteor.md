@@ -3,12 +3,6 @@
 
 **Meteor LRPT** is an **external receive app** for **Meteor M2-series** satellites that transmit **LRPT** (Low Rate Picture Transmission) near **137 MHz**. It runs the radio in a **wideband capture–style** configuration, decodes the LRPT bitstream on the **M4 baseband** processor, and can **record** decoded data to the SD card. Optional **MSU-MR** processing (visible imaging) runs on the **M0** application core and can write **BMP** files and a small **LCD preview**.
 
-> [!IMPORTANT]
-> You are responsible for complying with local laws and the conditions of your licence. Only receive services you are authorised to receive. Before using the radio, read [Intended Use and Legality](Intended-Use-and-Legality) and [Usage cautions](Usage-cautions).
-
-> [!NOTE]
-> This app is shipped as an **external application** with its own baseband image. You need a firmware build that includes **Meteor LRPT** and the matching SPI flash layout (baseband tag **PMLR**). If the app is missing from the menu after an update, refresh the full firmware image from the project releases.
-
 # Where to find it
 
 **Receive → Meteor LRPT**
@@ -16,7 +10,6 @@
 # Antenna and frequency
 
 * **Meteor M2-3 / M2-4** LRPT is commonly received near **137.9 MHz** (primary). A **backup** downlink near **137.1 MHz** may appear on some passes; check current satellite information for your pass.
-* **Polarisation:** LRPT from these satellites is typically **RHCP**. A good **137 MHz** satellite antenna and **low loss** feed help more than extreme gain.
 * The repository includes a Freqman preset file you can copy to the SD card: `sdcard/FREQMAN/METEOR_LRPT.TXT`. See [Freqman manager](Freqman-manager) and [SD Card Content](SD-Card-Content).
 
 # Main controls
@@ -25,10 +18,17 @@
 * **RF Amp / LNA / VGA:** Same idea as other receivers. If nothing decodes, avoid overdriving the front end. See [Receive Quality Issues](Help!-Im-not-receiving-anything!---Receive-Quality-Issues) for gain behaviour.
 * **Volume:** Audio level for the receiver UI (same pattern as other RX apps).
 
+# Troubleshooting
+
+* **No decode / flat waterfall:** Check frequency for the **current** satellite, **RHCP** antenna, **gain** (not clipped), and **M2-x / Interlv / 80k** toggles vs the pass you are actually receiving.
+* **Recording drops / yellow REC:** Reduce SPEC bandwidth, use a faster SD card, shorten cable, or record **C8** instead of wider IQ where applicable (see [Capture](Capture)).
+* **Interleaved pass but garbage CADU:** Confirm whether the pass is truly **interleaved**; confirm SOFT block size matches mode (**8192** vs **16384**). When in doubt, archive **IQ** with [Capture](Capture) and compare offline using repo tools under `tools/meteor_lrpt/`.
+* **MSU-MR never writes BMP:** Confirm **CADU** file path, that CADU ASM/lock is sane, and that JPEG is **baseline** (not progressive). Inspect `drop_bits` per `G4_PRODUCT.md` in the repo.
+
 # Decoder options (checkboxes)
 
-* **M2-x:** Select when receiving **Meteor M2-x** style LRPT (vs older legacy behaviour).
-* **Interlv (interleaved):** **M2-x interleaved** mode. When enabled together with a working **M0 deinterleave** path, the firmware uses the dual-stream deinterleave + dual Viterbi pipeline. If the M0/SD path is not ready, behaviour falls back to a **legacy** probe on the same soft block (weaker lock in true interleaved conditions).
+* **M2-x:** Select when receiving **Meteor M2-x** style LRPT .
+* **Interlv (interleaved):** **M2-x interleaved** mode. When enabled together with a working **M0 deinterleave** path, the firmware uses the dual-stream deinterleave + dual Viterbi pipeline.
 * **Diff:** NRZ-M / differential decoding option (matches the SatDump “diff” style path for the selected mode).
 * **Leg.corr:** Legacy correlator path (for non–M2-x style receptions).
 * **80k sym:** Use only when you intentionally capture **80 ksymbol/s** test modes. Leave **off** for normal **72 ksymbol/s** passes.
@@ -52,8 +52,6 @@ Two **record** rows may appear (similar pattern to other apps using [Capture](Ca
 * **16384 bytes** per write: legacy / M2-x **non-interleaved** soft path.
 * **8192 bytes** per write: **M2-x + Interleaved** when the M0 IPC + deinterleave path is active.
 
-Full byte layout is documented in the firmware repository: `tools/meteor_lrpt/SOFT_FORMAT.md` (for developers and parity testing).
-
 # SD card layout
 
 * Recordings and products default under folder **`/LRPT`** on the SD card.
@@ -75,26 +73,6 @@ When **MSU-MR** is enabled, an **M0 worker** scans CADU data, extracts **MSU-MR*
 
 Progressive JPEG is **not** supported (decoder limitation).
 
-Detailed diagnostics (`drop_bits`, ring policy, memory notes) are in the repository: `tools/meteor_lrpt/G4_PRODUCT.md`.
-
-# Status line (quick)
-
-The app shows decoder / lock / imaging counters and compact diagnostics. Treat **RS repair stress** and **symbol timing** indicators as **engineering hints**, not as a substitute for listening to the pass quality and checking recordings on SD.
-
-# Settings persistence
-
-If global **[Settings](Settings) → App settings** is enabled, options are stored under the app’s settings key (e.g. LRPT flags, G4 path). Behaviour matches other external RX apps.
-
-# Parity, licences, and developer notes
-
-Decoder blocks are documented against a **pinned SatDump revision** and third-party kernels (MIT / LGPL / GPLv3+ components as applicable). The authoritative map is in the repository:
-
-* `firmware/baseband/meteor_lrpt/SATDUMP_VENDOR.md`
-* `tools/meteor_lrpt/README.md` — gate checklist, golden CADU workflow, Python tools.
-
-> [!NOTE]
-> The public wiki should stay **operator-focused**. Please avoid pasting long external tutorial URLs here; they go stale. For deep technical parity notes, use the **in-repository** Markdown above.
-
 # Related wiki pages
 
 * [Capture](Capture) — IQ recording, bandwidth, **REC** colour warnings, `.C16` / `.C8` context  
@@ -103,10 +81,3 @@ Decoder blocks are documented against a **pinned SatDump revision** and third-pa
 * [Receive Quality Issues](Help!-Im-not-receiving-anything!---Receive-Quality-Issues) — gain and overload  
 * [SD Card Content](SD-Card-Content) — folder layout on SD  
 * [External apps informations](External-apps-informations) — how external apps load baseband images  
-
-# Troubleshooting
-
-* **No decode / flat waterfall:** Check frequency for the **current** satellite, **RHCP** antenna, **gain** (not clipped), and **M2-x / Interlv / 80k** toggles vs the pass you are actually receiving.
-* **Recording drops / yellow REC:** Reduce SPEC bandwidth, use a faster SD card, shorten cable, or record **C8** instead of wider IQ where applicable (see [Capture](Capture)).
-* **Interleaved pass but garbage CADU:** Confirm whether the pass is truly **interleaved**; confirm SOFT block size matches mode (**8192** vs **16384**). When in doubt, archive **IQ** with [Capture](Capture) and compare offline using repo tools under `tools/meteor_lrpt/`.
-* **MSU-MR never writes BMP:** Confirm **CADU** file path, that CADU ASM/lock is sane, and that JPEG is **baseline** (not progressive). Inspect `drop_bits` per `G4_PRODUCT.md` in the repo.
