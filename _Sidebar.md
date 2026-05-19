@@ -214,6 +214,7 @@
       * [Touchscreen Threshold](Settings#touchscreen-threshold)
       * [TX Limit](Settings#tx-limit)
       * [User Interface](Settings#user-interface)
+      * [Hard Reset](Settings#hard-reset)
   * 💻 **[HackRF Mode](HackRF)**
 ## <u>Misc</u>
   * **[USB Serial Console](usb-serial-console)**
