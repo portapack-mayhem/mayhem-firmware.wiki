@@ -237,3 +237,35 @@ The UI interface setting for the following can be Enabled (tick) or Disabled (x)
 * Show/Hide Status Icons — Select which status bar icons are visible or hidden. Available icons: Camera (screenshot), Sleep, Stealth, Converter, Bias Tee, Clock, Mute, Brightness, SD Card. Speaker is only shown on devices with AK4951 codec; Battery Icon and Battery Text are only shown when a battery management IC is detected.
 
 > Note: The splash screen is configured separately under Settings → Splash settings.
+
+
+
+# Hard Reset
+
+The **Hard Reset** application is a system utility designed to clean up corrupted files, clear stored configurations, and reset the device's persistent memory to factory defaults. 
+
+When you launch the app, it automatically scans your SD card to count existing settings files and detect any corrupted or incompatible external applications. 
+
+<img width="316" height="415" alt="image" src="https://github.com/user-attachments/assets/caecc116-2b9d-4d4e-8e94-f3eda64b9476" />
+
+## Features
+
+You can selectively check or uncheck the following operations before executing the reset:
+
+*   **Settings file (`*.ini`)**
+    *   **Action:** Deletes all `.ini` configuration files located in the `settings` directory. 
+    *   **Use case:** Reverts all individual app settings and preferences back to their defaults. The UI displays the total count of `.ini` files found.
+*   **Bad Apps (`*.ppma`, `*.ppmp`)**
+    *   **Action:** Scans the applications directory and deletes any corrupted or incompatible external apps.
+    *   **Validation:** For `.ppma` files, it verifies the header version, checks the app version MD5, and calculates a full-file checksum to detect truncated or corrupted file bodies. For `.ppmp` standalone apps, it verifies compatibility with the current API version. The UI displays how many bad apps were detected.
+*   **P.Mem (Persistent Memory)**
+    *   **Action:** Clears the persistent memory cache and restores it to default values.
+    *   **Note:** If you choose to reset P.Mem, **Touch Calibration is required** immediately afterward. The app will automatically redirect you to the touch calibration screen once the reset is complete.
+
+## Usage
+
+1. Select the items you wish to erase using the checkboxes. By default, if settings files or bad apps are detected, their respective boxes will be checked.
+2. Tap **Erase sel.** to execute the selected clean-up tasks. A warning text will appear while the file operations are processing.
+3. Tap **NO** to cancel and return to the previous menu without making any changes.
+
+**Warning:** Checked items will be permanently erased. Uncheck any items you wish to keep before proceeding.
