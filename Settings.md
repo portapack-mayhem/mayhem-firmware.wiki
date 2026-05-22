@@ -12,6 +12,14 @@ Settings for each app are saved in corresponding .ini files in the /SETTINGS fol
 ![SCR_0046](https://github.com/portapack-mayhem/mayhem-firmware/assets/129641948/06c05ef9-d599-49c0-8c7c-9afd2a1c4a70)
 ![SCR_0048](https://github.com/portapack-mayhem/mayhem-firmware/assets/129641948/e101d06c-7f5e-4112-a635-cbbf8c6d9bea)
 
+### Blacklist
+To disable specific apps completely, a text file named "blacklist" can be created manually in the SETTINGS folder using the Notepad application.
+Unwanted applications should be listed in this file using their case-sensitive application name (text that appears under the app's screen icon), and they will be disabled (hidden) effective on the next boot.
+List one application per line. (Requires 1.8.0+ firmware and an SD card)
+
+![SCR_0044](https://github.com/portapack-mayhem/mayhem-firmware/assets/129641948/9687c092-6c7d-42bd-b075-bb81b3871245)
+![SCR_0045](https://github.com/portapack-mayhem/mayhem-firmware/assets/129641948/876df1ef-2faa-4051-9e8c-475337b584b4)
+
 ## Audio
 This setting allows adjustment of the following audio parameters:
 
@@ -38,14 +46,6 @@ The IC 'learns' when the battery is full or empty and provides the % based on th
 
 <img width="240" height="320" alt="SCR_0006" src="https://github.com/user-attachments/assets/8c3101ba-e7d2-4a03-a4c8-5bec3db06b40" />
 
-### Blacklist
-To disable specific apps completely, a text file named "blacklist" can be created manually in the SETTINGS folder using the Notepad application.
-Unwanted applications should be listed in this file using their case-sensitive application name (text that appears under the app's screen icon), and they will be disabled (hidden) effective on the next boot.
-List one application per line. (Requires 1.8.0+ firmware and an SD card)
-
-![SCR_0044](https://github.com/portapack-mayhem/mayhem-firmware/assets/129641948/9687c092-6c7d-42bd-b075-bb81b3871245)
-![SCR_0045](https://github.com/portapack-mayhem/mayhem-firmware/assets/129641948/876df1ef-2faa-4051-9e8c-475337b584b4)
-
 ## Button Speed
 
 <img width="240" height="320" alt="SCR_0007" src="https://github.com/user-attachments/assets/85467b55-3367-4aa9-b9e6-8fd07076d2be" />
@@ -61,6 +61,18 @@ Adjusts the response time when a button is held down. Three options can each be 
 This provides an app for the calibration of the touch screen and alignment by following on screen instruction.
 
 You have to keep pressed for at least a second on each target for the app to guess the touch area correctly and show next target on release.
+
+## Touchscreen Threshold
+
+<img width="240" height="320" alt="SCR_0008" src="https://github.com/user-attachments/assets/e92dd5c5-ba58-4601-91d9-7660afd3f925" />
+
+The touchscreen's resistance detection layer can be eventually wore out (it's inside the soft layer so use screen protector won't slow it down) by using it, or it's originally bad quality, so you maybe need to tune the threshold if you can't touch an area, or some region are kept pressing even if you are not pressing it (which causes the back light keeps on forever because the device think you are keep touching the screen)
+
+In the best case the threshold should be 1, but considering the most case that the layer already kind of damaged, we default it to 32. The threshold value range is 1 to 1023.
+
+If you are having issues listed above, just press Auto detect, and follow the guide, and it will automatically tune to a value that good for your device.
+
+When auto detecting, don't touch the screen, until count down finished. otherwise it will give you a bad value. But don't worry if you mistakenly touched, just need to start over and nothing bad would happen.
 
 ## Config Mode
 In some cases a PortaPack may start up intermittently in Config Menu mode, such as when the power button is pressed twice rapidly, or if a little electrical noise occurs when a USB cable is attached. If this occurs frequently (dark screen and blinking LEDs), the Config Menu code can be disabled using the Settings -> Config Mode app (which sets a flag in persistent memory to disable Config Menu activation).
@@ -94,7 +106,7 @@ Set the date and time which will appear on the home screen (if enabled), in log 
 
 ![SCR_0034](https://github.com/portapack-mayhem/mayhem-firmware/assets/129641948/22e1660a-ef1e-429b-af6d-81a8f612b893)
 
-If Daylight Savings Time (DST) is enabled, the time is advanced by one hour during the indicated date range specified as the Nth Day-of-Week in Nth Month (note that the time displayed on this screen is assumed to already be corrected for DST so the time entered should be the same as appears on other clocks). To learn the Daylight Savings Time date range for your area, see [[Wikipedia Daylight Savings Time By Country](https://en.wikipedia.org/wiki/Daylight_saving_time_by_country)](https://en.wikipedia.org/wiki/Daylight_saving_time_by_country). The precise _hour_ of the time change is as shown on the screen and is not configurable.
+If Daylight Savings Time (DST) is enabled, the time is advanced by one hour during the indicated date range specified as the Nth Day-of-Week in Nth Month (note that the time displayed on this screen is assumed to already be corrected for DST so the time entered should be the same as appears on other clocks). To learn the Daylight Savings Time date range for your area, see [Wikipedia Daylight Savings Time By Country](https://en.wikipedia.org/wiki/Daylight_saving_time_by_country). The precise _hour_ of the time change is as shown on the screen and is not configurable.
 
 Note that it takes about a second to save the time when the Save button is pressed. Daylight Savings Time is supported in firmware version 2.0.0 or higher.
 
@@ -204,26 +216,14 @@ Configures the splash screen shown at power-up.
 
 ![image](https://github.com/user-attachments/assets/cc46c4df-53a7-402e-96c8-7ee3befda184)
 
-## Touchscreen Threshold
-
-<img width="240" height="320" alt="SCR_0008" src="https://github.com/user-attachments/assets/e92dd5c5-ba58-4601-91d9-7660afd3f925" />
-
-The touchscreen's resistance detection layer can be eventually wore out (it's inside the soft layer so use screen protector won't slow it down) by using it, or it's originally bad quality, so you maybe need to tune the threshold if you can't touch an area, or some region are kept pressing even if you are not pressing it (which causes the back light keeps on forever because the device think you are keep touching the screen)
-
-In the best case the threshold should be 1, but considering the most case that the layer already kind of damaged, we default it to 32. The threshold value range is 1 to 1023.
-
-If you are having issues listed above, just press Auto detect, and follow the guide, and it will automatically tune to a value that good for your device.
-
-When auto detecting, don't touch the screen, until count down finished. otherwise it will give you a bad value. But don't worry if you mistakenly touched, just need to start over and nothing bad would happen.
-
 ## TX Limit
 Limits the RF transmit gain globally across all applications.
 
 <img width="240" height="320" alt="SCR_0004" src="https://github.com/user-attachments/assets/bbac886d-0df8-41d6-9e34-d833a9054563" />
 
-* Disable TX — disables all transmit functionality.
-* Disable TX Amp — disables the TX amplifier stage.
-* TX Max Gain — sets the maximum allowed TX gain (range: 0–47 dB).
+* Disable TX — disables all transmit functionality. When active, the TX Gain and TX Amp fields in all transmitter apps become non-focusable and are shown in grey with a value of 0.
+* Disable TX Amp — disables the TX amplifier stage. When active, the TX Amp field in all transmitter apps becomes non-focusable and is shown in grey with a value of 0.
+* TX Max Gain — sets the maximum allowed TX gain (range: 0–47 dB). The gain is capped at this value across all apps. When the TX gain reaches the configured maximum, the gain field is highlighted in cyan to indicate the limit has been reached.
 
 ## User Interface
 ![SCR_0041](https://github.com/portapack-mayhem/mayhem-firmware/assets/129641948/a5565fa3-48ae-4ff2-9452-e4882b86b616)
@@ -237,35 +237,3 @@ The UI interface setting for the following can be Enabled (tick) or Disabled (x)
 * Show/Hide Status Icons — Select which status bar icons are visible or hidden. Available icons: Camera (screenshot), Sleep, Stealth, Converter, Bias Tee, Clock, Mute, Brightness, SD Card. Speaker is only shown on devices with AK4951 codec; Battery Icon and Battery Text are only shown when a battery management IC is detected.
 
 > Note: The splash screen is configured separately under Settings → Splash settings.
-
-
-
-# Hard Reset
-
-The **Hard Reset** application is a system utility designed to clean up corrupted files, clear stored configurations, and reset the device's persistent memory to factory defaults. 
-
-When you launch the app, it automatically scans your SD card to count existing settings files and detect any corrupted or incompatible external applications. 
-
-<img width="316" height="415" alt="image" src="https://github.com/user-attachments/assets/caecc116-2b9d-4d4e-8e94-f3eda64b9476" />
-
-## Features
-
-You can selectively check or uncheck the following operations before executing the reset:
-
-*   **Settings file (`*.ini`)**
-    *   **Action:** Deletes all `.ini` configuration files located in the `settings` directory. 
-    *   **Use case:** Reverts all individual app settings and preferences back to their defaults. The UI displays the total count of `.ini` files found.
-*   **Bad Apps (`*.ppma`, `*.ppmp`)**
-    *   **Action:** Scans the applications directory and deletes any corrupted or incompatible external apps.
-    *   **Validation:** For `.ppma` files, it verifies the header version, checks the app version MD5, and calculates a full-file checksum to detect truncated or corrupted file bodies. For `.ppmp` standalone apps, it verifies compatibility with the current API version. The UI displays how many bad apps were detected.
-*   **P.Mem (Persistent Memory)**
-    *   **Action:** Clears the persistent memory cache and restores it to default values.
-    *   **Note:** If you choose to reset P.Mem, **Touch Calibration is required** immediately afterward. The app will automatically redirect you to the touch calibration screen once the reset is complete.
-
-## Usage
-
-1. Select the items you wish to erase using the checkboxes. By default, if settings files or bad apps are detected, their respective boxes will be checked.
-2. Tap **Erase sel.** to execute the selected clean-up tasks. A warning text will appear while the file operations are processing.
-3. Tap **NO** to cancel and return to the previous menu without making any changes.
-
-**Warning:** Checked items will be permanently erased. Uncheck any items you wish to keep before proceeding.
