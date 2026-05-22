@@ -25,6 +25,7 @@
     * [Add GPIO TO H2](Add-GPIO-to-H2)
     * [Internal speaker](Internal-speaker)
     * [USB‐C charging modification for older HackRF boards](USB‐C-charging-modification-for-older-HackRF-boards)
+    * [H2+ speaker modifications](H2-Plus-speaker-modifications)
 
 
 ## <u>User manual</u>
@@ -52,7 +53,6 @@
     * [Receive Quality Issues](Help!-Im-not-receiving-anything!---Receive-Quality-Issues)
     * [No TX/RX](No-TX-or-RX)
     * [TX Carrier Only](TX-Carrier-Only)
-    * [H2+ speaker modifications](H2-Plus-speaker-modifications)
     * [Dead Coin Cell Battery](Dead-Coin-Cell-Battery)
     * [Factory Defaults](Factory-Defaults)
     * [SD card not recognized by PC with the SD-card over USB selected](SD-card-not-recognized-by-PC-with-the-SD-card-over-USB-selected)
