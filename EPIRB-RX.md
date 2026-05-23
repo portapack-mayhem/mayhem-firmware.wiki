@@ -190,8 +190,8 @@ In addition to receiver settings, that are available from the UI, other settings
 This settings include:
 * <code>countdown</code>: duration (in seconds) of the countdown that starts after receiving a frame
 
-### 📝 <code>EPIRN/FREQ.TXT</code> file
-The list of frequencies available from the frequency selector comes from <code>EPIRN/FREQ.TXT</code> file.
+### 📝 <code>EPIRB/FREQ.TXT</code> file
+The list of frequencies available from the frequency selector comes from <code>EPIRB/FREQ.TXT</code> file.
 
 You can edit this file to add custom frequencies.
 
