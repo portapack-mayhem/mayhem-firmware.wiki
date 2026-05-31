@@ -1,7 +1,7 @@
 # Looking Glass
 <img width="240" height="320" alt="image" src="https://github.com/user-attachments/assets/6e1bdbab-a672-4323-8f43-eccce99cad90" />
-<img width="240" height="320" alt="image" src="https://github.com/user-attachments/assets/1c189818-530d-4600-8f86-ffc8e1af8463" />
-<img width="240" height="320" alt="image" src="https://github.com/user-attachments/assets/11a86dbc-896f-4911-ad03-f56e3d83578c" />
+<img width="240" height="320" alt="image" src="https://github.com/user-attachments/assets/bcc394a8-2780-4f35-bc74-2573b4332c5a" />
+<img width="240" height="320" alt="image" src="https://github.com/user-attachments/assets/d3702a95-89ad-4675-b06e-5cf956c8d1e0" />
 
 
 # Introduction
@@ -39,16 +39,16 @@ Frequency presets are stored on the SD card at `LOOKINGGLASS/PRESETS.TXT`. Keep 
 
 * **VOL:** Controls the volume of the beep when beep is enabled.
 
-## LIVE-V and PEAK-V
+## LIVE-V and PEAK-V additional controls
 
-Two horizontal lines appear showing min and max RSSI power. These can be used to get a rough sense of whether signals are too weak or strong to detect properly.
-
-### Additional controls
-
-When LIVE-V or PEAK-V mode is selected, two additional controls appear along with a `MAX HOLD: VALUE` line:
+When LIVE-V or PEAK-V mode is selected, additional UI elements appear:
 
 * **x0 – x9** *(LIVE-V only)*: Integration multiplier. `x0` gives the fastest response with more noise; `x9` gives the slowest, smoothest response with fewer spikes.
 
-* **RST:** Resets the peak-hold value and clears the display.
+* **RSSI** Display two horizontal lines indicating min and max RSSI power. These can be used to get a rough sense of whether signals are too weak or strong to detect properly.
 
-* **JMP:** Jumps to the Audio app at the frequency shown in `MAX HOLD`.
+* **MAX: VALUE** Displays the frequency with the highest reception power.
+
+* **RST** Resets the max-hold value and clears the display.
+
+* **JMP** Jumps to the Audio app at the frequency shown in `MAX `.
