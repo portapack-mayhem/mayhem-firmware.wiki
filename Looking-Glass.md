@@ -1,6 +1,7 @@
 # Looking Glass
-![image](https://github.com/portapack-mayhem/mayhem-firmware/assets/3157857/07b8cdca-d289-40a4-a68c-eccf17343d1b)![image](https://github.com/portapack-mayhem/mayhem-firmware/assets/3157857/0747622a-0ecb-42dd-94b4-a3473029130d)![image](https://github.com/portapack-mayhem/mayhem-firmware/assets/3157857/ba3c0fe5-55b9-49e5-91a3-89f318a236e8)
-
+<img width="240" height="320" alt="image" src="https://github.com/user-attachments/assets/6e1bdbab-a672-4323-8f43-eccce99cad90" />
+<img width="240" height="320" alt="image" src="https://github.com/user-attachments/assets/1c189818-530d-4600-8f86-ffc8e1af8463" />
+<img width="240" height="320" alt="image" src="https://github.com/user-attachments/assets/11a86dbc-896f-4911-ad03-f56e3d83578c" />
 
 
 # Introduction
@@ -38,9 +39,11 @@ Frequency presets are stored on the SD card at `LOOKINGGLASS/PRESETS.TXT`. Keep 
 
 * **VOL:** Controls the volume of the beep when beep is enabled.
 
-* **RXIQCAL:** IQ calibration for the receiver's image rejection ratio (IRR). This calibration only applies to zero-IF tuning apps such as Looking Glass and the Audio app in SPECTRUM mode. The calibrated value is stored in `SETTINGS/rx_glass.ini`. A good starting point is the central value: 15/32 on non-r9 HackRF devices (MAX2837), or 31/64 on r9 devices (MAX2839). A well-chosen calibration value can improve image rejection by 8–10 dB compared to the worst-case setting.
+## LIVE-V and PEAK-V
 
-## LIVE-V and PEAK-V additional controls
+Two horizontal lines appear showing min and max RSSI power. These can be used to get a rough sense of whether signals are too weak or strong to detect properly.
+
+### Additional controls
 
 When LIVE-V or PEAK-V mode is selected, two additional controls appear along with a `MAX HOLD: VALUE` line:
 
