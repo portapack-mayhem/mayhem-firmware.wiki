@@ -130,9 +130,9 @@ Columns:<br>
 <u>This is the <b>generic PortaPack Transmitter view</b>, used to configure:</u><br>
 - BPSK transmission frequency (Manual channel)<br>
 - Frequency step<br>
-- Transmitter bandwidth<br>
-- Transmitter LNA gain (<b>0 to +47 dB</b>)<br>
-- Transmitter RF gain (<b>0 or +14 dB</b>)<br>
+- Transmitter bandwidth (N/A in this direct IQ PSK mod. scheme)<br>
+- Transmitter GAIN-TX dB control ,step 1 dB , (<b>0 to +47 dB</b>)<br>
+- Transmitter RF-AMP  gain , OFF-ON , (<b>0 or +14 dB</b>)<br>
       </td>
     </tr>
   </tbody>
