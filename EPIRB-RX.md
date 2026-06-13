@@ -116,7 +116,7 @@ The first tab displays a list of recently received beacons.<br>
   </tbody>
 </table>
 
-Note : In case that you are not decoding any received audible EPIRB burst signal , and you have selected a correct tuning frequency,  please make sure if your system is using an external portapack built-in , 10 Mhz TCXO reference clock or not. You can see it , just going to menu , Settings / Radio you can see in the top of the picture if your system is using external 10 Mhz TCXO or internal 25Mhz Hackrf xtall.<br> 
+**Note** : In case that you are not decoding any received audible EPIRB burst signal , and you have selected a correct tuning frequency,  please make sure if your system is using an external portapack built-in , 10 Mhz TCXO reference clock or not. You can see it , just going to menu , Settings / Radio you can see in the top of the picture if your system is using external 10 Mhz TCXO or internal 25Mhz Hackrf xtall.<br> 
 
 <img width="591" height="334" alt="image" src="https://github.com/user-attachments/assets/9fa0df3b-d9a0-49fe-a127-ac80029d80b3" />
 
