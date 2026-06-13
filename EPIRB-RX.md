@@ -97,7 +97,7 @@ This section displays the current application status.
 </table>
 
 ### 📓 List Tab
-The first tab displays a list of recently received beacons.
+The first tab displays a list of recently received beacons.<br> 
 <table>
   <tbody>
     <tr>
@@ -115,6 +115,13 @@ The first tab displays a list of recently received beacons.
     </tr>
   </tbody>
 </table>
+
+Note : In case that you are not decoding any audible EPIRB burst signal , and you have selected a correct frequency tuning ,  please make sure if your system is using an external portapack built-in ,  10 Mhz TCXO reference clock or not. You can see it , just going to menu , Settings / Radio you can see in the top of the picture if your system is using external 10 Mhz TCXO or internal 25Mhz Hackrf xtall.<br> 
+
+<img width="591" height="334" alt="image" src="https://github.com/user-attachments/assets/9fa0df3b-d9a0-49fe-a127-ac80029d80b3" />
+
+
+In case that your system is using  internal (non TCXO)  25Mhz Hackrf xtall, you can confirm that possible freq. offset  using some good external  PLL digital receiver (HF, of FM ,VHF, or UHF)  and use any TX App (like example MIC App) and  compensate the potential  +/- frequency drift through the menu Settings / Radio / Frequency correction , example -05 PPM, as above right picture  (save that PPM compensation and from now on it will be automatically applied to both TX and RX App's . 
 
 ### 🔍 Detail Tab
 This tab provides detailed information about the selected beacon.
