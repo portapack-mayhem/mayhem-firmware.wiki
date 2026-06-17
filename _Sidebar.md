@@ -127,6 +127,7 @@
       * [RDS](RDS)
       * [RTTY TX](RTTY-TX)
       * [SAME TX](SAME-TX)
+      * [Security+ TX](Security-Plus-TX)
       * [Signal gen](Signal-Generator)
       * [Soundboard](Soundboard)
       * [Spectrum Painter](Spectrum-Painter)
