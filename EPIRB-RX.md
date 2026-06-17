@@ -53,6 +53,8 @@ A dedicated proc_epirb **baseband processor** has been implemented using a state
 - Detect the first phase transition and start Manchester decoding at each phase change
 - Read packets using a dedicated PacketBuilder
 
+An **Automatic Frequency Correction (AFC)** loop continuously tracks the carrier offset in the idle state, allowing the decoder to acquire signals up to **±5 kHz** off the nominal frequency before carrier lock. This eliminates the need for manual frequency fine-tuning in most cases and makes the decoder tolerant of oscillator drift and Doppler shift.
+
 # ❓ User Guide
 ### 📡 Receiver section
 This section is used to adjust receiver parameters for optimal decoding.
@@ -69,6 +71,8 @@ This section is used to adjust receiver parameters for optimal decoding.
 - <code>VGA</code>: <b>VGA gain</b> (0–62)<br>
 - <code>SQL</code>: <b>Squelch</b> level for audio output (0-99)<br>
 - <code>Audio</code>: <b>Audio output level</b> (0-99)<br>
+<br>
+The channel power bar turns <b>red</b> when the received signal approaches ADC full scale (overload threshold: −3 dBFS). This indicates front-end clipping which distorts the constant-envelope carrier and degrades decoding. Reduce <code>RFA</code>, <code>LNA</code>, or <code>VGA</code> gain until the bar returns to its normal color.<br>
       </td>
     </tr>
   </tbody>
