@@ -10,7 +10,7 @@ Looking Glass provides a wide-band spectrum waterfall view covering a large freq
 
 For wide scan ranges the sweep time is long and the display may appear frozen — this is normal. Keep the scan range as small as practical to get fast, responsive updates. Despite the HackRF's modest sensitivity, Looking Glass is a useful tool for spotting local RF activity across a broad span when paired with an appropriate antenna.
 
-Frequency presets are stored on the SD card at `LOOKINGGLASS/PRESETS.TXT`. Keep preset ranges small to limit memory usage.
+Frequency presets are loaded from all `.TXT` files in the `LOOKINGGLASS/` folder on the SD card. Multiple preset files are supported — all valid entries across all files are merged into the preset list. Keep preset ranges small to limit memory usage.
 
 # Controls
 
