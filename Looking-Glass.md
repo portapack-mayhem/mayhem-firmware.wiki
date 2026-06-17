@@ -45,7 +45,7 @@ When LIVE-V or PEAK-V mode is selected, additional UI elements appear:
 
 * **x0 – x9** *(LIVE-V only)*: Integration multiplier. `x0` gives the fastest response with more noise; `x9` gives the slowest, smoothest response with fewer spikes.
 
-* **RSSI** Display two horizontal lines indicating min and max RSSI power. These can be used to get a rough sense of whether signals are too weak or strong to detect properly.
+* **RSSI** Toggle button. When active (shown in green), two horizontal lines are drawn across the display indicating the current min and max RSSI power levels. When inactive (shown in dark), the lines are hidden. Disabled by default.
 
 * **MAX: VALUE** Displays the frequency with the highest reception power.
 
