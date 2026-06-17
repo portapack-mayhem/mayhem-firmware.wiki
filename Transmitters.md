@@ -33,6 +33,7 @@ Transmitter apps generate and broadcast RF signals. The list below covers all tr
 | [RDS](RDS) | Transmits Radio Data System (RDS) data embedded in an FM carrier |
 | [RTTY TX](RTTY-TX) | Transmits RTTY (Baudot/ITA2) text at standard baud rates |
 | [SAME TX](SAME-TX) | Transmits Specific Area Message Encoding (SAME/EAS) emergency alert headers |
+| [Security+ TX](Security-Plus-TX) | Transmits Security+ 2.0 rolling-code signals for Chamberlain, LiftMaster, and Craftsman garage door openers at 315 MHz |
 | [Soundboard](Soundboard) | Transmits FM-modulated audio from `.WAV` files stored on the SD card |
 | [Spectrum Painter](Spectrum-Painter) | Transmits a signal whose spectrogram draws an image visible on a spectrum analyser |
 | [SSTV](SSTV) | Transmits Slow Scan Television (SSTV) image transmissions (Scottie, Martin modes) |
