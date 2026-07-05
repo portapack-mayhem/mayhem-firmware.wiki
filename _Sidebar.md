@@ -98,6 +98,7 @@
       * [TPMS RX](TPMS-RX)
       * [Weather](Weather)
       * [WeFax](WeatherFax)
+      * [VOR RX](https://github.com/portapack-mayhem/mayhem-firmware/wiki/VOR-Navigation#vor-rx-app)
   * 📤 **[Transmitters](Transmitters)**
       * [2-Tone-TX](2-Tone-TX)
       * [ADS-B(S) TX](ADS-B(S))
@@ -135,6 +136,7 @@
       * [TEDI/LCR](LCR)
       * [TouchTunes](TouchTunes)
       * [TPMS TX](TPMS-TX)
+      * [VOR TX](https://github.com/portapack-mayhem/mayhem-firmware/wiki/VOR-Navigation#vor-tx-app)
   * 🔄 **[Transceivers](Transceivers)**
       * [Microphone Transceiver](Microphone-Transceiver)
       * [KISS TNC](KISS-TNC)
