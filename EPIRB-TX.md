@@ -7,13 +7,17 @@
 COSPAS/SARSAT [emergency beacons](https://www.sarsat.noaa.gov/emergency-406-beacons/) are used in boats (**EPIRB**), planes (**ELT**) or by individuals (**PLB**) to facilitate Search And Rescue (**SAR**) missions by helping to locate accident sites.<br>
 This application is intended for testing COSPAS SARSAT [406 decoding devices](https://github.com/fredzo/SarsatJRX) used by **HAM radio Civil Security SAR teams** around the world.
 
+There are two generation of 406 MHz beacons:
+* First Generation Beacons (FGB) use a **Manchester encoded BPSK signal**,
+* Second Generation Beacons (SGB) use **DSSS-OQPSK modulation**.
+
 ## :warning: **Warning** :warning:
 This application only transmits **"Self-Test"** beacon frames.<br>
 It **MUST NOT** be used to send real (non test) beacon data, as it could initiate a **Search And Rescue alert**.
 
 # 🎁 Features
 The application features two transmission modes:
-* A **406 MHz Manchester encoded BPSK signal** containing beacon data,
+* A **406 MHz signal** (Manchester encoded BPSK for FGB or DSSS-OQPSK modulation for SGB) containing beacon data,
 * A **127.5 MHz AM distress audio signal**.
 
 Beacon data can be selected from two different sources:
@@ -40,12 +44,13 @@ The **121.5 MHz AM emergency signal** is an audio signal using a **3Hz frequency
   <tbody>
     <tr>
       <td style="border: none" width="270">
-<img width="247" height="330" alt="image" src="https://github.com/user-attachments/assets/9931124d-f912-4805-8b89-9fc40a3bc548" />
+<img width="247" height="330" alt="image" src="https://github.com/user-attachments/assets/abea66d6-3368-4c03-b523-60d574b1f61b" />
 </td>
       <td style="border: none">
 <u>Manual (Editor) mode:</u><br>
 - Select beacon type (<code>ELT</code> / <code>EPIRB</code> / <code>PLB</code>)<br>
 - Select location protocol (<code>Standard</code> / <code>User</code> / <code>National</code>)<br>
+- Select beacon format (<code>FGB</code> / <code>SGB</code>)<br>
 - Select beacon country<br>
 - Enable <code>Internal</code> checkbox to indicate that the beacon uses an internal positioning device<br>
 - Set beacon location using <b>Maidenhead Locator</b> or the <b>Map View</b>(<code>Set pos.</code> button)
@@ -89,7 +94,9 @@ The **121.5 MHz AM emergency signal** is an audio signal using a **3Hz frequency
 Columns:<br>
 -1. Beacon title (displayed in the UI Options list)<br>
 -2. Beacon description (displayed in the UI description field)<br>
--3. Beacon data, as a <b>36-character hexadecimal string</b> (2 HEX characters per byte), including <code>FFFED0</code> synchronization header<br>
+-3. Beacon data, as:<br>
+&nbsp;&nbsp;&nbsp;&nbsp;o a <b>36-character hexadecimal string</b> (2 HEX characters per byte), including <code>FFFED0</code> synchronization header for FGB format<br>
+&nbsp;&nbsp;&nbsp;&nbsp;o a <b>63-character hexadecimal string</b> (250 bits, padded right) for SGB format<br>
       </td>
     </tr>
   </tbody>
