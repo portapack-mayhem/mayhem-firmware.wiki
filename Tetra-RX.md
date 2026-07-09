@@ -5,7 +5,7 @@ The **Tetra RX** app allows you to receive, demodulate, and parse Terrestrial Tr
 
 ## User Interface
 
-![Tetra RX App](image_82de1d.png)
+![Tetra RX App](https://private-user-images.githubusercontent.com/1985796/618255515-ae7fc206-677c-46d4-9b76-dab1b26ee2ae.png?jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmF3LmdpdGh1YnVzZXJjb250ZW50LmNvbSIsImtleSI6ImtleTUiLCJleHAiOjE3ODM1OTAwNjEsIm5iZiI6MTc4MzU4OTc2MSwicGF0aCI6Ii8xOTg1Nzk2LzYxODI1NTUxNS1hZTdmYzIwNi02NzdjLTQ2ZDQtOWI3Ni1kYWIxYjI2ZWUyYWUucG5nP1gtQW16LUFsZ29yaXRobT1BV1M0LUhNQUMtU0hBMjU2JlgtQW16LUNyZWRlbnRpYWw9QUtJQVZDT0RZTFNBNTNQUUs0WkElMkYyMDI2MDcwOSUyRnVzLWVhc3QtMSUyRnMzJTJGYXdzNF9yZXF1ZXN0JlgtQW16LURhdGU9MjAyNjA3MDlUMDkzNjAxWiZYLUFtei1FeHBpcmVzPTMwMCZYLUFtei1TaWduYXR1cmU9MTZmMTJkNzYzYWFkMzc3MjE0NjYwNDRiMzAxNzZiYzVlOTlkZjA0ZmYzZGZjM2ZmOWZjMGRhZTNhYmM0MTEyZiZYLUFtei1TaWduZWRIZWFkZXJzPWhvc3QmcmVzcG9uc2UtY29udGVudC10eXBlPWltYWdlJTJGcG5nIn0.jp36udqO4g_RSeNvLjbNRLLLKLn2zSZQ-fAo26uYJSY)
 
 ### Top Bar / RF Settings
 *   **Frequency:** The downlink center frequency of the TETRA base station (e.g., `427.1625` MHz).
