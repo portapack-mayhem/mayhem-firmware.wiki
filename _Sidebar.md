@@ -94,6 +94,7 @@
       * [SSTV RX](SSTV-RX)
       * [SubCar](SubCar)
       * [SubGhzD](SubGhzD)
+      * [Tetra RX](Tetra-RX)
       * [Time Sink](Time-Sink)
       * [TPMS RX](TPMS-RX)
       * [Weather](Weather)
