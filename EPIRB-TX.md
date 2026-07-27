@@ -25,7 +25,7 @@ Beacon data can be selected from two different sources:
 * A **manual beacon editor** integrated in the application, allowing selection of beacon type and location.
 
 Beacon frames can be sent periodically (using the `Resend` checkbox) every **50 seconds** (adjustable).<br>
-If `AM signal` checkbox is enabled, the transmission will automatically switch to **121.5 MHz AM emergency signal** at the end of the BPSK frame.<br>
+If `AM signal` checkbox is enabled, the transmission will automatically switch to **121.5 MHz AM emergency signal** at the end of the BPSK/OQPSK frame.<br>
 If the `Send on change` checkbox is enabled, a new frame will be sent each time a beacon parameter is modified.
 
 # 📶 Protocol
@@ -136,7 +136,7 @@ Columns:<br>
 </td>
       <td style="border: none">
 <u>This is the <b>generic PortaPack Transmitter view</b>, used to configure:</u><br>
-- BPSK transmission frequency (Manual channel)<br>
+- BPSK/OQPSK transmission frequency (Manual channel)<br>
 - Frequency step<br>
 - Transmitter bandwidth (N/A in this direct IQ PSK mod. scheme)<br>
 - Transmitter GAIN-TX dB control ,step 1 dB , (<b>0 to +47 dB</b>)<br>
