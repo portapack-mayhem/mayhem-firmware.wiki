@@ -29,11 +29,12 @@ If `AM signal` checkbox is enabled, the transmission will automatically switch t
 If the `Send on change` checkbox is enabled, a new frame will be sent each time a beacon parameter is modified.
 
 # 📶 Protocol
-Beacon frame data is encoded using **Manchester BPSK modulation** at **400 bits per second**, with a phase of **±63°**, in accordance with COSPAS/SARSAT specifications.
+First Generation Beacon frame data is encoded using **Manchester BPSK modulation** at **400 bits per second**, with a phase of **±63°**, in accordance with COSPAS/SARSAT specifications.
+Second Generation Beacon frame data is encoded using *OQPSK** at **300 bits per second** with DSSS spreading.
 
 # 📻 Baseband
 A dedicated proc_epirb_tx **baseband processor** is used for:
-- BPSK data transmission,
+- BPSK/OQPSK data transmission,
 - AM emergency signal generation.
 
 The **121.5 MHz AM emergency signal** is an audio signal using a **3Hz frequency sweep from 300 Hz to 1600 Hz** reproducing the typical ELT distress sound.
@@ -119,7 +120,7 @@ Columns:<br>
 - Enable <code>Send on change</code> checkbox to automatically retransmit when frame content is modified<br>
 - Use the <code>Start</code>/<code>Stop</code> button to activate/deactivate the beacon simulation<br>
 - Use <code>AM chan</code> to select the channel for AM signal<br>
-- Use <code>BPSK chan</code> to select the channel for BPSK signal<br>
+- Use <code>BPSK chan</code> to select the channel for BPSK/OQPSK signal<br>
       </td>
     </tr>
   </tbody>
