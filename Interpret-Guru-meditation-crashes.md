@@ -1,5 +1,3 @@
-# Debugging guru meditations on PortaPack
-
 Notes and tooling for turning a guru screen into a source line, and for catching
 two failure modes that are invisible at build time.
 
