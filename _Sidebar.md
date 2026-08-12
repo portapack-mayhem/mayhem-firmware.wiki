@@ -91,6 +91,7 @@
       * [RTTY RX](RTTY-RX)
       * [Scanner](Scanner)
       * [Search](Search)
+      * [Signal Hunter](Signal-Hunter)
       * [SSTV RX](SSTV-RX)
       * [SubCar](SubCar)
       * [SubGhzD](SubGhzD)
