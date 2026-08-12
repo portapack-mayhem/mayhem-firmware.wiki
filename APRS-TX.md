@@ -1,6 +1,9 @@
 [Automatic Packet Reporting System] The APRS TX App sends messages on the selected frequency. The App allows the configuration of the APRS stream.
 The App is marked as Beta, but it does send decodable messages in AFSK in the correct AX.25 format.
 
+> [!NOTE]
+> This is an [external app](About-Apps) and must be present on the SD card in the `APPS/` folder.
+
 ## Fields
 
 **Source:**
