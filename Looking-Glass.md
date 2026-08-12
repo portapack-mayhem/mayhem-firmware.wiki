@@ -45,10 +45,12 @@ When LIVE-V or PEAK-V mode is selected, additional UI elements appear:
 
 * **x0 – x9** *(LIVE-V only)*: Integration multiplier. `x0` gives the fastest response with more noise; `x9` gives the slowest, smoothest response with fewer spikes.
 
+* **▶/■ (Play/Pause)** Toggle button. When the sweep is running the button shows a stop icon (■) in green. Pressing it pauses the sweep — the display freezes and the button turns red showing a play icon (▶). Pressing again resumes. Useful for inspecting a snapshot of the spectrum without the display updating.
+
 * **RSSI** Toggle button. When active (shown in green), two horizontal lines are drawn across the display indicating the current min and max RSSI power levels. When inactive (shown in dark), the lines are hidden. Disabled by default.
 
 * **MAX: VALUE** Displays the frequency with the highest reception power.
 
 * **RST** Resets the max-hold value and clears the display.
 
-* **JMP** Jumps to the Audio app at the frequency shown in `MAX `.
+* **JMP** Jumps to the Audio app at the frequency shown in `MAX`.
