@@ -16,6 +16,7 @@ Select the target platform or behaviour from the dropdown:
 * **Samsung** — Sends Samsung EasySetup packets (Galaxy Buds or Galaxy Watch models, chosen randomly). Triggers a pairing popup on nearby Samsung devices.
 * **NameSpam** — Broadcasts one of 9 fixed device names as a generic HID device advertisement: `PortaHack`, `PwnBt`, `iSpam`, `GenericFoodVagon`, `SignalSnoop`, `ByteBandit`, `RadioRogue`, `RadioRebel`, `ByteBlast`. The name is chosen randomly each cycle.
 * **NameRandom** — Broadcasts a randomly generated 9-character alphanumeric string as the device name. A new name is generated each cycle.
+* **NameCustom** — Broadcasts names read line by line from `/BLESPAM/NAME.txt` on the SD card (one name per line, max 19 characters each). The file is cycled continuously. Falls back to **NameSpam** behaviour if the file is missing or unreadable.
 * **All-Safe** — Cycles randomly through all modes except **iOs crash**.
 * **All** — Cycles randomly through all modes including **iOs crash**.
 
