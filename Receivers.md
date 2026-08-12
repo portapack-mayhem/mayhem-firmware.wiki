@@ -32,6 +32,7 @@ Receiver apps decode, display, or log radio signals. The list below covers all r
 | [RTTY RX](RTTY-RX) | Decodes RTTY (Baudot/ITA2) at standard baud rates (45–200 baud) |
 | [Scanner](Scanner) | Frequency list scanner with squelch-based channel locking |
 | [Search](Search) | Wideband FFT-based signal search across a configurable frequency range |
+| [Signal Hunter](Signal-Hunter) | Energy-based signal detector and auto-capture: triggers IQ recording to SD card when signal power exceeds a configurable threshold |
 | [SSTV Rx](SSTV-Rx) | Decodes Slow Scan Television (SSTV) image transmissions (Scottie, Martin, SC2 modes) |
 | [SubCar](SubCar) | Decodes sub-GHz car remote keyless entry signals (Suzuki, VW, Subaru, Kia, Ford, Fiat, BMW) |
 | [SubGhzD](SubGhzD) | Decodes sub-GHz OOK/AM remote controls across 44 protocols |
