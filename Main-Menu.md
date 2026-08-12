@@ -4,8 +4,6 @@ The main menu is the first screen shown after boot. It is a 2-column button grid
 
 <img width="240" height="320" alt="SCR_0002" src="https://github.com/user-attachments/assets/eda7026d-a7fb-4276-98b7-4a734434fd80" />
 
-
-
 ## Menu items
 
 | Entry | Color | Description |
@@ -30,6 +28,10 @@ The main menu is the first screen shown after boot. It is a 2-column button grid
 External apps (`.ppma` or `.ppmp` files in the `APPS/` folder on the SD card) can be configured to appear directly in the main menu rather than inside a submenu. Apps registered at the `HOME` location are inserted between **Settings** and **HackRF** in the order they appear in the `APPS/` directory.
 
 See [[External-apps-informations]] for how to configure an external app's menu location.
+
+## App Search
+
+Tapping the **info bar** (the status bar at the top of the screen) opens an alphanumeric keyboard. Type part of an app name (up to 20 characters) and confirm to search across all built-in and external apps. A results list is shown with matching entries — select one to launch it directly. If no match is found a modal displays "No matching app found." Pressing back or submitting an empty query cancels the search.
 
 ## Navigation
 
