@@ -280,4 +280,3 @@
     * [SD card](SD-card)
 
 ***
-[text](url)
