@@ -2,7 +2,7 @@ SSTV TX transmits Slow Scan Television images from `.BMP` files stored on the SD
 
 # Controls
 
-* **File** — Selects the `.BMP` file to transmit from the `sstv/` directory on the SD card.
+* **File** — Selects the `.BMP` file to transmit from the `SSTV/` directory on the SD card.
 * **Mode** — Selects the SSTV transmission mode. Default: Scottie 2.
 * **Frequency, Gain, AMP** — Standard RF controls. Default gain: 12 dB.
 * **▶** — Starts transmission. A progress bar shows the current scanline.
@@ -24,7 +24,7 @@ All modes transmit 320 pixels per line and 256 lines (320×256 total).
 
 * Format: 24-bit uncompressed BMP (`.bmp`)
 * Size: exactly **320×256 pixels**
-* Location: `sstv/` directory on the SD card (lowercase)
+* Location: `SSTV/` directory on the SD card
 
 Images that do not match the required resolution will produce incorrect output.
 
