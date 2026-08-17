@@ -35,7 +35,7 @@ Receiver apps decode, display, or log radio signals. The list below covers all r
 | [Signal Hunter](Signal-Hunter) | Energy-based signal detector and auto-capture: triggers IQ recording to SD card when signal power exceeds a configurable threshold |
 | [SSTV Rx](SSTV-Rx) | Decodes Slow Scan Television (SSTV) image transmissions (Scottie, Martin, SC2 modes) |
 | [SubCar](SubCar) | Decodes sub-GHz car remote keyless entry signals (Suzuki, VW, Subaru, Kia, Ford, Fiat, BMW) |
-| [SubGhzD](SubGhzD) | Decodes sub-GHz OOK/AM remote controls across 44 protocols |
+| [SubGhzD](SubGhzD) | Decodes sub-GHz OOK/AM remote controls across 45 protocols |
 | [Time Sink](Time-Sink) | Time-domain waveform viewer (oscilloscope): plots the I component of the IQ stream |
 | [TPMS Rx](TPMS-Rx) | Decodes Tire Pressure Monitoring System (TPMS) sensor transmissions at 315 / 433.9 MHz |
 | [Weather](Weather) | Decodes wireless weather station sensors (26 protocols; temperature, humidity) |
