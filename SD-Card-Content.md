@@ -58,6 +58,7 @@ The following folders on the SD card store various app-specific data. Some of th
 - **AUDIO** – WAV audio recordings from the Audio app.
 - **BLERX** – Captures from the BLE RX app.
 - **BLETX** – Packet files for the BLE TX app (`.TXT` format).
+- **BMP** – BMP images saved by the NOAA APT app. Created automatically by the app on first use.
 - **CAPTURES** – IQ capture files (`.C16`, `.C8`, `.CU8`, and metadata `.TXT`) from the Capture app.
 - **CVSFILES** – Files for the CVS Spam app.
 - **DEBUG** – Debug dump files created from the Debug Dump app.
