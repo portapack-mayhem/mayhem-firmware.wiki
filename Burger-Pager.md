@@ -1,5 +1,5 @@
 > [!NOTE]
-> This app is currently in beta (`Syscall pager TX beta`).
+> This is an [external app](About-Apps) and must be present on the SD card in the `APPS/` folder.
 
 Burger Pager transmits FSK paging signals compatible with restaurant coaster pager systems. It allows sending a page to a specific pager unit by address, or scanning through a range of addresses automatically.
 
