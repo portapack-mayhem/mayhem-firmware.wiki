@@ -2,7 +2,9 @@
 
 # Important
 
-**This App Does not work**.While it is marked as beta the Receiver has a constant stream of random characters regardless of the frequency or Modem Setting. In the code it referes to the Settings used for LCR. This app need detailled study to determine why the relative simple App that has components in many other Apps does not work.
+**This App Does not work as a general-purpose AFSK decoder.** The app is hardcoded at startup to the modem settings and default frequency of the [LCR/TEDI](LCR) app (467.225 MHz, Bell 202, 7-bit Even parity, LSB first). This means it produces a constant stream of random characters on any other frequency or signal type. For LCR reception use the dedicated [LCR/TEDI](LCR) app instead.
+
+This is an [external app](About-Apps) and must be present on the SD card in the `APPS/` folder.
 
 ## Context
 
@@ -27,7 +29,7 @@ This page allows for the selection of a number of presets for processing AFSK
 4. V23 M1
 5. V23 M2
 
-These can be selected by scrolling the selection wheel to the desired option, and then pressing the SET button. It is also possible to manually set the `Baudrate`, `Mark`, `Space`, `Repeat`, and `Serial Format`. Once the user has the desired settings selected, pressing the `Save` button at the bottom of the screen will bring them back to the [Main Page](#Main-Page).
+These can be selected by scrolling the selection wheel to the desired option, and then pressing the SET button. It is also possible to manually set the `Baudrate`, `Mark`, `Space`, `Repeat`, and `Serial Format`. Once the user has the desired settings selected, pressing the `Save` button at the bottom of the screen will bring them back to the [Main Page](#Main-Page). Note: due to the hardcoded startup configuration, modem settings changed here do not take effect correctly.
 
 
 <sub><a name="1"></a>[1] At least, I think it's UTF-8. The printed characters of UTF-8 line up with the values that the C++ code is reading and declaring as a printed character, but at time of writing I am not familiar enough with C++ to know if it would be UTF-8 or another encoding type that has an overlap with UTF-8 such as windows 1252/latin1/etc. </sub>
