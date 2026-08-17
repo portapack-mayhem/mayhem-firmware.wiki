@@ -70,6 +70,8 @@ Capture files (.C8, .CU8 or .C16) will have a "partner" .TXT file containing met
 
 - **BLETX** — holds packet files for the BLE TX app (.TXT format).
 
+- **BMP** — holds `.BMP` images saved by the NOAA APT app (`noaa_YYYYMMDDHHMMSS.bmp`). This folder is created automatically by the app if it does not exist.
+
 - **CAPTURES** — holds captures from the Capture app.
 
 - **CVSFILES** — holds files for the CVS Spam app.
