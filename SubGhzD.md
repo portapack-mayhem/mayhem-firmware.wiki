@@ -15,15 +15,33 @@ SubGhzD (Sub-GHz Decoder) is a passive receiver app for decoding OOK/AM sub-GHz 
 
 Each decoded packet appears as a row with three columns: **Type** (protocol name), **Bits** (frame bit length), and **Age** (seconds since last received). The list deduplicates by signal content — repeated transmissions from the same remote update the age counter rather than adding new rows.
 
-Selecting a row opens a detail view showing the protocol type, serial number, button code, counter value, and any additional decoded fields for that protocol. For KeeLoq signals a **Save** button appears, which saves the decoded remote data to `KEELOQREMOTES/.KEELOQ` on the SD card for use with the KeeLoq TX app.
+Selecting a row opens a detail view showing the protocol type, serial number, button code, counter value, and any additional decoded fields for that protocol.
+
+For **KeeLoq** and **Superrollo** signals the detail view always shows the Fix code and the Encrypted hop value. The decrypted **Hop** value and the **Save** button are only shown when a matching manufacturer key is found in `KEELOQKEYS/MFCODES`. Without the key, the signal is received and displayed but cannot be decrypted and cannot be saved for retransmission.
+
+When the Save button is available, it saves the decoded remote data to `KEELOQREMOTES/<name>.KEELOQ` on the SD card for use with the [KeeLoq TX](KeeLoq-TX) app.
 
 # Supported Protocols
 
-44 protocols are currently implemented, covering fixed-code and some rolling-code (KeeLoq) systems across the 300–868 MHz ISM bands:
+45 protocols are currently implemented, covering fixed-code and some rolling-code (KeeLoq) systems across the 300–868 MHz ISM bands:
 
-Princeton, Bett, CAME, CAME Atomo, CAME Twee, Chamberlain Code, Clemsa, Doitrand, Dooya, FAAC, Gate TX, Holtek, Holtek HT12X, Holtek HT6P20B, Honeywell, Honeywell WDB, Hörmann, IDO, Intertechno V3, KeeLoq, Kingates Stylo 4K, Linear, Linear Delta 3, Magellan, Marantec, Marantec24, Mastercode, Megacode, Nero Radio, Nero Sketch, Nice FLO, Nice FLO RS, Phoenix V2, Power Smart, Security+ V1, Security+ V2, SMC5326, Somify Keytis, Somify Telis, Star Line, X10, Legrand, Gangqi, Restaurant Pager.
+Princeton, Bett, CAME, CAME Atomo, CAME Twee, Chamberlain Code, Clemsa, Doitrand, Dooya, FAAC, Gate TX, Holtek, Holtek HT12X, Holtek HT6P20B, Honeywell, Honeywell WDB, Hörmann, IDO, Intertechno V3, KeeLoq, Kingates Stylo 4K, Linear, Linear Delta 3, Magellan, Marantec, Marantec24, Mastercode, Megacode, Nero Radio, Nero Sketch, Nice FLO, Nice FLO RS, Phoenix V2, Power Smart, Security+ V1, Security+ V2, SMC5326, Somify Keytis, Somify Telis, Star Line, X10, Legrand, Gangqi, Restaurant Pager, Superrollo (GW60/HCS361).
 
 > Note: Hörmann BiSecure (FM-based) is recognized but not implemented in this app as it requires FM demodulation.
+
+# Superrollo (GW60/HCS361)
+
+Superrollo GW60 remotes use the HCS361 rolling-code chip with a 67-bit OOK frame at Te=450 µs. SubGhzD decodes these signals and displays them as protocol type **Superrollo**.
+
+Full workflow:
+1. Tune to 433.92 MHz and press the Superrollo remote button.
+2. The signal appears in the list as **Superrollo**, 67 bits.
+3. Open the detail view — Fix code and Encrypted hop are always shown.
+4. If a `Superrollo` entry exists in `KEELOQKEYS/MFCODES`, the decrypted Hop value and the **Save** button also appear.
+5. Press Save, enter a filename — the decoded remote is saved to `KEELOQREMOTES/<name>.KEELOQ`.
+6. Open [KeeLoq TX](KeeLoq-TX), load the file, and transmit.
+
+Without a valid manufacturer key in MFCODES, steps 4–6 are not available. See [KeeLoq TX](KeeLoq-TX) for the MFCODES file format.
 
 # Settings Persistence
 
