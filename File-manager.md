@@ -84,9 +84,9 @@ Capture files (.C8, .CU8 or .C16) will have a "partner" .TXT file containing met
 
 - **HOPPER** — holds files for the Hopper app.
 
-- **KEELOQKEYS** — holds key files for the KeeLoq TX app.
+- **KEELOQKEYS** — holds the `MFCODES` key file for the KeeLoq TX and SubGhzD apps. `MFCODES` is a plain text file with one entry per line in the format `mf_name;key_hex;type` (e.g. `Superrollo;XXXXXXXXXXXXXXXX;1`). Without a matching entry, KeeLoq and Superrollo signals cannot be decrypted or retransmitted.
 
-- **KEELOQREMOTES** — holds remote files for the KeeLoq TX app.
+- **KEELOQREMOTES** — holds `.KEELOQ` remote files created by SubGhzD when saving a decoded KeeLoq or Superrollo signal. These files are loaded by the KeeLoq TX app for retransmission.
 
 - **LOGS** — holds logs from various apps like ADSB-RX, ERT, TPMS, POCSAG and Radiosonde.
 
