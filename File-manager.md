@@ -11,6 +11,8 @@ Used to manage files on the SD Card.
 
 A small, blinking arrow on the right indicates that there are more items if you scroll down.
 
+Items with filenames longer than the display width will automatically scroll horizontally when highlighted.
+
 ## Pagination
 
 When there are too many elements, the sorting is disabled (not enough memory to do it) but the pagination is turned on, allowing to view a lot more elements.
@@ -22,7 +24,7 @@ On pagination button lines and in place of the size, there will be a page number
 Selecting certain types of files launches a viewer for the content. Use the right button to enter the toolbar for these file types. Exiting the viewer when launched this way will return back to Fileman.
 
 - **BMP files** will open in the Splash viewer if located in the SPLASH folder (and can be set as the splash screen). BMP files in any other folder open in the BMP File Viewer.
-- **TXT files** will open in Notepad.
+- **TXT files** will open in Notepad. Exception: TXT files in the WATERFALLS folder open the waterfall copy dialog instead.
 - **PPL, C8, CU8 and C16 files** will open in Replay in the correct mode.
 - **PNG files** will open the Screenshot viewer (this can only view screenshots generated on the device). When viewing a screenshot, press any key to return back to Fileman.
 
@@ -74,7 +76,7 @@ Capture files (.C8, .CU8 or .C16) will have a "partner" .TXT file containing met
 
 - **DEBUG** — holds debug dump files created from the Debug Dump app.
 
-- **EPIRB** — holds files for the EPIRB TX app.
+- **EPIRB** — holds files for the EPIRB RX and TX apps. EPIRB RX reads `FREQ.TXT` for the frequency selector. EPIRB TX reads `BEACONS.TXT` for beacon playback in file mode.
 
 - **FIRMWARE** — recommended directory to store alternate Mayhem firmware images.
 
@@ -88,9 +90,9 @@ Capture files (.C8, .CU8 or .C16) will have a "partner" .TXT file containing met
 
 - **KEELOQREMOTES** — holds `.KEELOQ` remote files created by SubGhzD when saving a decoded KeeLoq or Superrollo signal. These files are loaded by the KeeLoq TX app for retransmission.
 
-- **LOGS** — holds logs from various apps like ADSB-RX, ERT, TPMS, POCSAG and Radiosonde.
+- **LOGS** — holds logs from various apps including ADSB RX, ERT, TPMS, POCSAG, Radiosonde, SubGhzD (`SUBGHZDLOG_*.CSV`), and SubCar (`SubCarLOG_*.CSV`).
 
-- **LOOKINGGLASS** — holds preset frequency ranges for the Looking Glass app.
+- **LOOKINGGLASS** — holds preset frequency ranges for the Looking Glass app. All `.TXT` files in this folder are loaded automatically.
 
 - **MACADDRESS** — holds MAC address files.
 
@@ -104,6 +106,8 @@ Capture files (.C8, .CU8 or .C16) will have a "partner" .TXT file containing met
 
 - **SCREENSHOTS** — holds screenshots.
 
+- **SECPLUS** — holds `.SECPLUS` remote files for the Security+ TX app.
+
 - **SETTINGS** — holds saved App Settings (.ini files), PMEM_FILEFLAG and pmem_settings (only if persistent memory is being saved on the SD card), DATE_FILEFLAG (for incrementing pseudo-date only when coin cell battery is dead), and blacklist (list of apps to be disabled).
 
 - **SPECTRUM** — holds files for the Spectrum Painter app.
@@ -115,7 +119,7 @@ Capture files (.C8, .CU8 or .C16) will have a "partner" .TXT file containing met
 
 - **SSTV** — holds images for the SSTV app.
 
-- **SUBGHZ** — holds files for the SubGhzD and SubCar apps.
+- **SUBGHZ** — holds `.sub` signal files for the FlipperTX app.
 
 - **TPMS** — holds log files from the TPMS RX app.
 
