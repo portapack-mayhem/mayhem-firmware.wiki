@@ -1,14 +1,13 @@
-
 ![SCR_0072](https://github.com/portapack-mayhem/mayhem-firmware/assets/129641948/ae2c1434-93a0-4ddc-b45e-a8803f544601)
 
 
-IQ Trim allows you to trim "radio silence" from the beginning and end of a C16 or C8 capture file.
+IQ Trim allows you to trim "radio silence" from the beginning and end of a C16, C8, or CU8 capture file.
 
 ## UI Components
 
 | Field | Description |
 |-------|-------------|
-| **Capture File** | Tap to open a `.C16` or `.C8` file from the `CAPTURES/` folder. |
+| **Capture File** | Tap to open a `.C16`, `.C8`, or `.CU8` file from the `CAPTURES/` folder. |
 | **IQ Display** | Shows the signal power across 240 buckets. The green line marks the Start position, the red line marks the End position. |
 | **Start** | Starting sample of the trim region. Adjustable manually. Step size scales with file length. |
 | **End** | Ending sample of the trim region. Adjustable manually. Step size scales with file length. |
