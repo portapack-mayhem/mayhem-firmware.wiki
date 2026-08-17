@@ -7,6 +7,7 @@ The Utilities category contains tools and helper applications. Apps marked with 
 * [File Manager](https://github.com/portapack-mayhem/mayhem-firmware/wiki/File-manager) — Browse, copy, move, rename and delete files on the SD card.
 * [Flash Utility](https://github.com/portapack-mayhem/mayhem-firmware/wiki/Flash-Utility) — Flash firmware images stored on the SD card.
 * [Freq. Manager](https://github.com/portapack-mayhem/mayhem-firmware/wiki/Freq-manager) — Manage saved frequency lists (freqman files).
+* [Hard Reset](Hard-Reset) ⬡ — Resets settings files, incompatible external apps, or persistent memory back to defaults. Use when apps malfunction after a firmware update.
 * [IQ Trim](https://github.com/portapack-mayhem/mayhem-firmware/wiki/IQ-trim) — Trim silence from the start and end of capture files.
 * [Metronome](https://github.com/portapack-mayhem/mayhem-firmware/wiki/Metronome) ⬡ — Audible metronome with adjustable tempo.
 * [Notepad](https://github.com/portapack-mayhem/mayhem-firmware/wiki/Notepad) — Simple text editor for reading and writing files on the SD card.
