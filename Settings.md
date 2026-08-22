@@ -116,7 +116,6 @@ Note that it takes about a second to save the time when the Save button is press
 
 An IPS Screen checkbox is available — enable this if your PortaPack has an IPS display panel, and reboot to apply.
 
-![SCR_0068](https://github.com/portapack-mayhem/mayhem-firmware/assets/129641948/47d907fa-2bc4-44db-84de-a048e87dc857)
 
 ## Encoder Dial
 Allows the sensitivity of the encoder dial position between Low, Normal, and High (this adjusts the number of steps for a full rotation). The rotation rate multiplier adjusts the number of steps that occur when the dial is rotated faster, for faster scrolling through frequencies, file lists, volume setting, etc. The direction can also be set to Normal or Reverse.
