@@ -111,18 +111,10 @@ If Daylight Savings Time (DST) is enabled, the time is advanced by one hour duri
 Note that it takes about a second to save the time when the Save button is pressed. Daylight Savings Time is supported in firmware version 2.0.0 or higher.
 
 ## Display
-Limits the screen brightness using a software overlay (has a small performance impact when enabled). This is not a real backlight voltage change but adjusts all rendered colors — it is effective for reducing eye strain at night.
 
 <img width="240" height="320" alt="SCR_0009" src="https://github.com/user-attachments/assets/1dd6c00f-941d-43df-8db4-bb4681fc9048" />
 
-Available brightness levels: 12.5%, 25%, 50%.
-
-Brightness may also be adjusted by clicking the brightness icon on the status bar.
-
-An IPS Screen checkbox is also available — enable this if your PortaPack has an IPS display panel, and reboot to apply.
-
-### What if you enabled dark brightness and now in sunlight and can't see the screen?
-The brightness icon is the most top-right button on screen, thus you can: boot, press many times right and up arrow button, then press center button, so you can adjust the brightness even if you can't see the screen.
+An IPS Screen checkbox is available — enable this if your PortaPack has an IPS display panel, and reboot to apply.
 
 ![SCR_0068](https://github.com/portapack-mayhem/mayhem-firmware/assets/129641948/47d907fa-2bc4-44db-84de-a048e87dc857)
 
@@ -234,6 +226,6 @@ The UI interface setting for the following can be Enabled (tick) or Disabled (x)
 * Backlight off after 5, 15, 30 seconds, 1, 3, 5, 10 minutes, or 1 hour; or never (default).
 * Show the clock — selects whether to display the clock on the home screen, and whether to show time only or time and date.
 * Back button in menu — Enables a "Back" button on all menu screens.
-* Show/Hide Status Icons — Select which status bar icons are visible or hidden. Available icons: Camera (screenshot), Sleep, Stealth, Converter, Bias Tee, Clock, Mute, Brightness, SD Card. Speaker is only shown on devices with AK4951 codec; Battery Icon and Battery Text are only shown when a battery management IC is detected.
+* Show/Hide Status Icons — Select which status bar icons are visible or hidden. Available icons: Camera (screenshot), Sleep, Stealth, Converter, Bias Tee, Clock, Mute, SD Card. Speaker is only shown on devices with AK4951 codec; Battery Icon and Battery Text are only shown when a battery management IC is detected.
 
 > Note: The splash screen is configured separately under Settings → Splash settings.
