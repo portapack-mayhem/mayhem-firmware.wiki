@@ -62,17 +62,6 @@ This provides an app for the calibration of the touch screen and alignment by fo
 
 You have to keep pressed for at least a second on each target for the app to guess the touch area correctly and show next target on release.
 
-## Touchscreen Threshold
-
-<img width="240" height="320" alt="SCR_0008" src="https://github.com/user-attachments/assets/e92dd5c5-ba58-4601-91d9-7660afd3f925" />
-
-The touchscreen's resistance detection layer can be eventually wore out (it's inside the soft layer so use screen protector won't slow it down) by using it, or it's originally bad quality, so you maybe need to tune the threshold if you can't touch an area, or some region are kept pressing even if you are not pressing it (which causes the back light keeps on forever because the device think you are keep touching the screen)
-
-In the best case the threshold should be 1, but considering the most case that the layer already kind of damaged, we default it to 32. The threshold value range is 1 to 1023.
-
-If you are having issues listed above, just press Auto detect, and follow the guide, and it will automatically tune to a value that good for your device.
-
-When auto detecting, don't touch the screen, until count down finished. otherwise it will give you a bad value. But don't worry if you mistakenly touched, just need to start over and nothing bad would happen.
 
 ## Config Mode
 In some cases a PortaPack may start up intermittently in Config Menu mode, such as when the power button is pressed twice rapidly, or if a little electrical noise occurs when a USB cable is attached. If this occurs frequently (dark screen and blinking LEDs), the Config Menu code can be disabled using the Settings -> Config Mode app (which sets a flag in persistent memory to disable Config Menu activation).
@@ -111,8 +100,8 @@ If Daylight Savings Time (DST) is enabled, the time is advanced by one hour duri
 Note that it takes about a second to save the time when the Save button is pressed. Daylight Savings Time is supported in firmware version 2.0.0 or higher.
 
 ## Display
+<img width="240" height="320" alt="SCR_0043" src="https://github.com/user-attachments/assets/ae0edabb-c407-4b48-b02e-67661435b665" />
 
-<img width="240" height="320" alt="SCR_0009" src="https://github.com/user-attachments/assets/1dd6c00f-941d-43df-8db4-bb4681fc9048" />
 
 An IPS Screen checkbox is available — enable this if your PortaPack has an IPS display panel, and reboot to apply.
 
@@ -207,6 +196,19 @@ Configures the splash screen shown at power-up.
 
 ![image](https://github.com/user-attachments/assets/cc46c4df-53a7-402e-96c8-7ee3befda184)
 
+
+## Touchscreen Threshold
+
+<img width="240" height="320" alt="SCR_0008" src="https://github.com/user-attachments/assets/e92dd5c5-ba58-4601-91d9-7660afd3f925" />
+
+The touchscreen's resistance detection layer can be eventually wore out (it's inside the soft layer so use screen protector won't slow it down) by using it, or it's originally bad quality, so you maybe need to tune the threshold if you can't touch an area, or some region are kept pressing even if you are not pressing it (which causes the back light keeps on forever because the device think you are keep touching the screen)
+
+In the best case the threshold should be 1, but considering the most case that the layer already kind of damaged, we default it to 32. The threshold value range is 1 to 1023.
+
+If you are having issues listed above, just press Auto detect, and follow the guide, and it will automatically tune to a value that good for your device.
+
+When auto detecting, don't touch the screen, until count down finished. otherwise it will give you a bad value. But don't worry if you mistakenly touched, just need to start over and nothing bad would happen.
+
 ## TX Limit
 Limits the RF transmit gain globally across all applications.
 
@@ -217,7 +219,8 @@ Limits the RF transmit gain globally across all applications.
 * TX Max Gain — sets the maximum allowed TX gain (range: 0–47 dB). The gain is capped at this value across all apps. When the TX gain reaches the configured maximum, the gain field is highlighted in cyan to indicate the limit has been reached.
 
 ## User Interface
-![SCR_0041](https://github.com/portapack-mayhem/mayhem-firmware/assets/129641948/a5565fa3-48ae-4ff2-9452-e4882b86b616)
+
+<img width="240" height="320" alt="SCR_0044" src="https://github.com/user-attachments/assets/90c0ff7c-23bb-45eb-af92-6986987f1009" />
 
 The UI interface setting for the following can be Enabled (tick) or Disabled (x) or selected value for the backlight timeout:
 
