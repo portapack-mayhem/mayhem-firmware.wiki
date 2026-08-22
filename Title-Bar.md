@@ -1,6 +1,7 @@
 # Title Bar
 
-![title-bar](https://github.com/portapack-mayhem/mayhem-firmware/assets/3157857/bb6afed7-7b87-4c68-8516-085f1725ee6a)
+
+<img width="173" height="22" alt="Unbenannt" src="https://github.com/user-attachments/assets/6e89b8e7-e5bb-40e0-8778-cf5b9da5b5de" />
 
 The title bar appears at the top of every screen and contains navigation controls, quick-action buttons, and status indicators. It is 16 pixels tall and is always visible.
 
