@@ -25,7 +25,6 @@ The right side contains a configurable set of icons, added left to right in this
 | **Clock** (int/ext icon) | Current clock reference source (internal or external) | Toggles clock output (CLKOUT) on/off | Green when CLKOUT is enabled |
 | **Mute** (speaker/headphone) | Audio mute on/off | Toggles audio mute | Green when muted |
 | **Speaker** | Speaker output on/off | Toggles speaker output | Green when enabled |
-| **Brightness** (sun) | — | Cycles through brightness levels | Green when fake brightness is active |
 | **Battery icon** | Battery level and charging status | Opens battery details | — |
 | **Battery %** | Numeric battery percentage | Opens battery details | — |
 | **SD card** | SD card present/absent | Opens SD card info screen | Green when card is detected |
