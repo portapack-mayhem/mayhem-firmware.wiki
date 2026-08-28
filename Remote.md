@@ -77,5 +77,5 @@ The order of buttons on screen matches the order of lines in the file, so button
 ## Tips
 
 * Use the [IQ Trim](https://github.com/portapack-mayhem/mayhem-firmware/wiki/IQ-trim) utility to trim silence from captures so they start transmitting instantly.
-* If a `.met` metadata file exists alongside a capture, its frequency and sample rate are used automatically.
+* If a `.txt` metadata file exists alongside a capture, its frequency and sample rate are used automatically.
 * Button positions can be rearranged by editing the `.REM` file directly.
