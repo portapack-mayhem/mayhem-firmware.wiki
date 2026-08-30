@@ -24,7 +24,7 @@ This is an [external app](About-Apps) and must be present on the SD card in the 
 
 The main status and control screen.
 
-* **Frequency display** — Shows the frequency currently being monitored. Turns red while a capture is in progress.
+* **Frequency display** — Shows the frequency currently being monitored in large digits. Turns red while a capture is in progress.
 * **Status** — Shows `IDLE` when stopped, `HUNTING...` (green) while active.
 * **START / STOP** — Begins or halts the hunt. In HOP mode the first frequency in the loaded list is selected automatically on start.
 * **Hits** — Running count of trigger events since the last START.
