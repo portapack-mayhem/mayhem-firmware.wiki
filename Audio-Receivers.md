@@ -4,7 +4,7 @@
 
 The Audio App is the main way that signals can be heard and seen in detail. Three types of decoders are provided for audio modulated signals and a spectrum view of the signals. The user interface has the ability to view and change:
  
-# Controls 
+## Controls 
 
 * **SPEC:** Display a Spectrum of the received signal and allow viewing of 10MHz of RF Spectrum, centered on a configurable frequency, with 5MHz above the frequency and 5MHz below.
 
@@ -77,27 +77,29 @@ Here in that Audio App we can tune , and RECORD the APT signal into file.wav ,ma
 (as example, that weather map, was decoded directly from a weather HF Broadcasting station,  by the other Wefax App)
 ![image](https://github.com/user-attachments/assets/58acad5c-5abe-4b2b-858f-eb8aed06a228)
 
+### **WFM**
 
-    * **WFM:** There are three option filters in that Secondary settings : 
-
-     * (1) 200k ,the original filter for commercial FM stations with soft transition, 
-
-     * (2) 180k with sharp transition, for also commercial FM broadcast station, specially useful to improve demodulated S/N in around 6 to 8 dB‘s in weak signals . 
-
-     * (3) 40k with also sharp transition, for supporting NOAA APT weather satellite reception in 137 MHz . (that filter is too narrow for WFM with 75khz delta deviation and can produce audio distortion in the demodulated sound). The Spectrum view is +/-100k with a marker That may be changed (though seem the incorrect value).
+There are three option filters in that Secondary settings: 
+1. 200k ,the original filter for commercial FM stations with soft transition, 
+2. 180k with sharp transition, for also commercial FM broadcast station, specially useful to improve demodulated S/N in around 6 to 8 dB in weak signals.
+3. 40k with also sharp transition, for supporting NOAA APT weather satellite reception in 137 MHz . (that filter is too narrow for WFM with 75khz delta deviation and can produce audio distortion in the demodulated sound). The Spectrum view is +/-100k with a marker That may be changed (though seem the incorrect value).
  
 > ![image](https://github.com/portapack-mayhem/mayhem-firmware/assets/86470699/88ef7389-d7c0-47a8-84ed-05d836879af5)
 
-    * **SPEC.** The spectrum Secondary Items allows the view of the RF spectrum with different setting for maximum bandwidth shown:
+### **SPEC**
+
+The spectrum Secondary Items allows the view of the RF spectrum with different setting for maximum bandwidth shown:
             
-            20M with markers at +/- 5M
-            10M with markers at +/- 3M
-            5M with markers at +/- 2M
-            2M with markers at +/- 500k
-            1M with markers at +/- 300k
-            500k with markers at +/-200k
+1. 20M with markers at +/- 5M
+2. 10M with markers at +/- 3M
+3. 5M with markers at +/- 2M
+4. 2M with markers at +/- 500k
+5. 1M with markers at +/- 300k
+6. 500k with markers at +/-200k
 
 The next item is the setting of the bin sizes used for the waterfall (0-63) with “0” being the minimum information being the fastest display and “63” the maximum information collected the slowest display. Adjust to give a balance of speed and information seen. 
+
+#### Calibration
 
 And next right to that field ,while you are still in SPEC mode,  you will see the Rx_IQ_CAL field. It actually can improve (8 to 10 dB's from worse CAL point to the best one ) the receiver Image Reject Ratio (IRR) only in the Receiver Applications that are using Zero IF-frequency tuning ,like this SPECTRUM mode.  This calibrated value will be stored in the SD card , /settings/rx_audio.ini .
 
@@ -107,6 +109,8 @@ To calibrate it , you will need to try to find some clean isolated continuous ai
 That below example is calibrating H2+ old r6 version (max2837) that has 31 steps ,(Note , using Hackrf r9 (max2839 ,you will have 64 steps)
 
 ![image](https://github.com/portapack-mayhem/mayhem-firmware/assets/86470699/84dc2b51-e265-40aa-a0b8-fb8d9270e6b3)
+
+### NFM
 
 * **CTCSS:** This Continuous Tone Coded Squelch System is a display at the end of the secondary information line. It is used by many systems and standardised by EIA/TIA, with a description [here.](https://en.wikipedia.org/wiki/Continuous_Tone-Coded_Squelch_System ) In the NFM mode in Audio app, the tone field is increased from 11 to 14 characters.
 Now , the CTCSS tone frequency and CTCSS code numbers are displayed at once (if a matching freq was found in the tone_key table). See the Annex to this document below. It should be noted that most of the time the display is jumping around and only clearly displays the received tone when there is a gap in the voice and the Signal is of good quality. 
