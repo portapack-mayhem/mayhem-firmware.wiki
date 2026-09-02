@@ -58,6 +58,7 @@ The Key Items on the App that can be seen or selected with the cursor and change
     * **Gain:** The RF Amp settings. The Spectrum view is +/-20k.
     * **USB+FM:** It is usually  used to demodulate Wefax (HF Weather fax transmissions) , demodulating the signal in two steps,  first demodulating the tuned  RF signal in USB , extracting audio tones. And then demodulating again those FM modulated subcarrier audio tones,  to extract APT low scan weather fax map signal. (that signal can be recorded into audio.wav file ).
 For a correct demodulation ,currently  we need to tune that published frequency , (in our application , you do not need to apply any usual  - 1.900Khz offset . The -tuning offset ,  is already applied internally). So we have to just tune the  (published) Wefax Station frequency directly . 
+    * **FM-AM:** It was used to demodulate NOAA analog APT  Weather Image satellite in 137 Mhz band, demodulating the signal in two steps,  first demodulating the tuned  RF signal in WFM (38KHZ BW aprox)   , extracting AM carrier modulated with APT (2khz BW aprox)  .  And then demodulating again this AM modulated subcarrier  to extract APT low scan Image weather satellite signal. (that signal can be recorded into audio.wav file ).
 
 * **Record button:** press to record a file, press one more time to stop the record.
 
