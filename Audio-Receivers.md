@@ -51,8 +51,8 @@ The Key Items on the App that can be seen or selected with the cursor and change
 
 * **Secondary Information:** This line provides associated information for the following items these are:
 
-    * **AM:** Bandwidth settings of DSB 9k, DSB 6k, USB+3k, LSB-3k, CW. The Spectrum view is +/-20k.
-    * **NFM:** Bandwidth Settings of 16k,11k,8k5. Note there is no setting for the more common 6k5 used in European Spectrum plans. Next item is SQ: which is shown in the format of 40/99 allow the noise squelch point to be set Between 0-99. Typically, around 40-50 is a good threshold.
+    * **AM:** Bandwidth settings of DSB 9k, DSB 6k, USB+3k, LSB-3k, CW. The Spectrum view can go from  +/-90khz till +-11k25 depending on the selected zoom (x1,x2,x3,x4). It has also applied the Sliding frequency feature .
+    * **NFM:** Bandwidth Settings of 16k,11k,8k5. Note there is no setting for the more common 6k5 used in European Spectrum plans. Next item is SQ: which is shown in the format of 40/99 allow the noise squelch point to be set Between 0-99. Typically, around 40-50 is a good threshold. It has also applied the Sliding frequency feature .
     * **Gain:** The RF Amp settings. The Spectrum view is +/-20k.
     * **USB+FM:** It is usually  used to demodulate Wefax (HF Weather fax transmissions) , demodulating the signal in two steps,  first demodulating the tuned  RF signal in USB , extracting audio tones. And then demodulating again those FM modulated subcarrier audio tones,  to extract APT low scan weather fax map signal. (that signal can be recorded into audio.wav file ).
 For a correct demodulation ,currently  we need to tune that published frequency , (in our application , you do not need to apply any usual  - 1.900Khz offset . The -tuning offset ,  is already applied internally). So we have to just tune the  (published) Wefax Station frequency directly . 
