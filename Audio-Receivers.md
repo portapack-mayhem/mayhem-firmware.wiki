@@ -66,9 +66,16 @@ For a correct demodulation ,currently  we need to tune that published frequency 
 * **Frequency shift** if you get down the Waveform display or just touch the screen, you'll enter in the frequency shift mode. A flashing red dot will indicate the next position. Use rotary encoder or click on the screen, and press enter to set the new frequency.
 
 
-Note : All AM modes (DSB 9K, DSB 6K, USB, LSB, CW) and AMFM mode has the option to expand the waterfall, selecting **ZOOM x1** / **ZOOM x2** / **ZOOM x3** / **ZOOM x4**
+Note : All AM modes (DSB 9K, DSB 6K, USB, LSB, CW) and AMFM mode has the option to expand the waterfall, selecting **ZOOM x1** / **ZOOM x2** / **ZOOM x3** / **ZOOM x4**  , but in addition,  AM modes has also implemented Slider Frequency feature.
 
-![image](https://github.com/user-attachments/assets/e4be5465-8aed-4367-a198-e390f67e9db5)
+AM MODES
+
+<img width="928" height="289" alt="image" src="https://github.com/user-attachments/assets/00711f36-d1a7-41d5-bbd0-4e42a1e0628e" />
+
+AMFM (Wefax)
+
+<img width="855" height="286" alt="image" src="https://github.com/user-attachments/assets/f36cd642-492c-4a2a-923c-730b325c74ee" />
+
 
 Here in that Audio App we can tune , and RECORD the APT signal into file.wav ,mainly for investigation and check signal  levels (signal strenght , saturation , filters check ,  debugging). 
       
