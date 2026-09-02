@@ -19,6 +19,8 @@ We are combining in that demodulation , two consecutive demodulations. First RF 
 Inside audio baseband spectrum , there is a sub-carrier audio tone , modulated in FM with the low scan APT image map signal .
 (Audio Baseband with f_subcarrier fsc (1900Hz)  FSK mod +-400Hz ; Shift  White pixel  +400 Hz = 2.300 Hz , Shift  Black pixel -400 Hz  = 1.500 Hz). For better usability , in both Applications (this Audio App AMFM mode, and Wefax App) we are internally applying a proper tune-offset . Therefore you just need to tune the official published Weather Fax frequency transmitter. (example 3.855 Khz ,7.880 Khz , 8.040 Khz ,...). 
 
+* **FMAM:** Here in that Audio App we can tune , and RECORD the APT signal 137 Mhz , from the discontinued NOAA Analog saltellite weather image service. Fax image Broadcasting Station into audio_format_APT_file.wav ,mainly for investigation , debugging , and check signal  levels (signal strenght , saturation , filters check ,...). But we have also in Mayhem fw ,  another external receiver [NOAA APT App](https://github.com/portapack-mayhem/mayhem-firmware/wiki/NOAA)
+
 Hackrf has poor sensitivity to receive directly those HF Wefax signals, (mainly broadcasted in HF band : 3 Mhz to 16 Mhz)
 Normally we should add to the Hackrf receiver a front up-converter with better HF filtered pre-amplifiers, and a reasonable good enough HF antenna.
 WEFAX's format is a derivative of the [Automatic Picture Transmission (APT)](https://www.sigidwiki.com/wiki/Automatic_Picture_Transmission_(APT)) originally developed for transmission from the polar satellites of the USA.
