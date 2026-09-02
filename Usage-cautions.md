@@ -1,4 +1,4 @@
-⚠️ The LNA of HackRF is sensitive and can get damaged! ⚠️
+⚠️ The LNA/PA of HackRF is sensitive and can get damaged! ⚠️
 
 # Prevention
 ## SMA port
