@@ -21,7 +21,7 @@ Before doing anything, visually check that your PortaPack is:
 - **PCB version 3.6**
 - CPLD package: **QFP100**
 
-**TODO: Insert H2+ / PCB v3.6 / QFP100 identification pictures here.**
+<img width="588" height="356" alt="image" src="https://github.com/user-attachments/assets/84c175f0-b8f0-45f3-9445-beecaf226cc9" />
 
 Then connect the PortaPack to **Mayhem Hub** and open the USB serial console.
 
