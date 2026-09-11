@@ -12,8 +12,12 @@ The problem can be fixed by updating the PortaPack CPLD firmware.
 > Do not use it on other PortaPack revisions unless they have been independently verified as compatible.
 
 ---
+## 1. Firmware prerequisite
 
-## 1. Check that your hardware matches
+Before starting this procedure, make sure your PortaPack is running a **recent Mayhem firmware version** that provides the USB serial console CPLD commands used in this guide.
+
+
+## 2. Check that your hardware matches
 
 Before doing anything, visually check that your PortaPack is:
 
@@ -47,7 +51,7 @@ If any of these conditions do not match, **do not use this procedure**.
 
 ---
 
-## 2. Get the CPLD programming file
+## 3. Get the CPLD programming file
 
 Use the official Mayhem CPLD programming file:
 
@@ -87,7 +91,7 @@ Expected SHA256:
 
 ---
 
-## 3. Upload the PRG file to the SD card
+## 4. Upload the PRG file to the SD card
 
 Using **Mayhem Hub**, upload:
 
@@ -127,7 +131,7 @@ Expected CRC32:
 
 ---
 
-## 4. Important checksum clarification
+## 5. Important checksum clarification
 
 Do not confuse these three different checksum values:
 
@@ -143,7 +147,7 @@ Do not confuse these three different checksum values:
 
 ---
 
-## 5. Program the CPLD
+## 6. Program the CPLD
 
 Run:
 
@@ -166,7 +170,7 @@ New CPLD firmware checksum: 0x20F48814
 
 ---
 
-## 6. Reconnect Mayhem Hub and verify the CPLD
+## 7. Reconnect Mayhem Hub and verify the CPLD
 
 After CPLD programming has completed, **reconnect Mayhem Hub to the device** before issuing further serial commands.
 
@@ -188,7 +192,7 @@ The CPLD update is now complete.
 
 ---
 
-## 7. Test RESET and DFU
+## 8. Test RESET and DFU
 
 ### RESET
 
