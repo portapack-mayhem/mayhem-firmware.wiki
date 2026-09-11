@@ -81,11 +81,13 @@ Linux:
 sha256sum portapack_h4m_cpld.prg
 ```
 
-Windows PowerShell / (or Bash Shell):
+Windows PowerShell:
 
 ```powershell
 Get-FileHash .\portapack_h4m_cpld.prg -Algorithm SHA256
 ```
+Windows Bash Shell:
+
 ```Bash Shell
 sha256sum portapack_h4m_cpld.prg
 ```
