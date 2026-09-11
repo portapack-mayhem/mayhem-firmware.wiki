@@ -13,7 +13,7 @@
   * [DFU overlay](DFU-overlay)
   * [Full reset](Full-reset)
   * [WEB USB Serial](Web-USB-Serial)
-  * [Fixing-RESET-&--DFU-issues-on-old-PortaPack-H2--PCB-v3.6](https://github.com/portapack-mayhem/mayhem-firmware/wiki/Fixing-RESET-&--DFU-issues-on-old-PortaPack-H2--PCB-v3.6)  
+  * [Fixing RESET & DFU issues on old PortaPack H2+ PCB v3.6](Fixing-RESET-&--DFU-issues-on-old-PortaPack-H2--PCB-v3.6) 
 
 # SolveBoard
 
