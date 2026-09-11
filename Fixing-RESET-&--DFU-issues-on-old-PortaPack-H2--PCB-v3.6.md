@@ -278,7 +278,7 @@ After updating both units to CPLD checksum `0x20F48814`:
 
 This CPLD image and programming method were previously created and tested by **Bernd Herzog and JLynx** on an older H2/H2M during development of the CPLD reset fix.
 
-See **Mayhem PR #2401** for the original development/reference.
+See **Mayhem PR #2401** for the original Bernd development/reference.
 
 Bernd has subsequently reconfirmed that his unit still contains CPLD checksum `0x20F48814` and that RESET and DFU work correctly with current Mayhem firmware.
 
