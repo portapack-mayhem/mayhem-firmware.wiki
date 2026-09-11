@@ -61,6 +61,8 @@
     * [SolveBoard](Troubleshooting#solveboard)
     * [How to Format SDCard](How-to-Format-SDCard)
     * [What if I don't like some of the apps](What-if-I-don't-like-some-of-the-apps)
+    * [Fixing RESET & DFU issues on old PortaPack H2+ PCB v3.6](Fixing-RESET-&--DFU-issues-on-old-PortaPack-H2--PCB-v3.6)
+
 ###  <u>[Applications](Applications)</u>
   * 📥 **[Receivers](Receivers)**
       * [2-Tone-RX](2-Tone-RX)
