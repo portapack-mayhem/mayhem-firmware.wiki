@@ -125,7 +125,7 @@ You should see:
 portapack_h4m_cpld.prg
 ```
 
-### Verify the uploaded file
+### Verify the SD uploaded file (that it was correctly uploaded without any corruption)
 
 Use the Mayhem serial command:
 
