@@ -280,7 +280,7 @@ Bernd has subsequently reconfirmed that his unit still contains CPLD checksum `0
 
 Additional technical investigation, oscilloscope measurements and before/after electrical results are documented in **Mayhem issue #3289**.
 
-**TODO: Add links to PR #2401 and issue #3289.**
+https://github.com/portapack-mayhem/mayhem-firmware/issues/3289
 
 ---
 
