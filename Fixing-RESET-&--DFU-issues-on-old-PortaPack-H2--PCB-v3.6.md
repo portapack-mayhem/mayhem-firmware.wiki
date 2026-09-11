@@ -16,6 +16,11 @@ The problem can be fixed by updating the PortaPack CPLD firmware.
 
 Before starting this procedure, make sure your PortaPack is running a **recent Mayhem firmware version** that provides the USB serial console CPLD commands used in this guide.
 
+You can do it , connecting your device to Mayhem Hub through USB  ,https://hackrf.app/
+ just updating your  Mayhem fw with latest available nightly .
+
+<img width="706" height="366" alt="image" src="https://github.com/user-attachments/assets/31d7e8d8-51f2-4f1d-8a86-4a793c0fef86" />
+
 
 ## 2. Check that your hardware matches
 
@@ -34,6 +39,7 @@ Run:
 ```text
 cpld_info portapack
 ```
+<img width="794" height="120" alt="image" src="https://github.com/user-attachments/assets/a211b5d9-f3f6-4123-8529-91184676d2d3" />
 
 The affected units validated with this procedure reported:
 
@@ -93,7 +99,9 @@ Expected SHA256:
 
 ## 4. Upload the PRG file to the SD card
 
-Using **Mayhem Hub**, upload:
+Using **Mayhem Hub**, upload (clicking second icon starting from left) :
+
+<img width="475" height="163" alt="image" src="https://github.com/user-attachments/assets/561c0aa3-203e-4fa7-8d31-be54665b44dd" />
 
 ```text
 portapack_h4m_cpld.prg
