@@ -73,20 +73,20 @@ portapack_h4m_cpld.prg
 
 ### Verify the file on your computer
 
-Before uploading it to the PortaPack SD card, verify its SHA256.
+Before uploading it to the PortaPack SD card, verify its SHA256, (using any of those below three options).
 
-Linux:
+1-) Linux:
 
 ```bash
 sha256sum portapack_h4m_cpld.prg
 ```
 
-Windows PowerShell:
+2-) Windows PowerShell:
 
 ```powershell
 Get-FileHash .\portapack_h4m_cpld.prg -Algorithm SHA256
 ```
-Windows Bash Shell:
+3-) Windows Bash Shell:
 
 ```Bash Shell
 sha256sum portapack_h4m_cpld.prg
