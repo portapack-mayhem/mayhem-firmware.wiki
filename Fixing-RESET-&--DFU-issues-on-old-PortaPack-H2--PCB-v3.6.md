@@ -276,7 +276,7 @@ After updating both units to CPLD checksum `0x20F48814`:
 
 ## Background
 
-This CPLD image and programming method were previously created abd tested by **Bernd Herzog** on an older H2/H2M during development of the CPLD reset fix.
+This CPLD image and programming method were previously created and tested by **Bernd Herzog and JLynx** on an older H2/H2M during development of the CPLD reset fix.
 
 See **Mayhem PR #2401** for the original development/reference.
 
