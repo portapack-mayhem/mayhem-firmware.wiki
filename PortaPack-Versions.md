@@ -43,6 +43,7 @@ The current list is:
 |[H3 mini/ H2 Plus](#h3)|:shit:|3.2"|:question:|:x:|:x:|:heavy_check_mark:|||QFP100||||
 |[H4](#h4)|:+1:|3.2"|:heavy_check_mark:|:heavy_check_mark:|:heavy_check_mark:|||:heavy_check_mark:|QFP100||||
 |[H4M (Mayhem edition)](#new-h4m-mayhem-edition)|:heart::+1:|3.2"|:heavy_check_mark:|:heavy_check_mark:|:heavy_check_mark:|||:heavy_check_mark:|QFP100||||
+|[H4M Pro (Mayhem edition)](#new-h4m-pro-mayhem-edition)|:heart::+1:|3.2"|:heavy_check_mark:|:heavy_check_mark:|:heavy_check_mark:|||:heavy_check_mark:|QFP100||||
 
 
 > [!NOTE]  
@@ -186,7 +187,7 @@ Uses custom close source firmware. **Not compatible with Mayhem. Do not buy or s
 
 This also exists as H2 Plus. Uses custom close source firmware ([Ref.](https://user-images.githubusercontent.com/24917424/198536040-e573b98c-e327-4e69-9448-83cea52b02e3.jpg)). **Not compatible with Mayhem([Ref.](https://user-images.githubusercontent.com/24917424/198536040-e573b98c-e327-4e69-9448-83cea52b02e3.jpg)).
 
-## _(NEW)_ [H4M (Mayhem Edition)](https://share.hackrf.app/3OFS3N)
+## [H4M (Mayhem Edition)](https://share.hackrf.app/3OFS3N)
 
 [<img src="https://github.com/user-attachments/assets/b393c64a-932b-4e33-818b-3927900c2c71" height="300">](https://github.com/user-attachments/assets/857ba4c0-558b-4f21-bce2-144a4c3bf66d)
 [<img src="https://github.com/user-attachments/assets/3ef88b57-28e9-493d-a27f-457746a45e81" height="300">](https://github.com/user-attachments/assets/3ef88b57-28e9-493d-a27f-457746a45e81)
@@ -223,3 +224,30 @@ This also exists as H2 Plus. Uses custom close source firmware ([Ref.](https://u
 **US and EU - AliExpress**
 * [H4M & HackRF With Type C (R10C)](https://opensourcesdrlab.com/products/h4m-receiver-and-spectrum-analyzer)
 * [H4M (with case, speaker and battery)](https://share.hackrf.app/W38X9V)
+
+## _(NEW)_ [H4M Pro (Mayhem Edition)](https://opensourcesdrlab.com/products/hackrf-pro-h4m-pro?VariantsId=10426)
+
+<!-- Temporary: H4M images are used until H4M Pro images are available. -->
+[<img src="https://github.com/user-attachments/assets/e443f471-e569-40c8-996b-34b9d99ea6ae" height="300">](https://github.com/user-attachments/assets/e443f471-e569-40c8-996b-34b9d99ea6ae)
+
+
+### Differences:
+* ✨ Includes all the features and improvements of the H4M Mayhem Edition:
+  * 🔌 GPIO port for add-ons.
+  * 🔋 Advanced battery management.
+  * 🕹️ Single power on/off switch with no phantom battery drain when off.
+  * ⚡ Improved charging speeds.
+  * 🎙️ Built-in microphone with internal/external mic switch.
+  * 🖥️ Matte screen.
+  * 🛠️ Custom Mayhem PCB with contributor names and Mayhem logo.
+* 🔋 Uses a standard, user-replaceable 18650 battery instead of the H4M's 104050 pouch battery.
+* 🔊 Speaker and microSD-card slot have been repositioned for easier access.
+* 📡 Includes the HackRF Pro, which improves on the standard HackRF One with:
+  * 📻 Wider frequency range: 100 kHz–6 GHz.
+  * ⏱️ Built-in 25 MHz, 0.5 ppm TCXO.
+  * 🔌 USB-C connection.
+  * 🛡️ Improved RF shielding and antenna-port surge protection.
+  * ⚙️ LPC4330 MCU, iCE40 UltraPlus FPGA, and 32 Mbit flash memory.
+
+### Where to buy?
+[Directly from OpenSourceSDRLab](https://opensourcesdrlab.com/products/hackrf-pro-h4m-pro?VariantsId=10426)
