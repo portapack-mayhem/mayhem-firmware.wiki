@@ -13,7 +13,7 @@
   * [DFU overlay](DFU-overlay)
   * [Full reset](Full-reset)
   * [WEB USB Serial](Web-USB-Serial)
- * [H2+ RESET and DFU fix](H2-PLUS--RESET-and-DFU-push-buttons-fix)
+  * [H2+ RESET and DFU fix](H2-PLUS--RESET-and-DFU-push-buttons-fix)
 
 # SolveBoard
 
