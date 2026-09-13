@@ -59,7 +59,7 @@ If any of these conditions do not match, **do not use this procedure**.
 
 ## 3. Get the CPLD programming file
 
-Use the official Mayhem CPLD programming file:
+Use the official Mayhem CPLD programming file (in the official remote Mayhem GitHub or in your local fork repo):
 
 ```text
 hardware/portapack_h4m/CPLD/Supra/portapack_h4m_cpld.prg
@@ -127,7 +127,7 @@ portapack_h4m_cpld.prg
 
 ### Verify the SD uploaded file (that it was correctly uploaded without any corruption)
 
-Use the Mayhem serial command:
+Use the Mayhem Hub serial command:
 
 ```text
 crc32 /portapack_h4m_cpld.prg
