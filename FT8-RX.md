@@ -8,8 +8,8 @@ This is an [external app](External-apps-informations) and must be present on the
 
 * **Frequency**: The dial frequency, as WSJT-X shows it. Frequency step is 100 Hz.
 * **RF Amp** (0 or 1): Enables/disables the internal RF amplifier.
-* **LNA gain** (0–40): Low-noise amplifier gain. See [Receive Quality Issues](Help!-Im-not-receiving-anything!---Receive-Quality-Issues#description-of-the-gain-settings).
-* **VGA gain** (0–62): Variable-gain amplifier gain. See [Receive Quality Issues](Help!-Im-not-receiving-anything!---Receive-Quality-Issues#description-of-the-gain-settings).
+* **LNA gain** (0–40): Low-noise amplifier gain. See [Receive Quality Issues](Help!-Im-not-receiving-anything!---Receive-Quality-Issues#gain-settings).
+* **VGA gain** (0–62): Variable-gain amplifier gain. See [Receive Quality Issues](Help!-Im-not-receiving-anything!---Receive-Quality-Issues#gain-settings).
 * **RSSI / Channel**: Two bars. The upper one is the RF level in front of the demodulator. The lower one is the peak level in the channel filter and turns red at -3 dBFS, where the decoder starts losing signals. See [Gain](#gain).
 * **Volume**: Audio output volume. The SSB audio the decoder listens to goes to the speaker or headphone output, so the band can be heard.
 * **Band**: Presets for the standard FT8 dial frequencies, 160 m to 6 m: 1.840, 3.573, 5.357, 7.074, 10.136, 14.074, 18.100, 21.074, 24.915, 28.074 and 50.313 MHz. Tuning by hand to any other frequency shows `---`.
