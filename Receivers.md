@@ -19,6 +19,7 @@ Receiver apps decode, display, or log radio signals. The list below covers all r
 | [Flex Rx](Flex-Rx) | Decodes FLEX paging protocol (1600 / 3200 / 6400 baud) |
 | [Fox Hunt](Fox-Hunt) | Signal direction-finding aid: displays received signal level for manual fox-hunting / RDF |
 | [FPV Detect](FPV-Detect) | Detects FPV drone video transmitters in the 5.8 GHz band |
+| [FT8 RX](FT8-RX) | Decodes FT8 on the HF bands: callsigns, grid locators and reports, with the audio frequency of each decode |
 | [gfxEQ](gfxEQ) | Graphic equaliser-style spectrum display for audio signals |
 | [Level](Level) | Simple RSSI level meter for measuring received signal strength at a given frequency |
 | [Looking Glass](Looking-Glass) | Wideband spectrum sweep: scans up to several hundred MHz and displays a waterfall |
