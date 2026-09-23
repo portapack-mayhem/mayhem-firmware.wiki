@@ -81,6 +81,7 @@
       * [Radio](Radio)
       * [Fox-Hunt](Fox-Hunt)
       * [FPV-Detect](FPV-Detect)
+      * [FT8 RX](FT8-RX)
       * [gfxEQ](gfxEQ)
       * [Level](Level)
       * [Meteor](Meteor)
