@@ -61,6 +61,7 @@
     * [SolveBoard](Troubleshooting#solveboard)
     * [How to Format SDCard](How-to-Format-SDCard)
     * [What if I don't like some of the apps](What-if-I-don't-like-some-of-the-apps)
+    * [USB-C port connection intermittent connection](USB‐C-port-motion-based-connect-disconnect-loop-fix)
  *  * [H2+ RESET and DFU fix](H2-PLUS--RESET-and-DFU-push-buttons-fix)
 
 ###  <u>[Applications](Applications)</u>
