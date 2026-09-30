@@ -2,6 +2,8 @@ TPMS TX transmits simulated Tire Pressure Monitoring System (TPMS) sensor signal
 
 > **Note:** Transmitting fake TPMS signals in the 315 or 433 MHz band may interfere with vehicle dashboard readings. Use only on your own vehicles and equipment in a controlled environment.
 
+This is an [external app](External-apps-informations) (`.ppma` file on the SD card).
+
 # Settings
 
 * **Frequency**: **314.9 MHz**, **315.0 MHz**, or **433.9 MHz**. Default: 314.9 MHz.
