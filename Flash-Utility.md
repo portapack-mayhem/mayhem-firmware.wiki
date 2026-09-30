@@ -45,7 +45,7 @@ Two file types are supported:
 
 ## External apps
 
-The version of any [[External-apps-informations|external apps]] must match the version of the currently running firmware. If only the main firmware `.bin` is updated without also updating the `APPS/` folder, old external apps will not run. Using the `.ppfw.tar` bundle (see above) avoids this problem entirely, as it updates both the firmware and all external apps in a single step.
+The version of any [external apps](External-apps-informations) must match the version of the currently running firmware. If only the main firmware `.bin` is updated without also updating the `APPS/` folder, old external apps will not run. Using the `.ppfw.tar` bundle (see above) avoids this problem entirely, as it updates both the firmware and all external apps in a single step.
 
 ## If things go wrong
 
