@@ -2,6 +2,8 @@
 
 Adult Toys TX transmits Bluetooth Low Energy (BLE) control packets compatible with **Love Spouse** brand Bluetooth-connected devices. The protocol is based on the Lovespouse implementation from the Flipper Zero Momentum project. The app operates on BLE advertising channels in the 2.4 GHz band.
 
+This is an [external app](External-apps-informations) (`.ppma` file on the SD card).
+
 # Settings
 
 * **Frequency**: BLE channel frequency (2.4 GHz band). The app cycles through BLE advertising channels 37, 38, and 39 automatically.
