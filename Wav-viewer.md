@@ -6,7 +6,7 @@
 
 The Wav Viewer app can be used to view and play back 8-bit unsigned or 16-bit signed mono WAV files. Sample WAV files may be found in the `WAV/` folder of the SD card, and WAV files captured using the Audio app will be placed in the `AUDIO/` folder.
 
-This is an [[External-apps-informations|external app]] (`.ppma` file on the SD card).
+This is an [external app](External-apps-informations) (`.ppma` file on the SD card).
 
 ## Creating Compatible WAV Files
 
