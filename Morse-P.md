@@ -2,6 +2,8 @@
 
 Morse Practice is a Morse code keying trainer. It lets you practise sending Morse code by pressing and holding a key button, then decodes what you entered and displays the corresponding character. Audio feedback plays a tone through the speaker while the key is held down.
 
+This is an [external app](External-apps-informations) (`.ppma` file on the SD card).
+
 # Controls
 
 * **KEY button** (centre of screen): Hold to key — release to decode. Works with both the touchscreen and the Select hardware button.
