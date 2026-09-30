@@ -2,6 +2,8 @@ Spectrum Painter transmits an image or text in a way that makes it visible as a 
 
 The app has two tabs: **Image** and **Text**.
 
+This is an [external app](External-apps-informations) (`.ppma` file on the SD card).
+
 # Controls (common to both tabs)
 
 * **Frequency** — Center frequency of the transmission.
