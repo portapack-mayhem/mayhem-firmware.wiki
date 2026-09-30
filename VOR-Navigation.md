@@ -53,6 +53,8 @@ This app allows you to tune to the frequency of a VOR and decode its signal, whi
 
 This app emulates a VOR by transmitting a user-programmable heading signal together with an optional user-programmable Morse identifier.
 
+This is an [external app](External-apps-informations) (`.ppma` file on the SD card).
+
 ### Values
 
 - **Radial** (write): the radial that should be transmitted
