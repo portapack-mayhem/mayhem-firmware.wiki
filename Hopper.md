@@ -3,6 +3,8 @@
 
 Hopper transmits on a user-defined list of frequencies, cycling through all of them using the jammer baseband. All listed channels are active simultaneously within the baseband; the "hop" interval controls how long each transmission burst lasts before moving to the next channel. It is designed for testing multi-channel interference resilience on systems you own.
 
+This is an [external app](External-apps-informations) (`.ppma` file on the SD card).
+
 # SD Card Setup
 
 Frequency lists are stored as `.PHOP` files in the `HOPPER/` directory at the root of the SD card. Each line in the file contains one frequency in Hz. Lines starting with `#` are treated as comments and skipped.
