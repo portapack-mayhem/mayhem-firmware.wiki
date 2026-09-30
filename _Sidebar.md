@@ -214,6 +214,7 @@
       * [Display](Settings#display)
       * [Encoder Dial](Settings#encoder-dial)
       * [Freq. Correct](Settings#freqcorrect)
+      * [Hard Reset](Settings#hard-reset)
       * [Menu Color](Settings#menu-color)
       * [P.Mem Mgmt](Settings#pmemory-mgmt)
       * [Radio](Settings#radio)
@@ -223,7 +224,6 @@
       * [Touchscreen Threshold](Settings#touchscreen-threshold)
       * [TX Limit](Settings#tx-limit)
       * [User Interface](Settings#user-interface)
-      * [Hard Reset](Settings#hard-reset)
   * 💻 **[HackRF Mode](HackRF)**
 ## <u>Misc</u>
   * **[USB Serial Console](usb-serial-console)**
