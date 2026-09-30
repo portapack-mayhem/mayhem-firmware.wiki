@@ -1,6 +1,8 @@
 ![image](https://github.com/user-attachments/assets/dd517b80-eafb-4d04-af7b-9697ed427ae6)
 ![image](https://github.com/user-attachments/assets/903ec1fd-ab4c-46c1-b367-94b1532f2fa9)
 
+This is an [external app](External-apps-informations) (`.ppma` file on the SD card).
+
 # Introduction
 
 - Snake game by RocketGod (@rocketgod-git) https://betaskynet.com
