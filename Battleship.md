@@ -1,5 +1,7 @@
 Battleship is a two-player naval strategy game played over RF between two PortaPack devices. Each player places their ships on a grid, then takes turns calling coordinates to try to sink the opponent's fleet. Move data is transmitted and received wirelessly using the POCSAG2 baseband, making it the only multiplayer game in Mayhem that requires two devices and an RF link.
 
+This is an [external app](External-apps-informations) (`.ppma` file on the SD card).
+
 # Setup
 
 1. Both players select a frequency and gain settings — these must match on both devices.
