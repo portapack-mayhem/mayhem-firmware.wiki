@@ -2,6 +2,8 @@
 
 RTTY TX transmits Radio TeleTYpe (RTTY) signals using Baudot/ITA2 encoding. It generates an FSK signal with configurable baud rate, frequency shift, and tone placement.
 
+This is an [external app](External-apps-informations) (`.ppma` file on the SD card).
+
 # Controls
 
 **Baud** — Transmission speed. Options: 45, **45.45** (default), 50, 75, 100, 110, 150, 200 baud.
