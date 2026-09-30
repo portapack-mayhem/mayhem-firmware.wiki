@@ -1,5 +1,7 @@
 TEDI/LCR TX generates and transmits LCR (Langage de Commande Routier — Road Command Language) frames, a French protocol used to control dynamic road equipment: variable message signs (PMV), tunnel systems, traffic cameras, emergency phones, weather stations, and related infrastructure. It uses AFSK modulation (Bell 202-compatible) over FM.
 
+This is an [external app](External-apps-informations) (`.ppma` file on the SD card).
+
 # Controls
 
 **EC** — Éclairage (lighting) mode. Options: Auto (`A`), Jour/Day (`J`), Nuit/Night (`N`), S? (`S`).
