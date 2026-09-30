@@ -124,6 +124,23 @@ Use the MHz RX and MHz TX field to set the correction in each mode.
 
 Settings are automatically saved in persistent memory.
 
+## Hard Reset
+
+Resets selected parts of the PortaPack back to a clean state. 
+
+This is an [external app](External-apps-informations) (`.ppma` file on the SD card) and appears in the Settings menu.
+
+Three options can be selected independently with checkboxes (all enabled by default); the number next to the first two shows how many items would be affected:
+
+* **Settings file** — deletes the app settings (`.ini`) files from the `SETTINGS/` folder. The count shows how many `.ini` files are currently present.
+* **Bad apps** — deletes incompatible external apps from the `APPS/` folder (apps whose version does not match the running firmware). The count shows how many such apps were found.
+* **P.mem reset** — resets persistent memory to defaults. After this, the app launches the touchscreen calibration screen, since the calibration data is part of persistent memory.
+
+Press **Erase sel.** to carry out the selected actions, or **No** to cancel and leave without changes.
+
+> [!WARNING]
+> This permanently deletes the selected files and settings. Use it when apps misbehave after a firmware update (for example, external apps that no longer match the firmware version).
+
 ## Menu Color
 The Menu Color app can be used to change the background color scheme of the app menu buttons from the default grey to suit your preference.
 
