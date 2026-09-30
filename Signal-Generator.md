@@ -7,6 +7,8 @@ The signal generator found under Utilities can be used to generate a carrier whi
 * square signal
 * noise signal
 
+This is an [external app](External-apps-informations) (`.ppma` file on the SD card).
+
 ## * Sine / Triangle / Sawtooth up / Sawtooth down / Square
 We can select the periodic signal to modulate the carrier , in FM .(and we can adjust below the delta FM deviation) 
 
