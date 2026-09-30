@@ -102,9 +102,9 @@
       * [Tetra RX](Tetra-RX)
       * [Time Sink](Time-Sink)
       * [TPMS RX](TPMS-RX)
+      * [VOR RX](https://github.com/portapack-mayhem/mayhem-firmware/wiki/VOR-Navigation#vor-rx-app)
       * [Weather](Weather)
       * [WeFax](WeatherFax)
-      * [VOR RX](https://github.com/portapack-mayhem/mayhem-firmware/wiki/VOR-Navigation#vor-rx-app)
   * 📤 **[Transmitters](Transmitters)**
       * [2-Tone-TX](2-Tone-TX)
       * [ADS-B(S) TX](ADS-B(S))
