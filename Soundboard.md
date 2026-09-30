@@ -3,6 +3,8 @@
 
 Soundboard transmits `.WAV` files from the SD card as FM audio. Select a file from the list and press START, or enable Random mode to play files in random order.
 
+This is an [external app](External-apps-informations) (`.ppma` file on the SD card).
+
 # File List
 
 WAV files are loaded from the `WAV/` directory on the SD card. Up to 50 files are shown per page; use the `<=` and `=>` buttons to navigate between pages. The current page number and total files on that page are shown above the list.
