@@ -1,5 +1,7 @@
 ![image](https://github.com/user-attachments/assets/d6e775b3-04c7-4651-ae37-73958e7769a5)
 
+This is an [external app](External-apps-informations) (`.ppma` file on the SD card).
+
 # Introduction
 
 That Wefax App, 
