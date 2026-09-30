@@ -2,6 +2,8 @@ Waterfall Designer is a utility for creating and editing custom waterfall colour
 
 > **Note:** Changes made while editing are previewed live but are automatically reverted when you leave the app — unless you explicitly press **Apply**. Only after pressing Apply is the palette permanently set as the active colour scheme.
 
+This is an [external app](External-apps-informations) (`.ppma` file on the SD card).
+
 # Workflow
 
 1. Press **New** to start a fresh profile, or **Open** to load an existing one from `WATERFALLS/`.
