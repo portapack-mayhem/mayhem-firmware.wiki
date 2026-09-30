@@ -3,6 +3,8 @@
 
 Jammer TX transmits interference signals across up to three independently configured frequency ranges simultaneously. Each range is split into 1 MHz segments (hops), and the jammer cycles through them sequentially. All three ranges are active at the same time when enabled.
 
+This is an [external app](External-apps-informations) (`.ppma` file on the SD card).
+
 # Range Tabs (Range 1 / Range 2 / Range 3)
 
 Each tab configures one independent frequency range. The three ranges operate together when transmitting.
