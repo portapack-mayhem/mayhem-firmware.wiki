@@ -2,6 +2,8 @@
 
 Key fob TX transmits fixed-code remote keyless entry (RKE) signals for compatible vehicle remotes. Currently only **Subaru** is supported. The transmitted frame is a fixed OOK-encoded signal — it does not use rolling codes (KeeLoq). It is transmitted 4 times in sequence at 433.920 MHz.
 
+This is an [external app](External-apps-informations) (`.ppma` file on the SD card).
+
 # Settings
 
 * **Make**: Vehicle manufacturer. Currently: **Subaru** only.
