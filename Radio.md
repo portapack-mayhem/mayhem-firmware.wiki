@@ -1,5 +1,7 @@
 ![image](https://github.com/user-attachments/assets/f221dff8-07cf-41ca-be20-0e25b6a16e0f)
 
+This is an [external app](External-apps-informations) (`.ppma` file on the SD card).
+
 # Introduction
 
 The Radio app is a general-purpose audio receiver with 10 quick-access favourite slots. It supports AM, NFM (Narrow FM), WFM (Wide FM), USB and LSB demodulation modes and is primarily intended for listening to broadcast FM, amateur radio, and other audio transmissions. Switching between presets requires only a single button press or touch, making it convenient for scanning across known frequencies.
