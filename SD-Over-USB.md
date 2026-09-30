@@ -8,7 +8,7 @@
 
 The **SD Over USB** app exposes the SD card as a USB Mass Storage device, allowing a connected PC to read and write files directly — without physically removing the card.
 
-This is an [[External-apps-informations|external app]] (`.ppma` file on the SD card).
+This is an [external app](External-apps-informations) (`.ppma` file on the SD card).
 
 > [!NOTE]
 > When SD Over USB is active, normal PortaPack operation is completely suspended. The device runs a dedicated USB Mass Storage firmware — no other apps or functions are available until the PortaPack is restarted.
