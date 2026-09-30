@@ -1,5 +1,7 @@
 Blackjack is the classic casino card game against an automated dealer. The goal is to reach a hand value as close to 21 as possible without exceeding it. Face cards count as 10, Aces as 1 or 11. The dealer draws until reaching at least 17.
 
+This is an [external app](External-apps-informations) (`.ppma` file on the SD card).
+
 # Controls
 
 * **Encoder knob** / **Left / Right buttons**: Navigate between Hit and Stand options.
