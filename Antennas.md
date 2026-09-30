@@ -1,6 +1,6 @@
 The **Antenna Length** calculator computes the optimal antenna length for any given frequency, displayed in both metric and imperial units. It also shows how many elements to extend for each of your saved telescopic antennas.
 
-This is an [[External-apps-informations|external app]] (`.ppma` file on the SD card).
+This is an [external app](External-apps-informations) (`.ppma` file on the SD card).
 
 > [!WARNING]
 > Selecting the right ("tuned" or "matched") antenna for each frequency is of paramount importance — otherwise RX or TX will be less than optimal. Under some circumstances, such as a grossly mismatched antenna during high power TX, you could end up damaging your equipment. This applies to all radio TX equipment.
@@ -54,6 +54,7 @@ TELESCOPIC,118,183,253,326,399,476
 Cheap 11cm,118,183,253,326,399,476
 Comet W100RX,200,300,400,510,615,800,986
 ```
+
 The SD card image ships with a ready-made `ANTENNAS.TXT` that includes several presets such as the **Comet W100RX**.
 
 # References
