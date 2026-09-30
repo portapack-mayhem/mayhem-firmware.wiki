@@ -7,6 +7,8 @@ Each marker on the map shows the filename of the capture above it.
 > [!NOTE]
 > Maximum 30 captures can be viewed at once. Use the `<-` / `->` buttons to page through all geotagged files, or pan/zoom the map to see captures in a different area.
 
+This is an [external app](External-apps-informations) (`.ppma` file on the SD card).
+
 
 ## Requirements
 
