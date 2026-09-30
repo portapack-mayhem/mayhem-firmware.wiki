@@ -33,6 +33,8 @@ Below the calculated length, the app shows how many **elements** to extend on ea
 
 For example: `ANT500: 3 1/4 elements` means extend 3 full sections plus roughly a quarter of the next.
 
+When the target length falls outside an antenna's physical range, the app reports it instead of a section count: **`retracted`** when the required length is shorter than the fully-collapsed antenna (frequency above the antenna's range), and **`fully ext.`** when it is longer than the fully-extended antenna (frequency below the antenna's range).
+
 If no `ANTENNAS.TXT` file is found on the SD card, the app falls back to the built-in **ANT500** antenna only.
 
 ## Adding Your Own Antennas
@@ -50,7 +52,9 @@ ANT700,95,134,175,206,230,245
 ANT500,185,315,450,586,724,862
 TELESCOPIC,118,183,253,326,399,476
 Cheap 11cm,118,183,253,326,399,476
+Comet W100RX,200,300,400,510,615,800,986
 ```
+The SD card image ships with a ready-made `ANTENNAS.TXT` that includes several presets such as the **Comet W100RX**.
 
 # References
 Episode 44: telescopic antenna of the HackRF (The RF Noob)
