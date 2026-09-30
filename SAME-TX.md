@@ -1,5 +1,7 @@
 SAME TX generates and transmits Specific Area Message Encoding (SAME) digital headers — the protocol used by the US Emergency Alert System (EAS) and NOAA Weather Radio. SAME-capable receivers use these headers to selectively activate for alerts targeting their programmed county.
 
+This is an [external app](External-apps-informations) (`.ppma` file on the SD card).
+
 # Controls
 
 | Field | Description | Range / Options | Default |
