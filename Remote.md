@@ -6,6 +6,8 @@ The Remote app lets you create a custom button panel and bind each button to a c
 
 Remote files (`.REM`) are stored in the `REMOTES/` folder on the SD card. New remotes are automatically named `REMOTE_0001.REM`, `REMOTE_0002.REM`, etc.
 
+This is an [external app](External-apps-informations) (`.ppma` file on the SD card).
+
 ## Main UI
 
 * **Title** — The top line shows the remote's name. Select it to rename it (max 30 characters).
