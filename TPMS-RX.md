@@ -15,13 +15,19 @@ Tire Pressure Monitoring System (TPMS) sensors transmit in licence-free ISM band
 
 Each row in the list represents one unique sensor (identified by type + ID). The columns are:
 
-* **Tp**: Sensor type number. Decoded types:
+* **Tp**: Sensor type number (shown as a 2-digit number in the list; the detail view also shows the name). Currently decoded types:
   + `0` = None
   + `1` = FLM_64
   + `2` = FLM_72
   + `3` = FLM_80
   + `4` = Schrader
   + `5` = GMC_96
+  + `9` = Renault
+  + `10` = Hyundai-VDO
+
+  Renault and Hyundai-VDO are decoded from the same FSK 19k2 Schrader baseband path as the FLM types — no extra baseband signal path is needed for them.
+
+  The firmware also contains CRC-verified decoders for further sensor types (Toyota, Ford, Citroen, Nissan, Kia, Abarth124, Jansite, Jansite-Solar, Elantra2012, PMV-107J, Renault-0435R, AVE). These are present in the code but are **not yet wired into the active decode path**, so they do not currently appear in the list — most of them require additional baseband signal paths (other modulations/baud rates) that are not implemented yet.
 * **ID**: The 8-digit hexadecimal sensor ID. Note: some sensors print their ID in decimal on the housing.
 * **Pres**: Tyre pressure in the selected unit (kPa, PSI, or BAR).
 * **Temp**: Temperature in the selected unit (°C or °F). Spurious readings can occur due to receive errors, unsupported sensor models, or failing sensors — compare against the vehicle's dashboard reading where possible.
