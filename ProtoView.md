@@ -3,6 +3,8 @@
 
 ProtoView is a raw signal visualizer that displays received OOK/ASK pulses as a waveform. It does not attempt to decode protocols — it shows the raw on/off timing of any signal, making it useful for inspecting unknown or custom transmissions that other decoders do not recognize.
 
+This is an [external app](External-apps-informations) (`.ppma` file on the SD card).
+
 ## Settings
 
 * **Frequency**: The frequency to monitor. Adjustable via the encoder knob, on-screen numpad, or a saved freqman entry. Frequency step is 100 Hz.
