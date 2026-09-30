@@ -3,6 +3,8 @@
 
 P25 TX generates a continuous P25 Phase 1 trunked control channel (TSCC). It cycles through TSBK (Trunked System Block) packets that identify the network and assign voice channels to talkgroups, allowing P25 radios and decoders to lock onto and follow the simulated system. Frames are transmitted continuously in a loop until stopped.
 
+This is an [external app](External-apps-informations) (`.ppma` file on the SD card).
+
 # Transmission Parameters
 
 | Parameter | Value |
