@@ -3,6 +3,8 @@
 # Update regarding decommissioning of all NOAA POES satellites
 **All three NOAA POES satellites have been decommissioned and are no longer available for receiving.**
 
+This is an [external app](External-apps-informations) (`.ppma` file on the SD card).
+
 ## Decommissioning Timeline
 **NOAA-18:** Decommissioned on June 6, 2025 at 17:40 UTC due to an unrecoverable S-Band transmitter failure.
 
