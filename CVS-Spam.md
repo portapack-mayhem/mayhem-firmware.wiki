@@ -9,6 +9,8 @@ The transmit frequency is fixed at **433.920 MHz** and cannot be changed from th
 
 App credit: RocketGod ([@rocketgod-git](https://github.com/rocketgod-git)). Original capture files: [@jimilinuxguy](https://github.com/jimilinuxguy/customer-assistance-buttons-sdr).
 
+This is an [external app](External-apps-informations) (`.ppma` file on the SD card).
+
 # SD Card Setup
 
 Place `.c16` or `.cu8` IQ capture files in the `CVSFILES/` directory on the SD card. The app lists all files found there. Up to 50 files are shown per page.
