@@ -2,6 +2,8 @@ The Debug menu provides hardware diagnostics, memory inspection tools, and devel
 
 ## Audio Test
 
+This is an [external app](External-apps-informations) (`.ppma` file on the SD card).
+
 > [!NOTE]
 > This is an external app. It requires the `audio_test.ppma` file to be present on the SD card.
 
@@ -22,6 +24,8 @@ Shows real-time input from all hardware controls: directional buttons, encoder d
 
 ## Debug Dump
 
+This is an [external app](External-apps-informations) (`.ppma` file on the SD card).
+
 > [!NOTE]
 > This is an external app. It requires the `debug_pmem.ppma` file to be present on the SD card.
 
@@ -33,12 +37,16 @@ Displays information about a connected PortaPack expansion module (PPMod) commun
 
 ## ExtSensor
 
+This is an [external app](External-apps-informations) (`.ppma` file on the SD card).
+
 > [!NOTE]
 > This is an external app. It requires the `extsensors.ppma` file to be present on the SD card.
 
 Scans for I2C-connected external sensors and displays their readings. Supports environmental sensors that report temperature, humidity, and pressure (e.g. BME280). Found I2C device addresses are listed on startup.
 
 ## Font Viewer
+
+This is an [external app](External-apps-informations) (`.ppma` file on the SD card).
 
 > [!NOTE]
 > This is an external app. It requires the `font_viewer.ppma` file to be present on the SD card.
@@ -109,6 +117,8 @@ Displays information about the inserted SD card and allows it to be tested for r
 ![SCR_0085](https://github.com/portapack-mayhem/mayhem-firmware/assets/129641948/a1276f7b-1e17-4d02-b49d-0ff63b08cf5f)
 
 ## Temperature
+
+This is an [external app](External-apps-informations) (`.ppma` file on the SD card).
 
 > [!NOTE]
 > This is an external app. It requires the `mcu_temperature.ppma` file to be present on the SD card.
