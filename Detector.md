@@ -4,6 +4,8 @@
 
 The Detector app is based on the Level app and allows quick signal detection across preset frequency lists for LoRa, remote controls, and TETRA uplink. It scans through all frequencies in the selected preset automatically, and produces an audible beep whenever a signal exceeds the configured threshold.
 
+This is an [external app](External-apps-informations) (`.ppma` file on the SD card).
+
 # Controls
 
 ## First line — Gain and Volume
