@@ -6,6 +6,8 @@
 
 The Flex RX app receives and decodes FLEX pager messages, displaying the capcode (pager address) and message content on screen.
 
+This is an [external app](External-apps-informations) (`.ppma` file on the SD card).
+
 # Controls
 
 The key items that can be selected with the cursor and changed with the encoder knob are:
