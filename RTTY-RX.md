@@ -2,6 +2,8 @@
 
 Receives and decodes Radio Teletype (RTTY) transmissions using Baudot/ITA2 5-bit encoding over FSK (frequency-shift keying). The decoder produces live text output and supports automatic baud rate detection.
 
+This is an [external app](External-apps-informations) (`.ppma` file on the SD card).
+
 ## Settings
 
 * **Frequency**: The center frequency to receive on. Frequency step is 100 Hz. Adjustable via the encoder knob or on-screen numpad.
