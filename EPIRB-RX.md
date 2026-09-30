@@ -7,6 +7,8 @@ The **EPIRB RX** application receives and decodes **ELT/EPIRB/PLB** [COSPAS/SARS
 <img height="360" alt="image" src="https://github.com/user-attachments/assets/b9e7a682-1fb9-4837-8588-0949720eb493" />&nbsp;&nbsp;&nbsp;&nbsp;[![Demo vidéo](https://img.youtube.com/vi/fgVSkCUypg8/0.jpg)](https://www.youtube.com/watch?v=fgVSkCUypg8)
 -->
 
+This is an [external app](External-apps-informations) (`.ppma` file on the SD card).
+
 ## 🆘 Beacons
 The **EPIRB RX** application decodes 406 MHz distress beacon transmissions from EPIRBs (Emergency Position-Indicating Radio Beacons), PLBs (Personal Locator Beacons), and ELTs (Emergency Locator Transmitters).
 
