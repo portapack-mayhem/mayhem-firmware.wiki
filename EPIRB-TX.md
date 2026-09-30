@@ -3,6 +3,8 @@
 
 <img height="360" alt="image" src="https://github.com/user-attachments/assets/b9e7a682-1fb9-4837-8588-0949720eb493" />&nbsp;&nbsp;&nbsp;&nbsp;[![Demo vidéo](https://img.youtube.com/vi/fgVSkCUypg8/0.jpg)](https://www.youtube.com/watch?v=fgVSkCUypg8)
 
+This is an [external app](External-apps-informations) (`.ppma` file on the SD card).
+
 ## 📡 Beacons
 COSPAS/SARSAT [emergency beacons](https://www.sarsat.noaa.gov/emergency-406-beacons/) are used in boats (**EPIRB**), planes (**ELT**) or by individuals (**PLB**) to facilitate Search And Rescue (**SAR**) missions by helping to locate accident sites.<br>
 This application is intended for testing COSPAS SARSAT [406 decoding devices](https://github.com/fredzo/SarsatJRX) used by **HAM radio Civil Security SAR teams** around the world.
