@@ -1,3 +1,5 @@
+This is an [external app](External-apps-informations) (`.ppma` file on the SD card).
+
 ## WARNING
 
 > **This is a potentially dangerous app. HackRF can generate valid ADS-B messages that, if radiated, can affect how real aircraft and navigation systems perceive each other. It must only be used in a completely closed RF environment with no live transmission into open air.**
