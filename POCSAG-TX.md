@@ -2,6 +2,8 @@
 
 <img width="238" height="324" alt="POCSAG TX app screenshot" src="https://github.com/user-attachments/assets/c4d86a38-dfc8-432e-ac96-eb28fb79dafb" />
 
+This is an [external app](External-apps-informations) (`.ppma` file on the SD card).
+
 ## Introduction
 
 This application allows you to transmit messages using the **POCSAG** protocol with the PortaPack running **Mayhem** firmware. POCSAG (Post Office Code Standardisation Advisory Group) is a one-way paging protocol that uses 2-FSK modulation on narrowband FM channels.
