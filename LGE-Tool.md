@@ -3,6 +3,8 @@ LGE Tool transmits proprietary RF control frames used by certain laser tag syste
 > [!WARNING]
 > This tool is intended for research and testing on equipment you own or operate. Transmitting control commands on third-party systems without authorisation may be illegal in your jurisdiction.
 
+This is an [external app](External-apps-informations) (`.ppma` file on the SD card).
+
 # Radio Parameters
 
 The system uses three fixed channels in the 868 MHz band. The default frequency is **868.067 MHz**.
