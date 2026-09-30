@@ -3,6 +3,8 @@
 
 GPS Sim replays pre-generated GPS baseband signal files (`.C8` format) to simulate GPS satellite signals. It can be used to feed a fixed or moving position to GPS receivers for testing and research.
 
+This is an [external app](External-apps-informations) (`.ppma` file on the SD card).
+
 # SD Card Setup
 
 Place `.C8` data files and their corresponding `.TXT` metadata files in the `GPS/` directory at the root of the SD card. Both files must share the same base name (e.g. `gpssim.C8` and `gpssim.TXT`).
