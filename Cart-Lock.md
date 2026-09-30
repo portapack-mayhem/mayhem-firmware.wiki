@@ -2,6 +2,8 @@
 
 Shopping Cart lock/unlock app by RocketGod ([@rocketgod-git](https://betaskynet.com)).
 
+This is an [external app](External-apps-informations) (`.ppma` file on the SD card).
+
 
 > [!WARNING]
 > This app plays audio at **maximum volume** automatically.
