@@ -3,6 +3,8 @@
 
 <img width="240" height="320" alt="SCR_0000" src="https://github.com/user-attachments/assets/547774aa-d7d5-4579-9a0e-83f3d69d8e11" />
 
+This is an [external app](External-apps-informations) (`.ppma` file on the SD card).
+
 ## Introduction
 
 This application transmits pager messages using the [FLEX](https://en.wikipedia.org/wiki/FLEX_(protocol)) protocol. FLEX is a one-way paging protocol developed by Motorola that supports higher throughput than POCSAG through multi-level modulation and multiple phases.
