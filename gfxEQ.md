@@ -6,6 +6,8 @@ gfxEQ is a Wideband FM (WFM) audio receiver with a full-screen graphic equalizer
 
 The gfxEQ widget is also embedded inside the [Radio](https://github.com/portapack-mayhem/mayhem-firmware/wiki/Radio) app, where it appears when you click the waveform display in WFM mode.
 
+This is an [external app](External-apps-informations) (`.ppma` file on the SD card).
+
 # Controls
 
 * **Frequency button** (leftmost, labelled `<93.10>` by default): click to open the numeric keypad for direct frequency entry. Use the rotary encoder while focused to step in **25 kHz increments** — suitable for tuning FM broadcast channels. The default frequency is **93.1 MHz**.
