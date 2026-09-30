@@ -1,6 +1,6 @@
 The **Metronome** is a utility app that produces audible click tracks at a configurable tempo and rhythm. It is useful for musicians practicing with the PortaPack's speaker or headphone output.
 
-This is an [[External-apps-informations|external app]] (`.ppma` file on the SD card).
+This is an [external app](External-apps-informations) (`.ppma` file on the SD card).
 
 ## Controls
 
