@@ -5,6 +5,8 @@ BLESpam continuously transmits spoofed Bluetooth Low Energy advertisement packet
 
 The protocol implementations are ported from the [Flipper Zero Xtreme-Apps](https://github.com/Flipper-XFW/Xtreme-Apps) BLE spam module.
 
+This is an [external app](External-apps-informations) (`.ppma` file on the SD card).
+
 # Attack Mode
 
 Select the target platform or behaviour from the dropdown:
