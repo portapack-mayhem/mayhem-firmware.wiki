@@ -3,6 +3,8 @@ MDC-1200 TX transmits MDC-1200 signaling packets, used in some two-way radio sys
 > [!WARNING]
 > Transmitting MDC-1200 commands on operational radio systems without authorisation is illegal and may interfere with radio communications. Use only on equipment you own or have explicit permission to test.
 
+This is an [external app](External-apps-informations) (`.ppma` file on the SD card).
+
 # Transmission Parameters
 
 | Parameter | Value |
