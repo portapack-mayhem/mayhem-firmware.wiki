@@ -6,6 +6,8 @@ The receiver demodulates in **AM mode only** and outputs audio through the speak
 
 The app integrates with external GPS and orientation (compass) modules to show your current position and heading on a built-in map, and allows you to drop markers at bearing positions to triangulate the transmitter's location.
 
+This is an [external app](External-apps-informations) (`.ppma` file on the SD card).
+
 # Controls
 
 **Top row:**
