@@ -2,6 +2,8 @@
 
 OOK Brute sequentially transmits all OOK remote control codes within a configurable range for a selected protocol. It is intended for testing the code space of fixed-code OOK remote systems — for example, verifying that your own receiver responds to the correct code, or auditing the security of a system you own.
 
+This is an [external app](External-apps-informations) (`.ppma` file on the SD card).
+
 # Settings
 
 * **Protocol**: The OOK encoding standard to brute-force:
