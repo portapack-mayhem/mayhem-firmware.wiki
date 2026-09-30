@@ -2,6 +2,8 @@
 
 The VOR RX and VOR TX apps were introduced in [#3244](https://github.com/portapack-mayhem/mayhem-firmware/pull/3244). These apps allow decoding and encoding of VOR data.
 
+This is an [external app](External-apps-informations) (`.ppma` file on the SD card).
+
 ## What is VOR
 
 A **very high frequency omnidirectional range** station (VOR) is a type of short-range VHF radio navigation system for aircraft, enabling aircraft with a VOR receiver to determine the azimuth (also called **radial**), referenced to magnetic north, from the aircraft to or from fixed VOR ground radio beacons.
