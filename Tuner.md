@@ -1,6 +1,6 @@
 The **Tuner** is a utility app that plays reference tones through the PortaPack's audio output to help tune musical instruments by ear.
 
-This is an [[External-apps-informations|external app]] (`.ppma` file on the SD card).
+This is an [external app](External-apps-informations) (`.ppma` file on the SD card).
 
 ## Controls
 
