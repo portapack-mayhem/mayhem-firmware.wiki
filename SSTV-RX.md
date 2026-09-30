@@ -2,6 +2,8 @@
 
 Receives and decodes Slow Scan Television (SSTV) transmissions, displaying the incoming image in real time and saving it as a BMP file to the SD card.
 
+This is an [external app](External-apps-informations) (`.ppma` file on the SD card).
+
 # Settings
 
 * **Frequency**: The frequency to receive on. Adjustable via the encoder knob or on-screen numpad.
