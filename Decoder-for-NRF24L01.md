@@ -6,6 +6,8 @@ The NRF receiver app decodes packets from [nRF24L01+](https://www.nordicsemi.com
 
 The app currently supports **250 kbps mode only**. 1 Mbps and 2 Mbps modes are not yet implemented.
 
+This is an [external app](External-apps-informations) (`.ppma` file on the SD card).
+
 # Protocol background
 
 The nRF24L01+ operates in the 2.4 GHz ISM band on 128 channels spaced 1 MHz apart (channel 0 = 2400 MHz, channel 127 = 2527 MHz). Each packet consists of a preamble, a 5-byte address, a 9-bit Packet Control Field (PCF, containing payload length and packet ID), the payload (0–32 bytes), and a 2-byte CRC. The decoder verifies the CRC before displaying a packet — only packets with a valid CRC are shown.
