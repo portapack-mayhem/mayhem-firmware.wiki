@@ -2,6 +2,8 @@
 
 Tire Pressure Monitoring System (TPMS) sensors transmit in licence-free ISM bands — 315 MHz in North America and 433.92 MHz in Europe and most of the rest of the world. This app decodes TPMS transmissions and displays tyre pressure, temperature, sensor ID, and status flags in a live list.
 
+This is an [external app](External-apps-informations) (`.ppma` file on the SD card).
+
 # Settings
 
 * **Frequency**: Three options are available — **314.9 MHz**, **315.0 MHz**, and **433.9 MHz**. Both 314.9 and 315.0 are provided because "315 MHz" sensors may actually transmit at either frequency; the default is 314.9 MHz.
