@@ -1,6 +1,6 @@
 The **Stopwatch** is a utility app for measuring elapsed time with lap support and configurable millisecond precision display.
 
-This is an [[External-apps-informations|external app]] (`.ppma` file on the SD card).
+This is an [external app](External-apps-informations) (`.ppma` file on the SD card).
 
 ## Display
 
