@@ -2,6 +2,8 @@
 
 SubCar is a receiver app for decoding automotive remote keyless entry (RKE) signals from car key fobs. It passively listens on a configurable frequency and attempts to match incoming signals against a library of known manufacturer protocols, displaying decoded results in a scrolling list.
 
+This is an [external app](External-apps-informations) (`.ppma` file on the SD card).
+
 # Settings
 
 * **Frequency**: Default is **433.92 MHz**, the standard European RKE band. Adjustable via the encoder knob or on-screen numpad for other regional bands (e.g., 315 MHz in North America).
