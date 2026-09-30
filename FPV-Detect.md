@@ -7,6 +7,8 @@
 
 Its use is not limited to drone racing — it can be used to locate any analog FPV carrier in the 5.6–5.9 GHz range.
 
+This is an [external app](External-apps-informations) (`.ppma` file on the SD card).
+
 # Controls
 
 **Top row:**
