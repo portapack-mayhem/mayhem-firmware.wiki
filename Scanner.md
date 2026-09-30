@@ -4,6 +4,8 @@ The scanner steps through approximately 20 frequencies per second, pausing 50 ms
 
 When a signal above the squelch threshold is found, the scanner locks onto that frequency for up to 500 ms (10 × 50 ms cycles) to confirm the signal is still present before pausing — this avoids stopping on spurious peaks.
 
+This is an [external app](External-apps-informations) (`.ppma` file on the SD card).
+
 ## Big Numbers Frequency
 
 The large frequency display uses a colour code to indicate scanning state:
