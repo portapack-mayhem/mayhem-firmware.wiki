@@ -2,6 +2,8 @@
 
 FlipperTX transmits signals from Flipper Zero `.sub` capture files directly from the PortaPack. It reads the file's encoded protocol timing data and replays it over the air at the configured frequency using the modulation preset defined in the file itself.
 
+This is an [external app](External-apps-informations) (`.ppma` file on the SD card).
+
 # SD Card Setup
 
 Place `.sub` files in the `SUBGHZ/` directory at the root of the SD card. The Browse button opens a file selector starting in this directory, filtered to `.sub` files.
