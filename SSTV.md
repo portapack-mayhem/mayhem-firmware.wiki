@@ -1,5 +1,7 @@
 SSTV TX transmits Slow Scan Television images from `.BMP` files stored on the SD card. The signal is transmitted as FM audio tones in the standard SSTV frequency range (1,500–2,300 Hz).
 
+This is an [external app](External-apps-informations) (`.ppma` file on the SD card).
+
 # Controls
 
 * **File** — Selects the `.BMP` file to transmit from the `SSTV/` directory on the SD card.
