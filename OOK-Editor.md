@@ -7,6 +7,8 @@ OOK Editor is a free-form On-Off Keying transmitter. Unlike the [OOK TX](OOK) ap
 
 This app is a lightly enhanced version of the ROOK application by @sasaga.
 
+This is an [external app](External-apps-informations) (`.ppma` file on the SD card).
+
 # Controls
 
 * **Frequency / Gain / AMP**: Standard TX controls. Default frequency: **433.920 MHz**.
