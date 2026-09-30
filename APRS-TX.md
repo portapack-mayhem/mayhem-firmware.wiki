@@ -70,6 +70,10 @@ Example: 4071.27N/07400.59W = New York City area
 
 The character between latitude and longitude is the Symbol Table Identifier (/ = primary table, \ = alternate table). The character immediately after the longitude is the Symbol Code. Common symbol codes: - = house, > = car, [ = jogger, / = dot/waypoint. See the [APRS Symbol Tables](http://www.aprs.org/symbols.html) for the full list.
 
+## Altitude
+
+When a real position is present (from a GPS module or the manual position picker), the station's altitude is transmitted as the standard APRS comment extension **`/A=aaaaaa`**, appended after the position. Altitude is entered in **metres** in the position picker and converted to **feet** for the six-digit `/A=` field. An altitude of zero is a valid value and is sent as `/A=000000` rather than being dropped. The last altitude is saved to `tx_aprs.ini`.
+
 ## Frequency
 
 APRS operates on dedicated frequencies per region. Transmitting on the wrong frequency means nobody will receive your packets.
