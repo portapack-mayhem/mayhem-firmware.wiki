@@ -1,6 +1,8 @@
 # Level App
 ![image](https://github.com/portapack-mayhem/mayhem-firmware/assets/3157857/42ff454a-7b7e-451f-9474-58b57b1e1937)
 
+This is an [external app](External-apps-informations) (`.ppma` file on the SD card).
+
 
 # Introduction
 
