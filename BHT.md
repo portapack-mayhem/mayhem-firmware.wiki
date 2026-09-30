@@ -2,6 +2,8 @@ BHT TX transmits remote streetlight management messages using two protocols — 
 
 > **Note:** Transmission on the frequencies used by these systems requires authorisation. Use only in a closed RF environment or with explicit permission from the network operator.
 
+This is an [external app](External-apps-informations) (`.ppma` file on the SD card).
+
 ## Xylos Tab
 
 Xylos encodes commands as a sequence of 20 CCIR tones (100 ms per tone, 400 ms silence). Each field in the address hierarchy narrows which receivers respond.
