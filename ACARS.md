@@ -1,5 +1,7 @@
 ACARS (Aircraft Communications Addressing and Reporting System) is a digital data link protocol used to exchange short messages between aircraft and ground stations over VHF radio. This app decodes ACARS frames and displays the extracted fields in a scrolling console.
 
+This is an [external app](External-apps-informations) (`.ppma` file on the SD card).
+
 # Settings
 
 * **Frequency**: Default **131.825 MHz** (primary ACARS VHF frequency in Europe and globally). Adjustable via encoder knob or tap for keypad. Other common frequencies include 129.125 MHz and 130.025 MHz depending on region and airline.
