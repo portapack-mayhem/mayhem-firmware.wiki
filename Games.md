@@ -9,8 +9,7 @@ Mayhem includes several games and visual demos playable directly on the PortaPac
 | [Digital Rain](Digital-Rain) | Matrix-style falling character screensaver — no interaction, press back to exit |
 | [Dino Game](Dino-Game) | Endless runner — jump and duck to avoid obstacles |
 | [Doom](Doom) | Port of the classic first-person shooter |
-| [Morse Practice](Morse-Practice) | Morse code keying trainer with automatic dit/dah detection and audio feedback |
-| [Morse P](Morse-P) | Morse code practice game |
+| [Morse P](Morse-P) | Morse code keying trainer with automatic dit/dah detection and audio feedback |
 | [Pac‐Man](Pac%E2%80%90Man) | Classic maze arcade game |
 | [Snake](Snake) | Classic snake game |
 | [Space Invaders](Space-Invaders) | Classic fixed-shooter arcade game with Easy/Hard difficulty |
