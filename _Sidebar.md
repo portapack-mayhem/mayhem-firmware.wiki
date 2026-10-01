@@ -49,7 +49,6 @@
     * [Sleep mode](Sleep-mode)
     * [Stealth mode](Stealth-Mode)
     * [SD Card content and modification](SD-Card-Content)
-* **[About APRS](Information-on-APRS)**
 * **[Powering the PortaPack](Powering-the-PortaPack)**
 * **[Troubleshooting](Troubleshooting)**
     * [FAQ](FAQ)
