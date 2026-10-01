@@ -188,10 +188,10 @@
     * [Wav Viewer](Wav-viewer)
     * [Wipe SD card](Wipe-SD-Card)
   * 🎮 **[Games](Games)**
+      * [2048](2048)
       * [Battleship](Battleship)
       * [Blackjack](Blackjack)
       * [Breakout](Breakout)
-      * [2048](2048)
       * [Digital Rain](Digital-Rain)
       * [Dino Game](Dino-Game)
       * [Doom](Doom)
