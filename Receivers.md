@@ -23,6 +23,7 @@ Receiver apps decode, display, or log radio signals. The list below covers all r
 | [gfxEQ](gfxEQ) | Graphic equaliser-style spectrum display for audio signals |
 | [Level](Level) | Simple RSSI level meter for measuring received signal strength at a given frequency |
 | [Looking Glass](Looking-Glass) | Wideband spectrum sweep: scans up to several hundred MHz and displays a waterfall |
+| [Meteor LRPT](Meteor) | Decodes Meteor-M2 series weather satellite LRPT image transmissions near 137 MHz (external app) |
 | [Morse RX](Morse-RX) | Decodes Morse code (CW) to text |
 | [NOAA](NOAA) | Receives NOAA weather satellite APT audio for image reconstruction |
 | [NRF](decoder-for-NRF24L01) | Decodes 2.4 GHz nRF24L01 wireless packets |
@@ -37,8 +38,10 @@ Receiver apps decode, display, or log radio signals. The list below covers all r
 | [SSTV Rx](SSTV-Rx) | Decodes Slow Scan Television (SSTV) image transmissions (Scottie, Martin, SC2 modes) |
 | [SubCar](SubCar) | Decodes sub-GHz car remote keyless entry signals (Suzuki, VW, Subaru, Kia, Ford, Fiat, BMW) |
 | [SubGhzD](SubGhzD) | Decodes sub-GHz OOK/AM remote controls across 45 protocols |
+| [Tetra RX](Tetra-RX) | Decodes TETRA (Terrestrial Trunked Radio) downlink: network parameters, frame structure and call-control events (external app) |
 | [Time Sink](Time-Sink) | Time-domain waveform viewer (oscilloscope): plots the I component of the IQ stream |
 | [TPMS Rx](TPMS-Rx) | Decodes Tire Pressure Monitoring System (TPMS) sensor transmissions at 315 / 433.9 MHz |
+| [VOR RX](VOR-RX) | Decodes VHF Omnidirectional Range (VOR) aviation navigation beacons (108–117.95 MHz) and shows the bearing to/from the station |
 | [Weather](Weather) | Decodes wireless weather station sensors (26 protocols; temperature, humidity) |
 | [WeatherFax (WeFax)](WeatherFax) | Receives HF weather fax (radiofax) image broadcasts |
 
