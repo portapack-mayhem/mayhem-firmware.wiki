@@ -99,6 +99,33 @@ At the bottom, the current size of the `data_t` struct and the stored checksum a
 
 ![SCR_0053](https://github.com/portapack-mayhem/mayhem-firmware/assets/129641948/6bcef480-b536-4971-b89a-acae1a72b93b)
 
+## Pro Debug
+
+> Only shown on HackRF **Pro** hardware (PRALINE build). It does not appear on H1/H2/H4/H4M.
+
+A submenu of low-level diagnostics for the HackRF Pro's radio front-end and clocking. Intended for developers and hardware bring-up, not everyday use.
+
+| Tool | Purpose |
+|---|---|
+| WFM Audio | WFM audio-path debug view |
+| Clocks | Pro clock-domain status |
+| MSynth | Si5351 MultiSynth debug |
+| Radio Diag | Radio diagnostics overview |
+| Radio Debug | Pro radio register/debug |
+| Signal Path | RX/TX signal-path status |
+| System Diag | System diagnostics |
+| PLL A | Si5351 PLL A debug |
+| PLL B | Si5351 PLL B debug |
+| GPIO | GPIO state debug |
+| RFFC Status | RFFC5072 mixer/synth status |
+| RFFC Tuning | RFFC5072 tuning debug |
+| MAX2831 | MAX2831 transceiver registers |
+| Si5351 | Si5351 clock-generator registers |
+| SGPIO Clk | SGPIO clock detector |
+| Baseband | Baseband status |
+| SGPIO Live | Live SGPIO monitor |
+| RX Test | Radio RX test |
+
 ## Reboot
 
 Immediately reboots the device.
