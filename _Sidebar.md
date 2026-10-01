@@ -176,6 +176,7 @@
           * [Memory Dump](Debug#memory-dump)
           * [P.Memory](Debug#pers-memory)
           * [Peripherals](Debug#peripherals)
+          * [Pro Debug](Debug#pro-debug)
           * [Reboot](Debug#reboot)
           * [SD Card](Debug#sd-card)
           * [Temperature](Debug#temperature)
