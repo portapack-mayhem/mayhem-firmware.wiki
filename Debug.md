@@ -2,10 +2,9 @@ The Debug menu provides hardware diagnostics, memory inspection tools, and devel
 
 ## Audio Test
 
-This is an [external app](External-apps-informations) (`.ppma` file on the SD card).
 
 > [!NOTE]
-> This is an external app. It requires the `audio_test.ppma` file to be present on the SD card.
+> This is an [external app](External-apps-informations). It requires the `audio_test.ppma` file to be present on the SD card.
 
 Generates a sine wave tone of a configurable frequency and duration to test the audio output chain. Duration of 0 plays the tone continuously. The sample rate and frequency step can also be adjusted. A speaker toggle controls whether the built-in speaker (if present) is used.
 
@@ -24,10 +23,8 @@ Shows real-time input from all hardware controls: directional buttons, encoder d
 
 ## Debug Dump
 
-This is an [external app](External-apps-informations) (`.ppma` file on the SD card).
-
 > [!NOTE]
-> This is an external app. It requires the `debug_pmem.ppma` file to be present on the SD card.
+> This is an [external app](External-apps-informations). It requires the `debug_pmem.ppma` file to be present on the SD card.
 
 Writes a file containing debug information (persistent memory contents, firmware version, hardware info) to the `DEBUG/` folder on the SD card. Useful for reporting bugs or diagnosing configuration issues.
 
@@ -37,19 +34,15 @@ Displays information about a connected PortaPack expansion module (PPMod) commun
 
 ## ExtSensor
 
-This is an [external app](External-apps-informations) (`.ppma` file on the SD card).
-
 > [!NOTE]
-> This is an external app. It requires the `extsensors.ppma` file to be present on the SD card.
+> This is an [external app](External-apps-informations). It requires the `extsensors.ppma` file to be present on the SD card.
 
 Scans for I2C-connected external sensors and displays their readings. Supports environmental sensors that report temperature, humidity, and pressure (e.g. BME280). Found I2C device addresses are listed on startup.
 
 ## Font Viewer
 
-This is an [external app](External-apps-informations) (`.ppma` file on the SD card).
-
 > [!NOTE]
-> This is an external app. It requires the `font_viewer.ppma` file to be present on the SD card.
+> This is an [external app](External-apps-informations). It requires the `font_viewer.ppma` file to be present on the SD card.
 
 Displays the built-in 5×8 and 8×16 font character sets used by the Mayhem UI.
 
@@ -118,10 +111,8 @@ Displays information about the inserted SD card and allows it to be tested for r
 
 ## Temperature
 
-This is an [external app](External-apps-informations) (`.ppma` file on the SD card).
-
 > [!NOTE]
-> This is an external app. It requires the `mcu_temperature.ppma` file to be present on the SD card.
+> This is an [external app](External-apps-informations). It requires the `mcu_temperature.ppma` file to be present on the SD card.
 
 Displays the current temperature as reported by the on-chip digital temperature sensor of the MAX2837 (R1–R8) or MAX2839 (R9/R10C). Accuracy is approximately ±4.33 °C per step.
 
