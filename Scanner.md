@@ -65,7 +65,7 @@ The `X / Y` field shows the current frequency index and the total number of entr
 
 ## Freqman File Format
 
-See [Freqman Manager](Freqman-manager).
+See [Freqman Manager](Freq-manager).
 
 ## Settings Persistence
 
