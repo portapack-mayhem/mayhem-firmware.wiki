@@ -8,8 +8,8 @@ This is an [external app](External-apps-informations) (`.ppma` file on the SD ca
 
 * **Frequency**: The center frequency to receive on. Frequency step is 100 Hz. Adjustable via the encoder knob or on-screen numpad.
 * **RF Amp** (0 or 1): Enables/disables the internal RF amplifier.
-* **LNA gain** (0–40): Low-noise amplifier gain. See [Receive Quality Issues](Help!-Im-not-receiving-anything!---Receive-Quality-Issues#description-of-the-gain-settings).
-* **VGA gain** (0–62): Variable-gain amplifier gain. See [Receive Quality Issues](Help!-Im-not-receiving-anything!---Receive-Quality-Issues#description-of-the-gain-settings).
+* **LNA gain** (0–40): Low-noise amplifier gain. See [Receive Quality Issues](Help!-Im-not-receiving-anything!---Receive-Quality-Issues#gain-settings).
+* **VGA gain** (0–62): Variable-gain amplifier gain. See [Receive Quality Issues](Help!-Im-not-receiving-anything!---Receive-Quality-Issues#gain-settings).
 * **RSSI**: Signal strength indicator.
 * **Volume**: Audio output volume. The received audio (mark/space tones) is passed to the speaker or headphone output.
 * **Baud**: Sets the expected symbol rate. Options: `Auto`, `45`, `45.45`, `50`, `75`, `100`, `110`, `150`, `200` bps. See [Auto-Baud](#auto-baud) below.
