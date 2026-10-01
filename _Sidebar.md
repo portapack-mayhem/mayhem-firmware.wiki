@@ -40,15 +40,15 @@
     * [Flash Mayhem onto bare HackRF](Flash-Mayhem-onto-bare-HackRF)
     * [Updating the Xilinx CPLD on hackrf board](Updating-the-Xilinx-CPLD-on-hackrf-board)
 * **[User interface](User-interface)**
+    * [Title bar](Title-Bar)
+    * [Main menu](Main-Menu)
+    * [Main Controls](Main-Controls)
+    * [Text Entry](Text-Entry)
+    * [Screenshots](Screenshots)
     * [Create a custom splash screen](Create-a-custom-splash-screen)
-    * [Title bar](title-bar)
     * [Sleep mode](Sleep-mode)
     * [Stealth mode](Stealth-Mode)
-    * [Screenshots](Screenshots)
-    * [Main menu](main-menu)
-    * [Main Controls](Main-Controls)
     * [SD Card content and modification](SD-Card-Content)
-    * [Text Entry](Text-Entry)
 * **[About APRS](Information-on-APRS)**
 * **[Powering the PortaPack](Powering-the-PortaPack)**
 * **[Troubleshooting](Troubleshooting)**
