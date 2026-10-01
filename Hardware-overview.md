@@ -14,7 +14,7 @@
 
 > **Note:** In normal operation, 3.3V, 1.8V, RF lights will be ON. 
 
-10. DFU mode button (check the [firmware update procedure](Update-firmware#dfu) for details)
+10. DFU mode button (check the [firmware update procedure](Update-firmware) for details)
 11. 3.3V rail status led
 12. Reset button
 
