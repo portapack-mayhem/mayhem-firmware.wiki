@@ -23,7 +23,7 @@ Transmitter apps generate and broadcast RF signals. The list below covers all tr
 | [KeeLoq TX](KeeLoq-TX) | Retransmits KeeLoq rolling-code signals loaded from `.keeloq` capture files |
 | [Key fob TX](Key-fob-TX) | Transmits fixed-code remote keyless entry signals (currently Subaru only) |
 | [LGE Tool](LGE-Tool) | Transmits LG Electronics service signals |
-| [MDC TX](MDC-1200-TX) | Transmits MDC-1200 ANI/PTT ID bursts used in analogue radio systems |
+| [MDC 1200 TX](MDC-1200-TX) | Transmits MDC-1200 ANI/PTT ID bursts used in analogue radio systems |
 | [Morse TX](Morse-TX) | Encodes text to Morse code (CW) and transmits it as a keyed carrier |
 | [OOK](OOK) | Transmits raw On-Off Keying (OOK/ASK) patterns for sub-GHz remote control signals |
 | [OOK Brute](OOK-Brute) | Sequentially brute-forces OOK remote control code spaces (CAME, Nice, Holtek, Princeton) |
