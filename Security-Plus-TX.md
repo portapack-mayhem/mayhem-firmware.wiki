@@ -2,7 +2,7 @@
 
 Transmits **Security+ 2.0** rolling-code signals used by Chamberlain, LiftMaster, and Craftsman garage door openers and gate operators.
 
-This is an [external app](About-Apps) and must be present on the SD card in the `APPS/` folder.
+This is an [external app](External-apps-informations) and must be present on the SD card in the `APPS/` folder.
 
 # 🎁 Features
 
