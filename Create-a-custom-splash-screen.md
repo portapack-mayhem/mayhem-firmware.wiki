@@ -27,10 +27,10 @@ You can of course use https://hackrf.app/ to upload them directly to SPLASH dire
 You can use this website, to create your splash from almost any image. [https://ppsplash.creativo.hu/editor.html](https://ppsplash.creativo.hu/editor.html)
 
 ## Tools / How-to
-Use your favorite picture editor to adjust size, or use "convert" from [ImageMagick](imagemagick.org), which is a powerful image manipulation tool. It is open source and available for all common operating systems.  
+Use your favorite picture editor to adjust size, or use "convert" from [ImageMagick](https://imagemagick.org), which is a powerful image manipulation tool. It is open source and available for all common operating systems.  
 
 > [!NOTE]  
-> From version 7 of [ImageMagick](imagemagick.org) you will get a warning when running with `convert` or `magick convert` saying that the command is depricated and you should now use `magick` only.
+> From version 7 of [ImageMagick](https://imagemagick.org) you will get a warning when running with `convert` or `magick convert` saying that the command is depricated and you should now use `magick` only.
 ```
 $ convert source.jpg -resize 240x304 destination.bmp
 ```
