@@ -1,7 +1,7 @@
 # Automatic Packet Reporting System
 
 > [!NOTE]
-> This is an [external app](About-Apps) and must be present on the SD card in the `APPS/` folder.
+> This is an [external app](External-apps-informations) and must be present on the SD card in the `APPS/` folder.
 
 ![image](https://github.com/user-attachments/assets/78607967-ed3b-455d-9c0c-87af5b171dc9)
 
