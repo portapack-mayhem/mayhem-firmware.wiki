@@ -8,7 +8,7 @@ This is an [external app](External-apps-informations) and must be present on the
 
 ## Context
 
-AFSK stands for **A**udio **F**requency-**S**hift **K**eying, and is a protocol for encoding digital information into audio for transmission over radio frequencies. Its use exists within many technologies, including in a few apps in the mayhem-firmware such as [APRS-RX](../APRS-RX).
+AFSK stands for **A**udio **F**requency-**S**hift **K**eying, and is a protocol for encoding digital information into audio for transmission over radio frequencies. Its use exists within many technologies, including in a few apps in the mayhem-firmware such as [APRS-RX](APRS-RX).
 
 This app was (until now) poorly documented and has remained in _beta_ for a significant amount of time, relegating it to an external app to free up space in the core firmware. It is believed by most to not work at all, and some to not work as well as it should.
 
