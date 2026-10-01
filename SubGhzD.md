@@ -6,8 +6,8 @@ SubGhzD (Sub-GHz Decoder) is a passive receiver app for decoding OOK/AM sub-GHz 
 
 * **Frequency**: Default is **433.92 MHz**. Adjustable via the encoder knob or on-screen numpad for other ISM bands (e.g., 315 MHz, 868 MHz).
 * **RF Amp** (0 or 1): Enables/disables the internal RF amplifier. Use with care on strong signals.
-* **LNA gain** (0–40): Low-noise amplifier gain. See [Receive Quality Issues](Help!-Im-not-receiving-anything!---Receive-Quality-Issues#description-of-the-gain-settings).
-* **VGA gain** (0–62): Variable-gain amplifier gain. See [Receive Quality Issues](Help!-Im-not-receiving-anything!---Receive-Quality-Issues#description-of-the-gain-settings).
+* **LNA gain** (0–40): Low-noise amplifier gain. See [Receive Quality Issues](Help!-Im-not-receiving-anything!---Receive-Quality-Issues#gain-settings).
+* **VGA gain** (0–62): Variable-gain amplifier gain. See [Receive Quality Issues](Help!-Im-not-receiving-anything!---Receive-Quality-Issues#gain-settings).
 * **Clear**: Clears the decoded signal list from the screen. Does not affect the log file.
 * **Log**: When checked, decoded packets are written to a timestamped CSV file on the SD card: `LOGS/SUBGHZDLOG_YYYYMMDD_HHMMSS.CSV`. The file header is `; Type; Bits; Data;`.
 
