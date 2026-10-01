@@ -255,7 +255,7 @@
   * [Firmware Architecture](Firmware-Architecture)
   * [Persistent Memory](Persistent-Memory)
   * [ChibiOS Notes](ChibiOS-Notes)
-* **Software Dev Guides**
+* **[Software Dev Guides](Software-Dev-Guides)**
     * [Code contribution rules](Code-contribution-rules)
     * [Create a Simple App](Create-a-simple-app)
     * [Create a Simple External App](Create-a-simple-external-app)
