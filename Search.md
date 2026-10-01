@@ -8,7 +8,7 @@ The Search app continuously sweeps a defined frequency range using FFT spectrum 
 ## Settings
 
 * **Min / Max**: The frequency range to search. Default is 100 MHz to 400 MHz. Settings are saved per app (see [Settings Persistence](#settings-persistence)).
-* **LNA** (0–40): Low-noise amplifier gain. See [Receive Quality Issues](Help!-Im-not-receiving-anything!---Receive-Quality-Issues#description-of-the-gain-settings).
+* **LNA** (0–40): Low-noise amplifier gain. See [Receive Quality Issues](Help!-Im-not-receiving-anything!---Receive-Quality-Issues#gain-settings).
 * **VGA** (0–62): Variable-gain amplifier gain. There is no RF amplifier control in this app; the amp is always off.
 * **Trig** (5–255, step 5, default 80): Power threshold for signal detection. A signal is detected when its FFT bin power exceeds `Mean + Trig`. Set this higher to ignore weaker signals and reduce false triggers; lower to catch weaker signals.
 * **Snap to**: When enabled, the detected frequency is rounded to the nearest step before being displayed and logged. Available snap steps: 25 kHz, 12.5 kHz, 8.33 kHz, 2.5 kHz, 500 Hz. Default is 12.5 kHz (enabled).
