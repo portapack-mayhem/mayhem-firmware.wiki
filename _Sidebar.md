@@ -261,6 +261,7 @@
     * [Create a Simple External App](Create-a-simple-external-app)
     * [External Apps informations](External-apps-informations)
     * [Widgets](Widgets)
+    * [UI positioning with macros](UI-positioning-with-macros)
     * [SD Card](SD-Card-(DEV))
     * [Access Radio Hardware](Access-Radio-Hardware)
     * [Interpret Guru meditation crashes](Interpret-Guru-meditation-crashes)
