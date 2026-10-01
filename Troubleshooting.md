@@ -1,4 +1,5 @@
 # Troubleshooting articles
+  * [FAQ](FAQ)
   * [Won't boot](Won't-boot)
   * [Config Menu](Config-Menu)
   * [Firmware upgrade](Update-firmware-troubleshooting)
