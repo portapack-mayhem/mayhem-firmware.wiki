@@ -1,7 +1,7 @@
 ![Main View of ADS-B](https://i.ibb.co/ZN5vhN1/SCR-0005.png)
 
 > [!NOTE]
-> This is an [external app](About-Apps) and must be present on the SD card in the `APPS/` folder.
+> This is an [external app](External-apps-informations) and must be present on the SD card in the `APPS/` folder.
 
 # Introduction 
 With this app you can receive real-time ADS-B used for air traffic control.
