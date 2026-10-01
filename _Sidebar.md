@@ -40,6 +40,9 @@
 * **[User interface](User-interface)**
     * [Splash screen](Create-a-custom-splash-screen)
     * [Title bar](title-bar)
+    * [Sleep mode](Sleep-mode)
+    * [Stealth mode](Stealth-Mode)
+    * [Screenshots](Screenshots)
     * [Main menu](main-menu)
     * [Main Controls](Main-Controls)
     * [SD Card content and modification](SD-Card-Content)
