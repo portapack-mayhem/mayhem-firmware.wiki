@@ -170,7 +170,7 @@
           * [Debug Dump](Debug#debug-dump)
           * [Ext Module](Debug#ext-module)
           * [ExtSensor](Debug#extsensor)
-          * [Font Viewer](Debug#fonts-viewer)
+          * [Font Viewer](Debug#font-viewer)
           * [M0 Stack Dump](Debug#m0-stack-dump)
           * [Memory Dump](Debug#memory-dump)
           * [P.Memory](Debug#pers-memory)
