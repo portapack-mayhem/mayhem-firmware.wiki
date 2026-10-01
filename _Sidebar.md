@@ -166,6 +166,7 @@
       * [Cart Lock](Cart-Lock)
       * 🐛 **[Debug Menu](Debug)**
           * [Audio Test](Debug#audio-test)
+          * [Battery](Debug#battery)
           * [Buttons Test](Debug#buttons-test)
           * [Debug Dump](Debug#debug-dump)
           * [Ext Module](Debug#ext-module)
@@ -179,7 +180,6 @@
           * [SD Card](Debug#sd-card)
           * [Temperature](Debug#temperature)
           * [Touch Test](Debug#touch-test)
-          * [Battery](Debug#battery)
     * [File manager](File-manager)
     * [Flash Utility](Flash-Utility)
     * [Freq manager](Freq-manager)
