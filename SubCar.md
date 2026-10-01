@@ -8,8 +8,8 @@ This is an [external app](External-apps-informations) (`.ppma` file on the SD ca
 
 * **Frequency**: Default is **433.92 MHz**, the standard European RKE band. Adjustable via the encoder knob or on-screen numpad for other regional bands (e.g., 315 MHz in North America).
 * **RF Amp** (0 or 1): Enables/disables the internal RF amplifier.
-* **LNA gain** (0–40): Low-noise amplifier gain. See [Receive Quality Issues](Help!-Im-not-receiving-anything!---Receive-Quality-Issues#description-of-the-gain-settings).
-* **VGA gain** (0–62): Variable-gain amplifier gain. See [Receive Quality Issues](Help!-Im-not-receiving-anything!---Receive-Quality-Issues#description-of-the-gain-settings).
+* **LNA gain** (0–40): Low-noise amplifier gain. See [Receive Quality Issues](Help!-Im-not-receiving-anything!---Receive-Quality-Issues#gain-settings).
+* **VGA gain** (0–62): Variable-gain amplifier gain. See [Receive Quality Issues](Help!-Im-not-receiving-anything!---Receive-Quality-Issues#gain-settings).
 * **Mode**: Selects the demodulation mode — **AM** (default) or **FM**. Most car key fob protocols operate with AM (OOK) modulation; FM mode may be needed for some regional or newer implementations.
 * **Clear**: Clears the decoded signal list from the display (does not affect the log file).
 * **Log**: When checked, decoded packets are written to a timestamped CSV file on the SD card: `LOGS/SubCarLOG_YYYYMMDD_HHMMSS.CSV`. The file header is `; Type; Bits; Data;`.
