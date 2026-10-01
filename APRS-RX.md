@@ -7,6 +7,8 @@
 
 The APRS RX app receives and displays messages transmitted using the APRS (Automatic Packet Reporting System) protocol. It shows a live list of received stations including callsign, position (if available), hit count, and last received time.
 
+New to APRS? See [About APRS](Information-on-APRS) for the protocol background, worldwide frequencies, and the SSID list.
+
 ## Pre-configured Regions
 
 Select a region to automatically tune to the correct APRS frequency for that area:
