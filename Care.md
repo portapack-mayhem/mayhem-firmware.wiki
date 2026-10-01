@@ -6,8 +6,8 @@
 
 * If transmitting make sure you have an Antenna or RF load conected to the Antenna connection of nominal 50 Ohms and has a VSWR less than 2:1. 
 
-* Do not overtighten RF cables to the HackRF SMA connectors. If you tighten too much, the [SMA connector](SMA-Antenna-connector) can snap off the HackRF board.
+* Do not overtighten RF cables to the HackRF SMA connectors. If you tighten too much, the [SMA connector](SMA-connector-replacement-or-removal) can snap off the HackRF board.
 
-* Disconnect all cables and connectors before storing your PortaPack. Sideways force on plugs can loosen and damage PortaPack and HackRF [connectors](SMA-Antenna-connector).
+* Disconnect all cables and connectors before storing your PortaPack. Sideways force on plugs can loosen and damage PortaPack and HackRF [connectors](SMA-connector-replacement-or-removal).
 
 * Do not change antennas with your HackRF powered up. 
