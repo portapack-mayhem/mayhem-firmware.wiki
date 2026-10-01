@@ -6,7 +6,7 @@ This is an [external app](External-apps-informations) (`.ppma` file on the SD ca
 
 * **Frequency**: Default **131.825 MHz** (primary ACARS VHF frequency in Europe and globally). Adjustable via encoder knob or tap for keypad. Other common frequencies include 129.125 MHz and 130.025 MHz depending on region and airline.
 * **RF Amp** (0 or 1): Enables/disables the internal RF amplifier.
-* **LNA gain** (0–40): Low-noise amplifier gain. See [Receive Quality Issues](Help!-Im-not-receiving-anything!---Receive-Quality-Issues#description-of-the-gain-settings).
+* **LNA gain** (0–40): Low-noise amplifier gain. See [Receive Quality Issues](Help!-Im-not-receiving-anything!---Receive-Quality-Issues#gain-settings).
 * **VGA gain** (0–62): Variable-gain amplifier gain.
 * **LOG**: Checkbox to enable logging to file. When checked, decoded messages are written to `LOGS/ACARS.TXT`. The log file is opened automatically on startup; the checkbox controls whether entries are written.
 
