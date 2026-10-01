@@ -12,8 +12,8 @@ This protocol operates in the VHF/UHF bands using FSK modulation.
 
 * **Frequency**: Sets the frequency to receive pager messages on. Can be adjusted with the encoder knob, on-screen numpad, or loaded from frequencies saved on an SD card. 439.9875 MHz is the most popular worldwide frequency used by amateur radio for POCSAG. Amateur radio POCSAG uses 1200 bps.
 * **RF amplifier** (0 or 1): Enables/disables the internal RF amplifier.
-* **LNA gain** (0, 8, 16, 24, 32, 40): Sets the LNA gain. See [Receive Quality Issues](Help!-Im-not-receiving-anything!---Receive-Quality-Issues#description-of-the-gain-settings) for details.
-* **VGA gain** (0 to 62): Sets the VGA gain. See [Receive Quality Issues](Help!-Im-not-receiving-anything!---Receive-Quality-Issues#description-of-the-gain-settings) for details.
+* **LNA gain** (0, 8, 16, 24, 32, 40): Sets the LNA gain. See [Receive Quality Issues](Help!-Im-not-receiving-anything!---Receive-Quality-Issues#gain-settings) for details.
+* **VGA gain** (0 to 62): Sets the VGA gain. See [Receive Quality Issues](Help!-Im-not-receiving-anything!---Receive-Quality-Issues#gain-settings) for details.
 * **RSSI/Audio**: Top bar indicates signal strength. Bottom bar indicates the audio level. The audio bar can be useful for tuning settings without headphones or a speaker.
 * **Squelch** (0–99): Sets the minimum signal level required to start decoding. 0 disables squelch (all signals decoded regardless of strength). Higher values require a stronger signal — use this to avoid decoding weak or noisy signals that would produce garbled output.
 * **Volume**: Output volume for the received audio.
