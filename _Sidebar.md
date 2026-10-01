@@ -288,6 +288,6 @@
 * **Development States Notes**
     * [Work Needed (Future Enhancement Suggestions)](Work-needed)
     * [External App Roadmap](External-App-Roadmap)
-    * [SD card](SD-card)
+    * SD card
 
 ***
