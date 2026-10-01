@@ -172,7 +172,6 @@
           * [ExtSensor](Debug#extsensor)
           * [Font Viewer](Debug#fonts-viewer)
           * [M0 Stack Dump](Debug#m0-stack-dump)
-          * [Memory Usage](Debug#memory-usage)
           * [Memory Dump](Debug#memory-dump)
           * [P.Memory](Debug#pers-memory)
           * [Peripherals](Debug#peripherals)
