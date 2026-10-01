@@ -175,7 +175,7 @@
           * [M0 Stack Dump](Debug#m0-stack-dump)
           * [Memory Dump](Debug#memory-dump)
           * [Peripherals](Debug#peripherals)
-          * [P.Memory](Debug#pers-memory)
+          * [Persistent.Memory](Debug#pers-memory)
           * [Pro Debug](Debug#pro-debug)
           * [Reboot](Debug#reboot)
           * [SD Card](Debug#sd-card)
