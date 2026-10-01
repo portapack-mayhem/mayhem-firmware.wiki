@@ -52,24 +52,30 @@
 * **[Powering the PortaPack](Powering-the-PortaPack)**
 * **[Troubleshooting](Troubleshooting)**
     * [FAQ](FAQ)
-    * [Won't boot](Won't-boot)
-    * [Config Menu](Config-Menu)
-    * [Firmware upgrade](Update-firmware-troubleshooting)
-    * [Diagnose firmware update in Windows](Diagnose-firmware-update-in-Windows)
-    * [Receive Quality Issues](Help!-Im-not-receiving-anything!---Receive-Quality-Issues)
-    * [No TX/RX](No-TX-or-RX)
-    * [TX Carrier Only](TX-Carrier-Only)
-    * [Dead Coin Cell Battery](Dead-Coin-Cell-Battery)
-    * [Factory Defaults](Factory-Defaults)
-    * [SD card not recognized by PC with the SD-card over USB selected](SD-card-not-recognized-by-PC-with-the-SD-card-over-USB-selected)
-    * [WebUSB serial (Linux) not working](Web-USB-Serial)
-    * [DFU overlay](DFU-overlay)
-    * [Full reset](Full-reset)
     * [SolveBoard](SolveBoard)
-    * [How to Format SDCard](How-to-Format-SDCard)
-    * [What if I don't like some of the apps](What-if-I-don't-like-some-of-the-apps)
-    * [USB-C port connection intermittent connection](USB‐C-port-motion-based-connect-disconnect-loop-fix)
-    * [H2+ RESET and DFU fix](H2-PLUS--RESET-and-DFU-push-buttons-fix)
+    * **🔌 Boot & power**
+      * [Won't boot](Won't-boot)
+      * [Config Menu](Config-Menu)
+      * [Dead Coin Cell Battery](Dead-Coin-Cell-Battery)
+      * [H2+ RESET and DFU fix](H2-PLUS--RESET-and-DFU-push-buttons-fix)
+    * **💾 Firmware & recovery**
+      * [Firmware upgrade](Update-firmware-troubleshooting)
+      * [Diagnose firmware update in Windows](Diagnose-firmware-update-in-Windows)
+      * [DFU overlay](DFU-overlay)
+      * [Factory Defaults](Factory-Defaults)
+      * [Full reset](Full-reset)
+    * **📡 Receive & transmit**
+      * [Receive Quality Issues](Help!-Im-not-receiving-anything!---Receive-Quality-Issues)
+      * [No TX/RX](No-TX-or-RX)
+      * [TX Carrier Only](TX-Carrier-Only)
+    * **💳 SD card**
+      * [How to Format SDCard](How-to-Format-SDCard)
+      * [SD card not recognized by PC](SD-card-not-recognized-by-PC-with-the-SD-card-over-USB-selected)
+    * **🔗 USB connectivity**
+      * [WebUSB serial (Linux)](Web-USB-Serial)
+      * [USB-C port intermittent connection](USB‐C-port-motion-based-connect-disconnect-loop-fix)
+    * **🧩 Apps**
+      * [What if I don't like some of the apps](What-if-I-don't-like-some-of-the-apps)
 
 ###  <u>[Applications](Applications)</u>
   * 📥 **[Receivers](Receivers)**
