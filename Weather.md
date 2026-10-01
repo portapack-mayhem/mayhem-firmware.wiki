@@ -9,7 +9,7 @@ This is an [external app](External-apps-informations) (`.ppma` file on the SD ca
 * **Frequency**: Default 433.920 MHz. Adjustable in 10 kHz steps using the encoder knob, or tap to open the keypad. Common frequencies are listed below.
 * **Temperature unit**: **°C** or **°F**. Applies to both the list view and detail view.
 * **RF Amp** (0 or 1): Enables/disables the internal RF amplifier. Use with caution on strong nearby signals.
-* **LNA gain** (0–40): Low-noise amplifier gain. See [Receive Quality Issues](Help!-Im-not-receiving-anything!---Receive-Quality-Issues#description-of-the-gain-settings).
+* **LNA gain** (0–40): Low-noise amplifier gain. See [Receive Quality Issues](Help!-Im-not-receiving-anything!---Receive-Quality-Issues#gain-settings).
 * **VGA gain** (0–62): Variable-gain amplifier gain.
 * **Volume**: Volume for packet beep tones. Only active when **Beep on packets** is enabled in the global [Settings](Settings#audio).
 * **Clear**: Clears the in-memory sensor list. Does not affect any log file.
