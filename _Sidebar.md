@@ -65,7 +65,7 @@
     * [WebUSB serial (Linux) not working](Web-USB-Serial)
     * [DFU overlay](DFU-overlay)
     * [Full reset](Full-reset)
-    * [SolveBoard](Troubleshooting#solveboard)
+    * [SolveBoard](SolveBoard)
     * [How to Format SDCard](How-to-Format-SDCard)
     * [What if I don't like some of the apps](What-if-I-don't-like-some-of-the-apps)
     * [USB-C port connection intermittent connection](USB‐C-port-motion-based-connect-disconnect-loop-fix)
