@@ -2,7 +2,7 @@
 
 **Signal Hunter** is an external app that automatically detects RF energy above a configurable threshold and captures the signal to the SD card as a `.C16` file. It supports monitoring a single fixed frequency or hopping through a list of frequencies loaded from a freqman file.
 
-This is an [external app](About-Apps) and must be present on the SD card in the `APPS/` folder.
+This is an [external app](External-apps-informations) and must be present on the SD card in the `APPS/` folder.
 
 # Features
 
