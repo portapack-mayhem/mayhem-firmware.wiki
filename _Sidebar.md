@@ -179,6 +179,7 @@
           * [SD Card](Debug#sd-card)
           * [Temperature](Debug#temperature)
           * [Touch Test](Debug#touch-test)
+          * [Battery](Debug#battery)
     * [File manager](File-manager)
     * [Flash Utility](Flash-Utility)
     * [Freq manager](Freq-manager)
