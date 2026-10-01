@@ -10,7 +10,7 @@
 * **[PortaPack Versions (which one to buy)](PortaPack-Versions)**
 * **[Features](Features)**
 * **HackRF Versions**
-    * [Original GSG HackRF One](GSG-hackrf)
+    * [Original GSG HackRF One](Original-GSG-HackRF-One)
     * [Clifford's-version](Clifford's-version)
     * [HackRF Pro](HackRF-Pro)
 * **[Description of the hardware](Hardware-overview)**
