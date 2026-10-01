@@ -17,7 +17,7 @@
 # Antenna and frequency
 
 * **Meteor M2-3 / M2-4** LRPT is commonly received near **137.9 MHz** (primary). A **backup** downlink near **137.1 MHz** may appear on some passes; check current satellite information for your pass.
-* The repository includes a Freqman preset file you can copy to the SD card: `sdcard/FREQMAN/METEOR_LRPT.TXT`. See [Freqman manager](Freqman-manager) and [SD Card Content](SD-Card-Content).
+* The repository includes a Freqman preset file you can copy to the SD card: `sdcard/FREQMAN/METEOR_LRPT.TXT`. See [Freqman manager](Freq-manager) and [SD Card Content](SD-Card-Content).
 * **these might help 👇🏻**
 
 <img width="1707" height="459" alt="antennas" src="https://github.com/user-attachments/assets/29289c6c-a9f3-47b2-8d7e-e12ac5a4c5b7" />
@@ -88,7 +88,7 @@ Progressive JPEG is **not** supported (decoder limitation).
 
 * [Capture](Capture) — IQ recording, bandwidth, **REC** colour warnings, `.C16` / `.C8` context  
 * [C16 format](C16-format) — complex sample file layout when you also archive IQ  
-* [Freqman manager](Freqman-manager) — loading `METEOR_LRPT.TXT`  
+* [Freqman manager](Freq-manager) — loading `METEOR_LRPT.TXT` 
 * [Receive Quality Issues](Help!-Im-not-receiving-anything!---Receive-Quality-Issues) — gain and overload  
 * [SD Card Content](SD-Card-Content) — folder layout on SD  
 * [External apps informations](External-apps-informations) — how external apps load baseband images  
