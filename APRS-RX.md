@@ -7,8 +7,6 @@
 
 The APRS RX app receives and displays messages transmitted using the APRS (Automatic Packet Reporting System) protocol. It shows a live list of received stations including callsign, position (if available), hit count, and last received time.
 
-New to APRS? See [About APRS](Information-on-APRS) for the protocol background, worldwide frequencies, and the SSID list.
-
 ## Pre-configured Regions
 
 Select a region to automatically tune to the correct APRS frequency for that area:
@@ -27,6 +25,8 @@ Select a region to automatically tune to the correct APRS frequency for that are
 | ISS | 145.825 MHz | International Space Station |
 
 When a region is selected, the frequency field updates automatically. If you change the frequency manually afterwards, the region selector switches to **MAN**.
+
+Frequencies not in the preset list can be tuned manually (MAN), for example **432.500 MHz** (Europe, UHF).
 
 ## Controls
 
@@ -93,6 +93,30 @@ Each line contains the raw decoded APRS stream data. Logging is active as long a
      - `0` = 8.5 kHz (default)
      - `1` = 11 kHz
      - `2` = 16 kHz
+
+## Protocol
+
+APRS is transported over **AX.25** using a **Bell 202** modem at **1200 bit/s** (AFSK): a **1200 Hz** tone for *mark* (binary 1) and **2200 Hz** for *space* (binary 0).
+
+## SSID (Secondary Station ID)
+
+The SSID is a numeric suffix added to a callsign to tell apart multiple stations under one call. APRS allows 16 SSIDs (0–15); the commonly recommended meanings:
+
+| SSID | Typical use |
+|------|-------------|
+| 0 | Primary station, usually fixed and message-capable |
+| 1–4 | Generic additional station (digi, mobile, wx, etc.) |
+| 5 | Other networks (D-STAR, smartphones, etc.) |
+| 6 | Special activity, satellite ops, etc. |
+| 7 | Handheld transceivers / human-portable |
+| 8 | Boats, sailboats, RVs, or second main mobile |
+| 9 | Mobiles or trackers |
+| 10 | Internet, iGates, Echolink, Winlink, AVRS, APRN, etc. |
+| 11 | Balloons, aircraft, spacecraft, etc. |
+| 12 | APRStt, DTMF, RFID devices, one-way trackers, etc. |
+| 13 | Weather stations |
+| 14 | Truckers / full-time drivers |
+| 15 | Generic additional station (digi, mobile, wx, etc.) |
 
 ## Further Reading
 
