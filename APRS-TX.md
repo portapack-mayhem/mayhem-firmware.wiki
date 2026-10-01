@@ -4,8 +4,6 @@ The App is marked as Beta, but it does send decodable messages in AFSK in the co
 > [!NOTE]
 > This is an [external app](External-apps-informations) and must be present on the SD card in the `APPS/` folder.
 
-New to APRS? See [About APRS](Information-on-APRS) for the protocol background, worldwide frequencies, and the SSID list.
-
 ## Fields
 
 **Source:**
@@ -88,6 +86,7 @@ APRS operates on dedicated frequencies per region. Transmitting on the wrong fre
 | 144.640 MHz | Japan, Eastern Asia |
 | 145.175 MHz | Australia |
 | 145.825 MHz | ISS (International Space Station) — worldwide, only when ISS is in range (~10 min passes) |
+| 432.500 MHz | Europe (UHF) |
 
 The default frequency in the app is 144.390 MHz. Change it using the on-screen keypad at the bottom of the screen.
 
@@ -162,6 +161,30 @@ APRS operates on amateur radio frequencies. Transmitting on these frequencies re
 **The Source callsign must be your own licensed callsign.** Using a fictional, unassigned, or third-party callsign is illegal in all jurisdictions and may result in fines, license revocation, or criminal prosecution depending on local law.
 
 **The HackRF One is a test and development device, not a certified amateur radio transceiver.** In the USA (FCC Part 97), no equipment certification is required for amateur radio — the licensed operator bears full responsibility for the quality and legality of the transmission. In most European countries, the transmitting equipment must additionally meet national technical requirements (spurious emissions, bandwidth). Ensure your transmission complies with the regulations of your country before transmitting on any amateur frequency.
+
+## Protocol
+
+APRS is transported over **AX.25** using a **Bell 202** modem at **1200 bit/s** (AFSK): a **1200 Hz** tone for *mark* (binary 1) and **2200 Hz** for *space* (binary 0).
+
+## SSID (Secondary Station ID)
+
+The SSID is a numeric suffix added to a callsign to tell apart multiple stations under one call. APRS allows 16 SSIDs (0–15); the commonly recommended meanings:
+
+| SSID | Typical use |
+|------|-------------|
+| 0 | Primary station, usually fixed and message-capable |
+| 1–4 | Generic additional station (digi, mobile, wx, etc.) |
+| 5 | Other networks (D-STAR, smartphones, etc.) |
+| 6 | Special activity, satellite ops, etc. |
+| 7 | Handheld transceivers / human-portable |
+| 8 | Boats, sailboats, RVs, or second main mobile |
+| 9 | Mobiles or trackers |
+| 10 | Internet, iGates, Echolink, Winlink, AVRS, APRN, etc. |
+| 11 | Balloons, aircraft, spacecraft, etc. |
+| 12 | APRStt, DTMF, RFID devices, one-way trackers, etc. |
+| 13 | Weather stations |
+| 14 | Truckers / full-time drivers |
+| 15 | Generic additional station (digi, mobile, wx, etc.) |
 
 ## Further reading
 
