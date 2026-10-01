@@ -40,7 +40,7 @@
     * [Flash Mayhem onto bare HackRF](Flash-Mayhem-onto-bare-HackRF)
     * [Updating the Xilinx CPLD on hackrf board](Updating-the-Xilinx-CPLD-on-hackrf-board)
 * **[User interface](User-interface)**
-    * [Splash screen](Create-a-custom-splash-screen)
+    * [Create a custom splash screen](Create-a-custom-splash-screen)
     * [Title bar](title-bar)
     * [Sleep mode](Sleep-mode)
     * [Stealth mode](Stealth-Mode)
