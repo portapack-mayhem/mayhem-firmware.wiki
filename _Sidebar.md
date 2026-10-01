@@ -16,6 +16,7 @@
 * **[Description of the hardware](Hardware-overview)**
     * Enclosure/cases
        * [3d printed enclosure](3d-printed-enclosure)
+* **[Care of PortaPack/HackRF](Care)**
 * **Repairs**
     * [Replace AMP](Preamplifier-IC-replacement)
     * [SMD buttons and caps](Push-buttons-and-button-caps)
