@@ -2,7 +2,7 @@
 The App is marked as Beta, but it does send decodable messages in AFSK in the correct AX.25 format.
 
 > [!NOTE]
-> This is an [external app](About-Apps) and must be present on the SD card in the `APPS/` folder.
+> This is an [external app](External-apps-informations) and must be present on the SD card in the `APPS/` folder.
 
 New to APRS? See [About APRS](Information-on-APRS) for the protocol background, worldwide frequencies, and the SSID list.
 
