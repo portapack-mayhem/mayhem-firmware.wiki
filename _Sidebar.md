@@ -16,6 +16,7 @@
 * **[Description of the hardware](Hardware-overview)**
     * Enclosure/cases
        * [3d printed enclosure](3d-printed-enclosure)
+       * [H2 enclosure design](H2-Enclosure)
 * **[Care of PortaPack/HackRF](Care)**
 * **Repairs**
     * [Replace AMP](Preamplifier-IC-replacement)
@@ -62,6 +63,7 @@
     * [Dead Coin Cell Battery](Dead-Coin-Cell-Battery)
     * [Factory Defaults](Factory-Defaults)
     * [SD card not recognized by PC with the SD-card over USB selected](SD-card-not-recognized-by-PC-with-the-SD-card-over-USB-selected)
+    * [WebUSB serial (Linux) not working](Web-USB-Serial)
     * [DFU overlay](DFU-overlay)
     * [Full reset](Full-reset)
     * [SolveBoard](Troubleshooting#solveboard)
@@ -238,6 +240,7 @@
   * **[Compilation of the firmware](Compile-firmware)**
        * [Compile on WSL with ninja](Compile-on-WSL-with-ninja)
        * [How to compile on Windows faster with WSL 2](How-to-compile-faster-with-WSL-2)
+       * [Compile on macOS (Docker)](Using-MAC-OS)
        * [Using Docker and Kitematic](Compile-firmware#using-docker-hub-and-kitematic)
        * [Docker command-line reference](Compile-firmware#docker---command-line-reference)
        * [Using Buddyworks and other CI platforms](Compile-firmware#using-buddyworks-and-other-ci-platforms)
@@ -245,6 +248,7 @@
        * [Using ARM on Debian host](Compile-firmware#using-arm-on-debian)
        * [All in one script for ARM on Debian host](Compile-firmware#all-in-one-script-for-arm-on-debian-host)
        * [Compile on Arch based distro (exclude Asahi), or other weird distros](Compile-on-Arch-based-distro-(exclude-Asahi))
+       * [General compiling guide (Linux, for experts)](General-Compiling-Guide-(Linux))
        * [Dev build versions](Dev-build-versions)
        * [Notes About ccache](Notes-About-ccache)
   * **[Create a custom map](Create-a-Custom-Map-with-Offline-Map-Maker)**
