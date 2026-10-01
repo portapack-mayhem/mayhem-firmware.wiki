@@ -16,6 +16,7 @@ Transmitter apps generate and broadcast RF signals. The list below covers all tr
 | [Burger Pager](Burger-Pager) | Transmits signals for restaurant guest pager systems |
 | [CVS Spam](CVS-Spam) | Transmits CVS pharmacy pager / call system signals |
 | [EPIRB TX](EPIRB-TX) | Transmits 406 MHz EPIRB distress beacon test signals |
+| [Flex TX](FLEX-TX) | Transmits FLEX paging protocol messages (1600 / 3200 / 6400 baud) |
 | [FlipperTX](FlipperTX) | Transmits sub-GHz signals from Flipper Zero `.sub` capture files |
 | [GPS Sim](GPS-Sim) | Transmits a simulated GPS L1 C/A signal to spoof GPS receiver position |
 | [Hopper](Hopper) | Frequency hopper: transmits a carrier that sweeps across a configurable frequency list |
@@ -34,12 +35,14 @@ Transmitter apps generate and broadcast RF signals. The list below covers all tr
 | [RTTY TX](RTTY-TX) | Transmits RTTY (Baudot/ITA2) text at standard baud rates |
 | [SAME TX](SAME-TX) | Transmits Specific Area Message Encoding (SAME/EAS) emergency alert headers |
 | [Security+ TX](Security-Plus-TX) | Transmits Security+ 2.0 rolling-code signals for Chamberlain, LiftMaster, and Craftsman garage door openers at 315 MHz |
+| [Signal gen](Signal-Generator) | Generates a carrier with optional FM modulation (CW, tones, sweep, noise); also available under Utilities |
 | [Soundboard](Soundboard) | Transmits FM-modulated audio from `.WAV` files stored on the SD card |
 | [Spectrum Painter](Spectrum-Painter) | Transmits a signal whose spectrogram draws an image visible on a spectrum analyser |
 | [SSTV](SSTV) | Transmits Slow Scan Television (SSTV) image transmissions (Scottie, Martin modes) |
 | [TEDI/LCR](LCR) | Transmits TEDI/LCR train identification and signalling protocol messages |
 | [TouchTunes](TouchTunes) | Transmits TouchTunes jukebox IR-over-RF remote control signals |
 | [TPMS TX](TPMS-TX) | Transmits simulated TPMS tyre pressure sensor signals at 315 / 433.9 MHz |
+| [VOR TX](VOR-TX) | Transmits a simulated VOR aviation navigation beacon for a user-programmable radial (DSB-AM + 9960 Hz subcarrier + optional Morse ID) |
 
 ## HackRF Transmit Power
 
