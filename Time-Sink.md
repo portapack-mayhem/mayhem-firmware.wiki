@@ -15,7 +15,7 @@ The waveform area covers the lower portion of the screen (below the 3-row header
 * **Frequency**: Default 433.920 MHz. Use the encoder knob or tap to open the keypad.
 * **Frequency step**: Step size for encoder tuning.
 * **RF Amp** (0 or 1): Enables/disables the internal RF amplifier.
-* **LNA gain** (0–40): Low-noise amplifier gain. See [Receive Quality Issues](Help!-Im-not-receiving-anything!---Receive-Quality-Issues#description-of-the-gain-settings).
+* **LNA gain** (0–40): Low-noise amplifier gain. See [Receive Quality Issues](Help!-Im-not-receiving-anything!---Receive-Quality-Issues#gain-settings).
 * **VGA gain** (0–62): Variable-gain amplifier gain.
 
 ## Row 1 — Sample Rate and Decimation
