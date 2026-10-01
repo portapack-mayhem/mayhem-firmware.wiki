@@ -9,13 +9,13 @@ The keyboard is a 5-column grid of 29 character buttons. Below the grid are four
 | Control | Function |
 |---|---|
 | **Shift** (icon) | Cycle shift state: off → on (once) → locked → off |
-| **`<DEL`** | Delete the last character |
-| **Mode button** (e.g. `123`) | Switch to the next character set |
-| **`OK`** | Confirm entry and return to the calling app |
+| **`<DEL`** | Delete the character before (to the left of) the cursor |
+| **Mode button** (e.g. `123`) | Switch to the next character set (UPPER / lower-case letters, digits and marks) |
+| **`OK`** | Confirm entry and send the string back to the calling app |
 
 Above the grid, the current text is shown with a cursor. Below the grid are two helper fields:
 
-- **Raw:** — a number field (1–255). Selecting it inserts the character with that ASCII code directly.
+- **Raw:** — a number field (1–255) for inserting a character directly by its ASCII code. Use it for special characters that are not on any keyboard page: rotate the encoder to set the value, check the resulting character in the **AKA:** field, then press the center button to insert it.
 - **AKA:** — shows the character corresponding to the current Raw value.
 
 ## Character sets
