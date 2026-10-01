@@ -4,7 +4,7 @@
 
 **This App Does not work as a general-purpose AFSK decoder.** The app is hardcoded at startup to the modem settings and default frequency of the [LCR/TEDI](LCR) app (467.225 MHz, Bell 202, 7-bit Even parity, LSB first). This means it produces a constant stream of random characters on any other frequency or signal type. For LCR reception use the dedicated [LCR/TEDI](LCR) app instead.
 
-This is an [external app](About-Apps) and must be present on the SD card in the `APPS/` folder.
+This is an [external app](External-apps-informations) and must be present on the SD card in the `APPS/` folder.
 
 ## Context
 
