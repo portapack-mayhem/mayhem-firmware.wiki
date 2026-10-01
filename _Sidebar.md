@@ -47,6 +47,7 @@
     * [Main Controls](Main-Controls)
     * [SD Card content and modification](SD-Card-Content)
     * [Text Entry](Text-Entry)
+* **[About APRS](Information-on-APRS)**
 * **[Powering the PortaPack](Powering-the-PortaPack)**
 * **[Troubleshooting](Troubleshooting)**
     * [FAQ](FAQ)
@@ -77,7 +78,6 @@
       * [AIS Boats](AIS-Boats)
       * [Analog TV](Analog-TV-Receiver)
       * [APRS RX](APRS-RX)
-      * [About APRS](Information-on-APRS)
       * [Audio](Audio-Receivers)
       * [BLE RX](Bluetooth-Low-Energy-Receiver)
       * [Detector](Detector)
