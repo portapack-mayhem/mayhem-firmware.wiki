@@ -42,6 +42,7 @@
 * **[User interface](User-interface)**
     * [Create a custom splash screen](Create-a-custom-splash-screen)
     * [Title bar](title-bar)
+    * [Keyboard view](Keyboard-view)
     * [Sleep mode](Sleep-mode)
     * [Stealth mode](Stealth-Mode)
     * [Screenshots](Screenshots)
