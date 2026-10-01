@@ -247,6 +247,7 @@
        * [Notes for Buddy.Works (and other CI platforms)](Compile-firmware#notes-for-buddyworks-and-other-ci-platforms)
        * [Using ARM on Debian host](Compile-firmware#using-arm-on-debian)
        * [All in one script for ARM on Debian host](Compile-firmware#all-in-one-script-for-arm-on-debian-host)
+       * [Compile on Kali Linux (Debian-based)](Compile-firmware#compiling-mayhem-firmware-on-kali-linux)
        * [Compile on Arch based distro (exclude Asahi), or other weird distros](Compile-on-Arch-based-distro-(exclude-Asahi))
        * [General compiling guide (Linux, for experts)](General-Compiling-Guide-(Linux))
        * [Dev build versions](Dev-build-versions)
