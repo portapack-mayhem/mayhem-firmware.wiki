@@ -241,6 +241,7 @@
        * [Compile on WSL with ninja](Compile-on-WSL-with-ninja)
        * [How to compile on Windows faster with WSL 2](How-to-compile-faster-with-WSL-2)
        * [Compile on macOS (Docker)](Using-MAC-OS)
+       * [Compile on macOS (Homebrew)](Compile-firmware#compiling-mayhem-firmware-on-macos)
        * [Using Docker and Kitematic](Compile-firmware#using-docker-hub-and-kitematic)
        * [Docker command-line reference](Compile-firmware#docker---command-line-reference)
        * [Using Buddyworks and other CI platforms](Compile-firmware#using-buddyworks-and-other-ci-platforms)
