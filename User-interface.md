@@ -42,10 +42,11 @@ Splash display can be enabled or disabled under **Settings → Display**. See [[
 ## Sub-pages
 
 - [[Title-Bar]] — all title bar icons, their functions and active colours
-- [[main-menu]] — main menu layout and available entries
+- [[Main-Menu]] — main menu layout and available entries
 - [[Main-Controls]] — common controls: frequency field, step size, bandwidth, gain
 - [[Text-Entry]] — the on-screen keyboard used for text input
 - [[Screenshots]] — how to capture and save screenshots
+- [[Create-a-custom-splash-screen]] — boot splash screen image and format requirements
 - [[Sleep-mode]] — display sleep and backlight auto-timeout
 - [[Stealth-Mode]] — automatic backlight-off during transmission
 - [[SD-Card-Content]] — SD card folder structure used by the firmware
