@@ -8,8 +8,8 @@ Receives and decodes telemetry from meteorological radiosondes — weather ballo
 
 * **Frequency**: The frequency to monitor. Default is **402.7 MHz**, which is the primary international radiosonde downlink band. Adjustable via the encoder knob or on-screen numpad.
 * **RF Amp** (0 or 1): Enables/disables the internal RF amplifier.
-* **LNA gain** (0–40): Low-noise amplifier gain. See [Receive Quality Issues](Help!-Im-not-receiving-anything!---Receive-Quality-Issues#description-of-the-gain-settings).
-* **VGA gain** (0–62): Variable-gain amplifier gain. See [Receive Quality Issues](Help!-Im-not-receiving-anything!---Receive-Quality-Issues#description-of-the-gain-settings).
+* **LNA gain** (0–40): Low-noise amplifier gain. See [Receive Quality Issues](Help!-Im-not-receiving-anything!---Receive-Quality-Issues#gain-settings).
+* **VGA gain** (0–62): Variable-gain amplifier gain. See [Receive Quality Issues](Help!-Im-not-receiving-anything!---Receive-Quality-Issues#gain-settings).
 * **RSSI**: Signal strength indicator.
 * **Volume**: Audio output volume.
 
