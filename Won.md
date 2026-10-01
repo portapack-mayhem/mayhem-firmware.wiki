@@ -1,1 +1,0 @@
-My hackrf portapack h2 is not booting after installing the latest firmware
