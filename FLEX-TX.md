@@ -148,4 +148,3 @@ FLEX operates on licensed frequencies. Transmitting on commercial paging frequen
 * [Flex RX](Flex-RX) - receive and decode FLEX pager messages
 * [FLEX protocol - Wikipedia](https://en.wikipedia.org/wiki/FLEX_(protocol))
 * [POCSAG TX](POCSAG-Tx) - transmit using the POCSAG protocol
-![alt](url)
