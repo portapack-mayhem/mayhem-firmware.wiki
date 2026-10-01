@@ -10,8 +10,8 @@ This is an [external app](External-apps-informations) (`.ppma` file on the SD ca
 * **Pressure unit**: **kPa**, **PSI**, or **BAR**. Selectable inline; applies to both the list view and detail view.
 * **Temperature unit**: **°C** or **°F**. Selectable inline.
 * **RF Amp** (0 or 1): Enables/disables the internal RF amplifier.
-* **LNA gain** (0–40): Low-noise amplifier gain. See [Receive Quality Issues](Help!-Im-not-receiving-anything!---Receive-Quality-Issues#description-of-the-gain-settings).
-* **VGA gain** (0–62): Variable-gain amplifier gain. See [Receive Quality Issues](Help!-Im-not-receiving-anything!---Receive-Quality-Issues#description-of-the-gain-settings).
+* **LNA gain** (0–40): Low-noise amplifier gain. See [Receive Quality Issues](Help!-Im-not-receiving-anything!---Receive-Quality-Issues#gain-settings).
+* **VGA gain** (0–62): Variable-gain amplifier gain. See [Receive Quality Issues](Help!-Im-not-receiving-anything!---Receive-Quality-Issues#gain-settings).
 
 # Decoded Signal List
 
