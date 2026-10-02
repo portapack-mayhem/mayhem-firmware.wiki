@@ -9,74 +9,117 @@
 ## <u>Hardware</u>
 * **[PortaPack Versions (which one to buy)](PortaPack-Versions)**
 * **[Features](Features)**
-* **HackRF Versions**
-    * [Original GSG HackRF One](Original-GSG-HackRF-One)
-    * [Clifford's-version](Clifford's-version)
-    * [HackRF Pro](HackRF-Pro)
-* **[Description of the hardware](Hardware-overview)**
-    * Enclosure/cases
-       * [3d printed enclosure](3d-printed-enclosure)
-       * [H2 enclosure design](H2-Enclosure)
+
+<details><summary><b>HackRF Versions</b></summary>
+
+* [Original GSG HackRF One](Original-GSG-HackRF-One)
+* [Clifford's-version](Clifford's-version)
+* [HackRF Pro](HackRF-Pro)
+</details>
+
+<details><summary><b><a href="Hardware-overview">Description of the hardware</a></b></summary>
+
+<details><summary><b>Enclosure/cases</b></summary>
+
+* [3d printed enclosure](3d-printed-enclosure)
+* [H2 enclosure design](H2-Enclosure)
+</details>
+</details>
+
 * **[Care of PortaPack/HackRF](Care)**
-* **Repairs**
-    * [Replace AMP](Preamplifier-IC-replacement)
-    * [SMD buttons and caps](Push-buttons-and-button-caps)
-    * [Encoder knob](Encoder)
-    * [SMA Connector replacement or removal](SMA-connector-replacement-or-removal)
-* **Mods**
-    * [Add GPIO TO H2](Add-GPIO-to-H2)
-    * [Internal speaker](Internal-speaker)
-    * [USB‐C charging modification for older HackRF boards](USB‐C-charging-modification-for-older-HackRF-boards)
-    * [H2+ speaker modifications](H2-Plus-speaker-modifications)
+
+<details><summary><b>Repairs</b></summary>
+
+* [Replace AMP](Preamplifier-IC-replacement)
+* [SMD buttons and caps](Push-buttons-and-button-caps)
+* [Encoder knob](Encoder)
+* [SMA Connector replacement or removal](SMA-connector-replacement-or-removal)
+</details>
+
+<details><summary><b>Mods</b></summary>
+
+* [Add GPIO TO H2](Add-GPIO-to-H2)
+* [Internal speaker](Internal-speaker)
+* [USB‐C charging modification for older HackRF boards](USB‐C-charging-modification-for-older-HackRF-boards)
+* [H2+ speaker modifications](H2-Plus-speaker-modifications)
+</details>
 
 ## <u>User manual</u>
 ###  [Intended use and Legality](Intended-Use-and-Legality)
 * **[Usage cautions](Usage-cautions)**
-* **[First steps](First-steps)**
-    * [About firmwares](About-firmwares)
-    * [Redirections on this manual/project](Redirections)
-* **[Firmware update procedure](Update-firmware)**
-    * [Flash Mayhem onto bare HackRF](Flash-Mayhem-onto-bare-HackRF)
-    * [Updating the Xilinx CPLD on hackrf board](Updating-the-Xilinx-CPLD-on-hackrf-board)
-* **[User interface](User-interface)**
-    * [Title bar](Title-Bar)
-    * [Main menu](Main-Menu)
-    * [Main Controls](Main-Controls)
-    * [Text Entry](Text-Entry)
-    * [Screenshots](Screenshots)
-    * [Create a custom splash screen](Create-a-custom-splash-screen)
-    * [Sleep mode](Sleep-mode)
-    * [Stealth mode](Stealth-Mode)
-    * [SD Card content and modification](SD-Card-Content)
+
+<details><summary><b><a href="First-steps">First steps</a></b></summary>
+
+* [About firmwares](About-firmwares)
+* [Redirections on this manual/project](Redirections)
+</details>
+
+<details><summary><b><a href="Update-firmware">Firmware update procedure</a></b></summary>
+
+* [Flash Mayhem onto bare HackRF](Flash-Mayhem-onto-bare-HackRF)
+* [Updating the Xilinx CPLD on hackrf board](Updating-the-Xilinx-CPLD-on-hackrf-board)
+</details>
+
+<details><summary><b><a href="User-interface">User interface</a></b></summary>
+
+* [Title bar](Title-Bar)
+* [Main menu](Main-Menu)
+* [Main Controls](Main-Controls)
+* [Text Entry](Text-Entry)
+* [Screenshots](Screenshots)
+* [Create a custom splash screen](Create-a-custom-splash-screen)
+* [Sleep mode](Sleep-mode)
+* [Stealth mode](Stealth-Mode)
+* [SD Card content and modification](SD-Card-Content)
+</details>
+
 * **[Powering the PortaPack](Powering-the-PortaPack)**
 
 <details><summary>🔧 <b><a href="Troubleshooting">Troubleshooting</a></b></summary>
 
 * [FAQ](FAQ)
 * [SolveBoard](SolveBoard)
-* **🔌 Boot & power**
-  * [Won't boot](Won't-boot)
-  * [Config Menu](Config-Menu)
-  * [Dead Coin Cell Battery](Dead-Coin-Cell-Battery)
-  * [H2+ RESET and DFU fix](H2-PLUS--RESET-and-DFU-push-buttons-fix)
-* **💾 Firmware & recovery**
-  * [Firmware upgrade](Update-firmware-troubleshooting)
-  * [Diagnose firmware update in Windows](Diagnose-firmware-update-in-Windows)
-  * [DFU overlay](DFU-overlay)
-  * [Factory Defaults](Factory-Defaults)
-  * [Full reset](Full-reset)
-* **📡 Receive & transmit**
-  * [Receive Quality Issues](Help!-Im-not-receiving-anything!---Receive-Quality-Issues)
-  * [No TX/RX](No-TX-or-RX)
-  * [TX Carrier Only](TX-Carrier-Only)
-* **💳 SD card**
-  * [How to Format SDCard](How-to-Format-SDCard)
-  * [SD card not recognized by PC](SD-card-not-recognized-by-PC-with-the-SD-card-over-USB-selected)
-* **🔗 USB connectivity**
-  * [WebUSB serial (Linux)](Web-USB-Serial)
-  * [USB-C port intermittent connection](USB‐C-port-motion-based-connect-disconnect-loop-fix)
-* **🧩 Apps**
-  * [What if I don't like some of the apps](What-if-I-don't-like-some-of-the-apps)
+
+<details><summary>🔌 <b>Boot & power</b></summary>
+
+* [Won't boot](Won't-boot)
+* [Config Menu](Config-Menu)
+* [Dead Coin Cell Battery](Dead-Coin-Cell-Battery)
+* [H2+ RESET and DFU fix](H2-PLUS--RESET-and-DFU-push-buttons-fix)
+</details>
+
+<details><summary>💾 <b>Firmware & recovery</b></summary>
+
+* [Firmware upgrade](Update-firmware-troubleshooting)
+* [Diagnose firmware update in Windows](Diagnose-firmware-update-in-Windows)
+* [DFU overlay](DFU-overlay)
+* [Factory Defaults](Factory-Defaults)
+* [Full reset](Full-reset)
+</details>
+
+<details><summary>📡 <b>Receive & transmit</b></summary>
+
+* [Receive Quality Issues](Help!-Im-not-receiving-anything!---Receive-Quality-Issues)
+* [No TX/RX](No-TX-or-RX)
+* [TX Carrier Only](TX-Carrier-Only)
+</details>
+
+<details><summary>💳 <b>SD card</b></summary>
+
+* [How to Format SDCard](How-to-Format-SDCard)
+* [SD card not recognized by PC](SD-card-not-recognized-by-PC-with-the-SD-card-over-USB-selected)
+</details>
+
+<details><summary>🔗 <b>USB connectivity</b></summary>
+
+* [WebUSB serial (Linux)](Web-USB-Serial)
+* [USB-C port intermittent connection](USB‐C-port-motion-based-connect-disconnect-loop-fix)
+</details>
+
+<details><summary>🧩 <b>Apps</b></summary>
+
+* [What if I don't like some of the apps](What-if-I-don't-like-some-of-the-apps)
+</details>
 </details>
 
 ###  <u>[Applications](Applications)</u>
@@ -172,8 +215,12 @@
 </details>
 
 * 🟡 **[Recon](Recon)**
-* 🔴 **[Capture](Capture)**
-    * [C16 Format](C16-format)
+
+<details><summary>🔴 <b><a href="Capture">Capture</a></b></summary>
+
+* [C16 Format](C16-format)
+</details>
+
 * ▶️ **[Replay](Replay)**
 * 🖲️ **[Remote](Remote)**
 * 🔍 **[Looking Glass](Looking-Glass)**
@@ -293,12 +340,15 @@
 * **[Create a custom map](Create-a-Custom-Map-with-Offline-Map-Maker)**
 * **[Code formatting](Code-formatting)**
 * **[PR process](PR-process)**
-* **[Description of the Structure](Description-of-the-Structure)**
-  * [At First Glance](At-first-glance)
-  * [Boot Process](Boot-Process)
-  * [Firmware Architecture](Firmware-Architecture)
-  * [Persistent Memory](Persistent-Memory)
-  * [ChibiOS Notes](ChibiOS-Notes)
+
+<details><summary><b><a href="Description-of-the-Structure">Description of the Structure</a></b></summary>
+
+* [At First Glance](At-first-glance)
+* [Boot Process](Boot-Process)
+* [Firmware Architecture](Firmware-Architecture)
+* [Persistent Memory](Persistent-Memory)
+* [ChibiOS Notes](ChibiOS-Notes)
+</details>
 
 <details><summary><b><a href="Software-Dev-Guides">Software Dev Guides</a></b></summary>
 
@@ -320,23 +370,35 @@
 * [Unit tests](Unit-Tests)
 </details>
 
-* **Tools**
-    * [make_airlines_db.py](Make-airlines-db)
-    * [make_icao24_db.py](Make-icao24-db)
-    * [world_map.bin](World-map-generation)
-    * [Bitmap converters](Splash-and-other-images)
-    * [Bitmap reverse decode](Bitmap-reverse-decode)
-    * [GUI Widget Preview](GUI-Widget-Preview)
-* **Research**
-    * [Dissecting the Temperature Logger](Dissecting-the-Temperature-logger)
-    * [Differences between H1 and H2](Differences-Between-H1-and-H2-models)
+<details><summary><b>Tools</b></summary>
+
+* [make_airlines_db.py](Make-airlines-db)
+* [make_icao24_db.py](Make-icao24-db)
+* [world_map.bin](World-map-generation)
+* [Bitmap converters](Splash-and-other-images)
+* [Bitmap reverse decode](Bitmap-reverse-decode)
+* [GUI Widget Preview](GUI-Widget-Preview)
+</details>
+
+<details><summary><b>Research</b></summary>
+
+* [Dissecting the Temperature Logger](Dissecting-the-Temperature-logger)
+* [Differences between H1 and H2](Differences-Between-H1-and-H2-models)
+</details>
+
 * **[UI Screenshots](UI-Screenshots)**
-* **Maintaining**
-    * [Creating a prod/stable release](Creating-a-prod-stable-release) (Maintainers only)
-    * [Maintaining rules](Maintaining-rules)
-* **Development States Notes**
-    * [Work Needed (Future Enhancement Suggestions)](Work-needed)
-    * [External App Roadmap](External-App-Roadmap)
-    * SD card
+
+<details><summary><b>Maintaining</b></summary>
+
+* [Creating a prod/stable release](Creating-a-prod-stable-release) (Maintainers only)
+* [Maintaining rules](Maintaining-rules)
+</details>
+
+<details><summary><b>Development States Notes</b></summary>
+
+* [Work Needed (Future Enhancement Suggestions)](Work-needed)
+* [External App Roadmap](External-App-Roadmap)
+* SD card
+</details>
 
 ***
