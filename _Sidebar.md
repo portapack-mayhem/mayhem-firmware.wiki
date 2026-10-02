@@ -5,8 +5,8 @@
 [**Contributing Guidelines**](Contributing-Guidelines)  
 [**Trusted contributors**](Trusted-Contributors)  
 [**How to ask questions correctly**](How-to-ask-questions-in-correct-way)  
-
-## <u>Hardware</u>
+***
+### <u>Hardware</u>
 * **[PortaPack Versions (which one to buy)](PortaPack-Versions)**
 * **[Features](Features)**
 * **HackRF Versions**
@@ -28,8 +28,8 @@
     * [Internal speaker](Internal-speaker)
     * [USB‐C charging modification for older HackRF boards](USB‐C-charging-modification-for-older-HackRF-boards)
     * [H2+ speaker modifications](H2-Plus-speaker-modifications)
-
-## <u>User manual</u>
+***
+### <u>User manual</u>
 ###  [Intended use and Legality](Intended-Use-and-Legality)
 * **[Usage cautions](Usage-cautions)**
 * **[First steps](First-steps)**
@@ -83,6 +83,7 @@
   * [What if I don't like some of the apps](What-if-I-don't-like-some-of-the-apps)
 </details>
 
+***
 ###  <u>[Applications](Applications)</u>
 
 <details><summary>📥 <b><a href="Receivers">Receivers</a></b></summary>
@@ -265,12 +266,12 @@
 </details>
 
 * 💻 **[HackRF Mode](HackRF)**
-
-## <u>Misc</u>
+***
+### <u>Misc</u>
   * **[USB Serial Console](usb-serial-console)**
   * **[Waterfalls Colors](waterfalls-color-schemes)**
-
-## <u>Developer Manual</u>
+***
+### <u>Developer Manual</u>
 
 <details><summary><b><a href="Compile-firmware">Compilation of the firmware</a></b></summary>
 
