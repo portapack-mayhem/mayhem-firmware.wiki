@@ -29,8 +29,8 @@ Receiver apps decode, display, or log radio signals. The list below covers all r
 | [NRF](decoder-for-NRF24L01) | Decodes 2.4 GHz nRF24L01 wireless packets |
 | [POCSAG](POCSAG-Receiver) | Decodes POCSAG numeric and alphanumeric pager messages (512 / 1200 / 2400 baud) |
 | [ProtoView](ProtoView) | Generic OOK/ASK signal visualiser and protocol analyser with waveform zoom |
-| [Radiosonde](Radiosonde) | Decodes RS41, M10, M20, and M2K2 weather balloon telemetry (temperature, humidity, GPS) |
 | [Radio](Radio) | FM/AM broadcast radio receiver with audio output |
+| [Radiosonde](Radiosonde) | Decodes RS41, M10, M20, and M2K2 weather balloon telemetry (temperature, humidity, GPS) |
 | [RDS RX](RDS-RX) | Decodes RDS (Radio Data System) data from FM broadcast stations: PI code, programme service name (PS), programme type (PTY), TP flag and radiotext |
 | [RTTY RX](RTTY-RX) | Decodes RTTY (Baudot/ITA2) at standard baud rates (45–200 baud) |
 | [Scanner](Scanner) | Frequency list scanner with squelch-based channel locking |
