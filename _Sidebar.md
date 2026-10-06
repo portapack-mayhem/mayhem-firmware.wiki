@@ -114,6 +114,7 @@
 * [POCSAG](POCSAG-Receiver)
 * [ProtoView](ProtoView)
 * [Radiosonde](Radiosonde)
+* [RDS RX](RDS-RX)
 * [RTTY RX](RTTY-RX)
 * [Scanner](Scanner)
 * [Search](Search)
@@ -127,6 +128,7 @@
 * [VOR RX](VOR-RX)
 * [Weather](Weather)
 * [WeFax](WeatherFax)
+* [WMBus RX](WMBus-RX)
 </details>
 
 <details><summary>📤 <b><a href="Transmitters">Transmitters</a></b></summary>
