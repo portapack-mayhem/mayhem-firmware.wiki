@@ -16,7 +16,7 @@ Receiver apps decode, display, or log radio signals. The list below covers all r
 | [Detector](Detector) | Wideband signal presence detector with configurable squelch |
 | [EPIRB RX](EPIRB-RX) | Decodes 406 MHz distress beacon transmissions (EPIRB, PLB, ELT) with BCH error correction and map display |
 | [ERT Meter](ERT) | Decodes Encoder Receiver Transmitter (ERT) utility meter transmissions (IDM/SCM) |
-| [Flex Rx](Flex-Rx) | Decodes FLEX paging protocol (1600 / 3200 / 6400 baud) |
+| [Flex RX](Flex-Rx) | Decodes FLEX paging protocol (1600 / 3200 / 6400 baud) |
 | [Fox Hunt](Fox-Hunt) | Signal direction-finding aid: displays received signal level for manual fox-hunting / RDF |
 | [FPV Detect](FPV-Detect) | Detects FPV drone video transmitters in the 5.8 GHz band |
 | [FT8 RX](FT8-RX) | Decodes FT8 on the HF bands: callsigns, grid locators and reports, with the audio frequency of each decode |
@@ -31,6 +31,7 @@ Receiver apps decode, display, or log radio signals. The list below covers all r
 | [ProtoView](ProtoView) | Generic OOK/ASK signal visualiser and protocol analyser with waveform zoom |
 | [Radiosonde](Radiosonde) | Decodes RS41, M10, M20, and M2K2 weather balloon telemetry (temperature, humidity, GPS) |
 | [Radio](Radio) | FM/AM broadcast radio receiver with audio output |
+| [RDS RX](RDS-RX) | Decodes RDS (Radio Data System) data from FM broadcast stations: PI code, programme service name (PS), programme type (PTY), TP flag and radiotext |
 | [RTTY RX](RTTY-RX) | Decodes RTTY (Baudot/ITA2) at standard baud rates (45–200 baud) |
 | [Scanner](Scanner) | Frequency list scanner with squelch-based channel locking |
 | [Search](Search) | Wideband FFT-based signal search across a configurable frequency range |
@@ -40,10 +41,11 @@ Receiver apps decode, display, or log radio signals. The list below covers all r
 | [SubGhzD](SubGhzD) | Decodes sub-GHz OOK/AM remote controls across 45 protocols |
 | [Tetra RX](Tetra-RX) | Decodes TETRA (Terrestrial Trunked Radio) downlink: network parameters, frame structure and call-control events (external app) |
 | [Time Sink](Time-Sink) | Time-domain waveform viewer (oscilloscope): plots the I component of the IQ stream |
-| [TPMS Rx](TPMS-Rx) | Decodes Tire Pressure Monitoring System (TPMS) sensor transmissions at 315 / 433.9 MHz |
+| [TPMS RX](TPMS-Rx) | Decodes Tire Pressure Monitoring System (TPMS) sensor transmissions at 315 / 433.9 MHz |
 | [VOR RX](VOR-RX) | Decodes VHF Omnidirectional Range (VOR) aviation navigation beacons (108–117.95 MHz) and shows the bearing to/from the station |
 | [Weather](Weather) | Decodes wireless weather station sensors (26 protocols; temperature, humidity) |
 | [WeatherFax (WeFax)](WeatherFax) | Receives HF weather fax (radiofax) image broadcasts |
+| [WMBus RX](WMBus-RX) | Decodes Wireless M-Bus (wM-Bus) utility meter telemetry at 868 MHz (S / T / C modes) — water, gas, heat and electricity meters |
 
 ## HackRF Receive Power Limits
 
