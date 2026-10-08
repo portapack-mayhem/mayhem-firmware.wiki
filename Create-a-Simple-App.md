@@ -229,5 +229,3 @@ You can check it here: https://blog.hawktesters.com/rookremote-on-off-keying-for
 
 It's pretty explanatory, and you will maybe find there some explanations you missed here.
 ````
-
-Neu sind nur die drei Abschnitte **About / First steps** oben plus die `# Workflow`-Überschrift davor; der Rest ist unverändert (inkl. deiner #3344-Anpassung). Sag Bescheid, wenn's drin ist — dann kommt Seite 2.
