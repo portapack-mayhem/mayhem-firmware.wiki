@@ -1,450 +1,233 @@
-## Pre words. This method is just a demonstration, to get started. But this is not the accepted way of doing production ready apps. You should use the External app method to do your app.
-
 ## About
 
-This wiki will go over how to create a simple application and show you the basics in the Mayhem code base. This is to be considered a "hello world" application. :)  
+This guide shows how to create an **external app**: a standalone app that is compiled alongside the firmware but shipped as a separate `.ppma` file on the SD card, instead of being baked into the firmware image. This is the recommended way to add your own app to Mayhem.
 
-We are going to create few simple controls and link the app to the main menu. The idea is to get familiar with the way things work.
+If you are completely new to the Mayhem code base, start with [Create a Simple App](Create-a-Simple-App) first. That page is a plain "hello world" that introduces views, widgets, labels and buttons: the UI basics this guide assumes you already know.
 
 ## First steps
 
-There is a lot of flexibility, but for now we are going to follow patterns already found on the source code. For example, the name of the files and classes will be inspired by existing code.
+You will create a new app folder under `firmware/application/external/`, add the required source files, register the app in the build, and compile. Follow the steps below in order.
+
+# Workflow
+
+- create a new subdir with your app name in firmware/applications/external, like firmware/applications/new_external_app
+- create your empty hpp and cpp basic structure. It must contain a main.cpp and at least two other files, example:
+
+**main.cpp:**
+````
+/*
+ * Copyright (C) 2023 Bernd Herzog
+ *
+ * This file is part of PortaPack.
+ *
+ * This program is free software; you can redistribute it and/or modify
+ * it under the terms of the GNU General Public License as published by
+ * the Free Software Foundation; either version 2, or (at your option)
+ * any later version.
+ *
+ * This program is distributed in the hope that it will be useful,
+ * but WITHOUT ANY WARRANTY; without even the implied warranty of
+ * MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.  See the
+ * GNU General Public License for more details.
+ *
+ * You should have received a copy of the GNU General Public License
+ * along with this program; see the file COPYING.  If not, write to
+ * the Free Software Foundation, Inc., 51 Franklin Street,
+ * Boston, MA 02110-1301, USA.
+ */
 
-## Application code
-
-The following structure is the base of any application. Following the general structure, this files in this example will be created on `firmware\application\apps\`
-
-### ui_newapp.hpp
-
-    #include "ui.hpp"
-    #include "ui_widget.hpp"
-    #include "ui_navigation.hpp"
-    #include "string_format.hpp"
-
-    namespace ui
-    {
-        class NewAppView : public View                                // App class declaration
-        {
-        public:
-            NewAppView(NavigationView &nav);                          // App class init function declaration
-            std::string title() const override { return "New App"; }; // App title
-
-        private:
-            void update();                                            // Function declaration
-            MessageHandlerRegistration message_handler_update{        // Example, not required: MessageHandlerRegistration class
-                Message::ID::DisplayFrameSync,                        // relays messages to your app code from baseband. Every time you 
-                [this](const Message *const) {                        // get a  DisplayFrameSync message the update() function will
-                    this->update();                                   // be triggered.  
-                }};
-        };
-    } 
-
-### ui_newapp.cpp
-
-    #include "ui_newapp.hpp"
-    #include "portapack.hpp"
-    #include <cstring>
-
-    using namespace portapack;
-
-    namespace ui
-    {
-
-        NewAppView::NewAppView(NavigationView &nav) // Application Main
-        {
-             // App code
-        }
-
-        void NewAppView::update()                   // Every time you get a DisplayFrameSync message this function will be ran
-        {
-             // Message code
-        }
-    }
-
-## Entry in the main menu
-
-For triggering your new app, you need to add an entry on the main menu. This menu resides on [`firmware\application\ui_navigation.cpp`](https://github.com/portapack-mayhem/mayhem-firmware/blob/next/firmware/application/ui_navigation.cpp). Check the current entries, and add a new one in a section you think is suitable for your new app.
-
-#### firmware\application\ui_navigation.cpp 
-```
-// Add this to the top to link your new app's header file
-#include "ui_newapp.hpp"
-
-...
-
-// Adding NewApp to the Transmitters Menu
-const NavigationView::AppList NavigationView::appList = {
-    add_items({
-
-        ...
-
-        {"newapp", "NewApp", TX, Color::red(), &bitmap_icon_remote, new ViewFactory<NewAppView>()},
-    });
-}
-``` 
-
-## Early test
-
-Remember to add your `apps/ui_newapp.cpp` to `firmware\application\CMakeLists.txt`
-
-#### firmware\application\CMakeLists.txt
-```
-# C++ sources that can be compiled in ARM or THUMB mode depending on the global
-# setting.
-set(CPPSRC
-    main.cpp
-
-    ...
-
-    apps/ui_newapp.cpp
-)
-``` 
-
-In this moment you should be able to compile and test the app in your device. For your reference here's the link to the [Compile-firmware](https://github.com/portapack-mayhem/mayhem-firmware/wiki/Compile-firmware) wiki. The new app should appear in the menu you picked in `ui_navigation.cpp`.
-
-## Adding Widgets and Basic Functionality
-
-Widgets are the elements that compose the UI of your custom app. Widgets are defined inside [`firmware\common\ui_widget.hpp`](https://github.com/portapack-mayhem/mayhem-firmware/blob/next/firmware/common/ui_widget.hpp) and widget functions can be found inside [`firmware\common\ui_widget.cpp`](https://github.com/portapack-mayhem/mayhem-firmware/blob/next/firmware/common/ui_widget.cpp). In order to be able to use them, you must `#include "ui_widget.hpp"` into your app .hpp file.
-There are different type of widget. here you will find a list of available widget, with their respecting constructor. For all the methods available, you should go and see the [ui_widget.hpp](https://github.com/portapack-mayhem/mayhem-firmware/blob/next/firmware/common/ui_widget.hpp) file.
-
-### Attach a Generic Widget to Your Application
-
-In order to display a widget into your app, you can either use the function `add_child()` or `add_children()`. 
-Both those functions shall be called within the code of your `NewAppGameView(NavigationView &nav){}` constructor. The difference between the two function is simple: the first one allows you to add a single widget, while the second one allows you to add an undefined number of widgets.
-Widgets must be passed as pointers to the functions. A correct way of calling the two functions would then be: 
-```
-add_child(&my_widget);
-```
-or
-```
-add_children({
-    &widget_1,
-    &widget_2
-});
-```
-
-There are several different widgets that we're going to use for our new app. A more complete list can be found on the [Widgets](https://github.com/portapack-mayhem/mayhem-firmware/wiki/Widgets) wiki. More might be added so you should always go and check whether new widgets have been added or not.
-
-
-#### Button
-
-Buttons allows you to do something when you press them. Here you can find it's declaration and prototype:
-```
-Button my_button_widget{
-    Rect parent_rect,
-    std::string text
-};
-```
-Be aware that every time you create a button, you then have to implement this method: `my_button_widget.on_select = [&nav](Button &){}`. You can leave it empty (even though it should not, as here you define what action the button should perform), but it must be present in your code.
-
-For example, let's say you want a button called `my_button`, with the same dimensions as the previous widget. You will then do:
-```
-Button my_button(
-   {10, 10, 100, 24}, // Coordinates are: int:x (px), int:y (px), int:width (px), int:height (px)
-   "my_button_text"
-);
-```
-
-
-#### Labels
-
-Labels are a text element that can be used to describe other widgets. Here you can find it's declaration and prototype:
-```
-Labels my_label_widget{
-    std::initializer_list<Label> labels
-};
-```
-
-For example, let's say you want a label called `my_label`. Because the constructor is looking for  list you'll need to add a set of brackets `{}` around each label.  You will need to add this to `apps/ui_newapp.hpp`:
-```
-Labels my_label{
-    {{10, 10},            // Coordinates are: int:x (px), int:y (px)
-    "my_label_text:",     // Label text
-    Color::light_grey()}, // Label color
-};
-```
-
-**Note:** Colors are defined in [`firmware/common/ui.hpp`](https://github.com/portapack-mayhem/mayhem-firmware/blob/next/firmware/common/ui.hpp).
-
-In `apps/ui_newapp.cpp` you'll need to add the `my_label` pointer to add_child() or add_children():
-```
-NewAppView::NewAppView(NavigationView &nav) {
-
-    // Widget pointers
-    add_children({
-        &my_label,
-    });
-
-}
-```
-
-
-#### LiveDateTime
-
-LiveDateTime gives you the dynamic date and time. Here you can find it's declaration and prototype:
-```
-LiveDateTime my_liveDateTime_widget{
-    Rect parent_rect
-};
-```
-
-For example, let's say you want a label called `my_liveDateTime`. You will need to add this to `apps/ui_newapp.hpp`:
-```
-LiveDateTime my_liveDateTime {
-    { 2, 10, 19*8, 16 },       // Coordinates are: int:x (px), int:y (px), int:width (px), int:height (px)
-};
-```
-
-In `apps/ui_newapp.cpp` you'll need to add the `my_liveDateTime` pointer to add_child() or add_children():
-```
-NewAppView::NewAppView(NavigationView &nav) {
-
-    // Widget pointers
-    add_children({
-        &my_liveDateTime,
-    });
-
-}
-```
-
-If you want to enable seconds you'll need use the `set_seconds_enabled(bool new_value)` function:
-```
-my_liveDateTime.set_seconds_enabled(true);
-```
-
-
-#### ProgressBar
-
-Progress bars are a visual representation of progress that let us know how far a long a task is. Here you can find it's declaration and prototype:
-```
-Labels my_progressBar_widget{
-    Rect parent_rect
-};
-```
-
-For example, let's say you want a label called `my_progressBar`. You will need to add this to `apps/ui_newapp.hpp`:
-```
-ProgressBar my_progressBar {
-    { 2, 10, 208, 16 },      // Coordinates are: int:x (px), int:y (px), int:width (px), int:height (px)
-};
-```
-
-In `apps/ui_newapp.cpp` you'll need to add the `my_progressBar` pointer to add_child() or add_children():
-```
-NewAppView::NewAppView(NavigationView &nav) {
-
-    // Widget pointers
-    add_children({
-        &my_progressBar,
-    });
-
-}
-```
-
-To set the maximum value for the progress bar use the `set_max(const uint32_t max)` function:
-```
-my_progressBar.set_max(10); // 10 is 100%
-```
-
-To change the value of progress for the progress bar use the `set_value(const uint32_t value)` function:
-```
-my_progressBar.set_value(5); // 50% Complete
-```
-
-
-#### NumberField
-
-NumberField is similar to the OptionsField widget except that it only deals with numbers. You can change its value with the wheel on your portapack. Here you can find it's declaration and prototype:
-```
-NumberField my_NumberField_widget{
-    Point parent_pos, 
-    int length, 
-    range_t range, 
-    int32_t step, 
-    char fill_char, 
-    bool can_loop
-};
-```
-
-For example, let's say you want a NumberField called `my_numberField`. You will need to add this to `apps/ui_newapp.hpp`:
-```
-// Example 3 digit number starting at "000", ends at "255"
-NumberField my_numberField(
-    {10, 10},          // Coordinates are: int:x (px), int:y (px)
-    3,                 // Length
-    {0, 255},          // MIN -> MAX Range
-    1,                 // Step
-    '0',               // Fill Char
-    false              // Can Loop
-);
-```
-
-In `apps/ui_newapp.cpp` you'll need to add the `my_numberField` pointer to add_child() or add_children():
-```
-NewAppView::NewAppView(NavigationView &nav) {
-
-    // Widget pointers
-    add_children({
-        &my_numberField,
-    });
-
-}
-```
-
-Functions within `apps/ui_newapp.cpp` are able to lookup the value of `my_numberField` with NumberField's `value()` function:
-```
-int number = my_numberField.value();
-```
-
-You can also set the value for `my_numberField` with the `set_value(int32_t new_value, bool trigger_change)` function:
-```
-my_numberField.set_value(123);
-```
-
-If you want your NumberField to change a value (int number for example) you'll need to add this [Lambda](https://www.geeksforgeeks.org/lambda-expression-in-c/) to `apps/ui_newapp.cpp`:  
-```
-NewAppView::NewAppView(NavigationView &nav) {
-
-    // Add widget pointers
-    add_children({
-        &my_numberField,
-    });
-
-    // When NumberField is changed
-    my_numberField.on_change = [this](int32_t v) {
-        number = v;
-    };
-
-}
-```
-
-## Wrap Up
-
-Bellow is an example "Hello World" application that shows off a few widgets and logic that controls their functions.
-
-### ui_newapp.hpp
-```
 #include "ui.hpp"
-#include "ui_widget.hpp"
+#include "ui_new_external_app.hpp"
 #include "ui_navigation.hpp"
-#include "string_format.hpp"
+#include "external_app.hpp"
 
-// Define a constant
-#define PROGRESS_MAX 100
-
-namespace ui
-{
-    class NewAppView : public View                          // App class declaration
-    {
-    public:
-
-        // Public declarations
-    	void focus() override;                              // ui::View function override
-
-        NewAppView(NavigationView &nav);                    // App class init function declaration
-        std::string title() const override { 
-            return "New App";                               // App Title
-        };
-
-    private:
-
-        // Private declarations
-        void update();                                      // Function declaration
-        MessageHandlerRegistration message_handler_update{  // Example, not required: MessageHandlerRegistration class
-            Message::ID::DisplayFrameSync,                  // relays machine states to your app code. Every time you 
-            [this](const Message *const) {                  // get a  DisplayFrameSync message the update() function will
-                this->update();                             // be triggered. 
-            }
-        };
-
-        // Variables
-        uint32_t progress = 0; 
-
-        // Widgets
-        // Note: Usable screen space is 240x304px
-        // Note: Each char takes up 8x8px so you can multiply 
-        //       the amount of spaces and rows you want by 8.
-        //       This gives you 30x38 char
-
-        Button button_helloWorld{
-            {70, 128, 100, 24},            // Coordinates are: int:x (px), int:y (px), int:width (px), int:height (px)
-            "Hello World!"                 // Title
-        };
-
-        LiveDateTime timestamp {
-	    {6*8, 22*8, 19*8, 20 }         // Coordinates and Dimensions
-	};
-
-        Labels label_progress {
-            {{8*8, 33*8},                  // Coordinates are: int:x(px), int:y(px)
-            "Progress:     %",             // Title
-            Color::light_grey()}           // Title color
-        };
-
-        NumberField numberField_progress {
-            {18*8, 33*8},                  // Coordinates
-            3,                             // Length of number
-            {0,PROGRESS_MAX},              // Range
-            1,                             // Step
-            '0',                           // Fill Char
-            false                          // Loop?
-        };
-
-        ProgressBar progressBar_progress {
-            {2*8, 35*8, 208, 16 },         // Coordinates and Dimensions
-        };
-        
-    };
-} 
-```
-
-### ui_newapp.cpp
-```
-#include "ui_newapp.hpp"
-#include "portapack.hpp"
-#include <cstring>
-
-using namespace portapack;
-
-namespace ui
-{
-
-    void NewAppView::focus() {                               // Default selection to button_helloWorld when app starts
-	    button_helloWorld.focus();
-    }
-
-    NewAppView::NewAppView(NavigationView &nav)              // Application Main 
-    {
-     
-        add_children({                                       // Add pointers for widgets
-            &button_helloWorld,
-            &label_progress,
-            &numberField_progress,
-            &progressBar_progress,
-            &timestamp,
-        });
-
-        progressBar_progress.set_max(PROGRESS_MAX);          // Set max for progress bar
-
-        button_helloWorld.on_select = [this](Button &){      // Button logic
-            if(progress < 100) { 
-                numberField_progress.set_value(100);         // Because numberField_progress has an on_change function,
-            } else {                                         // progressBar_progress will update automatically.
-                numberField_progress.set_value(0);
-            }
-        };                                                  
-
-        numberField_progress.on_change = [this](int32_t v) { // When NumberField is changed
-            progress = v;
-            progressBar_progress.set_value(progress);
-        };
-
-        timestamp.set_seconds_enabled(true);                 // DateTime enable seconds
-    }
-
-    void NewAppView::update()                                // Every time you get a DisplayFrameSync message this
-    {                                                        // function will be ran.
-         // Message code
-    }
+namespace ui::external_app::ui_new_external_app {
+void initialize_app(ui::NavigationView& nav) {
+    nav.push<NewExternalAppView>();
 }
-```
+}  // namespace ui::external_app::ui_new_external_app
+
+extern "C" {
+
+__attribute__((section(".external_app.app_ui_new_external_app.application_information"), used)) application_information_t _application_information_ui_new_external_app = {
+    /*.memory_location = */ (uint8_t*)0x00000000,
+    /*.externalAppEntry = */ ui::external_app::ui_new_external_app::initialize_app,
+    /*.header_version = */ CURRENT_HEADER_VERSION,
+    /*.app_version = */ VERSION_MD5,
+    /*.app_name = */ "NewExternalApp",
+    /*.bitmap_data = */ {
+        0x54,
+        0x15,
+        0x54,
+        0x15,
+        0xFF,
+        0x7F,
+        0xFC,
+        0x1F,
+        0xFF,
+        0x7F,
+        0xCC,
+        0x19,
+        0xAF,
+        0x7A,
+        0x6C,
+        0x1B,
+        0xEF,
+        0x7B,
+        0xEC,
+        0x1B,
+        0xFF,
+        0x7F,
+        0xFC,
+        0x1F,
+        0xFF,
+        0x7F,
+        0x54,
+        0x15,
+        0x54,
+        0x15,
+        0x00,
+        0x00,
+    },
+    /*.icon_color = */ ui::Color::cyan().v,
+    /*.menu_location = */ app_location_t::DEBUG,
+    /*.desired_menu_position = */ -1,
+    /*.m4_app_tag = portapack::spi_flash::image_tag_none */ {0, 0, 0, 0},
+    /*.m4_app_offset = */ 0x00000000,  // will be filled at compile time
+};
+}
+````
+
+**new_external_app.hpp:**
+````
+/*
+ * Copyright (C) 2015 Jared Boone, ShareBrained Technology, Inc.
+ * Copyright (C) 2018 Furrtek
+ *
+ * This file is part of PortaPack.
+ *
+ * This program is free software; you can redistribute it and/or modify
+ * it under the terms of the GNU General Public License as published by
+ * the Free Software Foundation; either version 2, or (at your option)
+ * any later version.
+ *
+ * This program is distributed in the hope that it will be useful,
+ * but WITHOUT ANY WARRANTY; without even the implied warranty of
+ * MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.  See the
+ * GNU General Public License for more details.
+ *
+ * You should have received a copy of the GNU General Public License
+ * along with this program; see the file COPYING.  If not, write to
+ * the Free Software Foundation, Inc., 51 Franklin Street,
+ * Boston, MA 02110-1301, USA.
+ */
+
+#ifndef __UI_NEW_EXTERNAL_APP_H__
+#define __UI_NEW_EXTERNAL_APP_H__
+
+namespace ui::external_app::new_external_app {
+
+class NewExternalAppView : public View {
+   public:
+    NewExternalAppView(NavigationView& nav);
+
+    void focus() override;
+
+    std::string title() const override { return "NEwExternalApp"; };
+
+   private:
+    NavigationView& nav_;
+
+    Text text_widget{
+        {0 * 8, 19 * 8, 30 * 8, 16},
+        ""};
+
+    Button button_exit{
+        {22 * 8, 34 * 8, 8 * 8, 32},
+        "Exit"};
+};
+
+}  // namespace ui::external_app::new_external_app
+
+#endif /*__UI_NEW_EXTERNAL_APP_H__*/
+````
+
+**new_external_app.cpp:**
+````
+/*
+ * Copyright (C) 2015 Jared Boone, ShareBrained Technology, Inc.
+ * Copyright (C) 2018 Furrtek
+ *
+ * This file is part of PortaPack.
+ *
+ * This program is free software; you can redistribute it and/or modify
+ * it under the terms of the GNU General Public License as published by
+ * the Free Software Foundation; either version 2, or (at your option)
+ * any later version.
+ *
+ * This program is distributed in the hope that it will be useful,
+ * but WITHOUT ANY WARRANTY; without even the implied warranty of
+ * MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.  See the
+ * GNU General Public License for more details.
+ *
+ * You should have received a copy of the GNU General Public License
+ * along with this program; see the file COPYING.  If not, write to
+ * the Free Software Foundation, Inc., 51 Franklin Street,
+ * Boston, MA 02110-1301, USA.
+ */
+
+#include "ui_new_external_app.hpp"
+
+namespace ui::external_app::new_external_app {
+
+NewExternalAppView::NewExternalAppView(NavigationView& nav)
+    : nav_{nav} {
+    add_children({&dump_output,
+                  &button_exit});
+
+    button_exit.on_select = [this](Button&) {
+        nav_.pop();
+    };
+}
+
+void NewExternalAppView::focus() {
+    button_exit.focus();
+}
+
+}  // namespace ui::external_app::new_external_app
+````
+- replace app_location_t in main.cpp by the place you want your app (RX, TX, DEBUG, UTILITIES, HOME)
+- don't forget adjust header guard, class name, external namespace according to your new app name
+- don't forget to adjust the /*.m4_app_tag = portapack::spi_flash::image_tag_none */ {0, 0, 0, 0}, line in main.cpp to use the needed baseband if ever. You can find the list in firmware/common/spi_image.hpp. **If your app is using multiple basebands, you have to put here the biggest possibe one (usually NFM)**
+- change bitmap icon, copy the one you want from firmware/applications/bitmap.hpp 
+- if you used the example files, replace all occurrences of new_external_app by your new app name and NewExternalAppView by your new class name
+- (You no longer edit the linker script by hand.) The three linker scripts `external_tier0.ld`, `external_tier1.ld` and `external_tier2.ld` are generated automatically from the apps' `tier.txt` markers by `tools/update_external_tier_ld.py`, which CMake runs on every build. Just build once and commit the regenerated `.ld` files.
+- Optionally add a `tier.txt` file in your app folder containing a single number that controls when your app is built INTO the firmware instead of as an external `.ppma`:
+  - `0` (or no `tier.txt`) – never internal, external in every build (the normal case)
+  - `1` – built in on 2 MB devices (PortaRF) and larger (HackRF Pro)
+  - `2` – built in only on >2 MB devices (HackRF Pro)
+  - `-1` – disabled, left out of every build
+  - If you give your app tier `1` or `2`, you must also `#include` its header in `firmware/application/ui_navigation.cpp` inside a `#if FLASH_TIER >= N` block (the build will refuse otherwise). A plain external app needs none of this.
+- in external.cmake, add a block to EXTCPPSRC with your source, example:
+
+````
+# new_external_app
+external/new_external_app/main.cpp
+external/new_external_app/new_external_app.cpp
+````
+- in external.cmake, add a line with your app name in the EXTAPPLIST block, example:
+
+````new_external_app```
+- done, you can now build the firmware and your new external app will be built along with it
+- flash the ppfw via the hackrf.app website or copy it to the sdcard and use the on device flasher
+
+# Online example
+
+User aquilestraigo who contributed the OOK Editor app also made a nice page on his adventure creating an external app.
+
+You can check it here: https://blog.hawktesters.com/rookremote-on-off-keying-for-to-portapack-hackrf/
+
+It's pretty explanatory, and you will maybe find there some explanations you missed here.
+````
+
+Neu sind nur die drei Abschnitte **About / First steps** oben plus die `# Workflow`-Überschrift davor; der Rest ist unverändert (inkl. deiner #3344-Anpassung). Sag Bescheid, wenn's drin ist — dann kommt Seite 2.
