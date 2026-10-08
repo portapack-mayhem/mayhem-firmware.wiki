@@ -119,6 +119,7 @@
 * [Scanner](Scanner)
 * [Search](Search)
 * [Signal Hunter](Signal-Hunter)
+* [Spectrum Analyzer](Spectrum-Analyzer)
 * [SSTV RX](SSTV-RX)
 * [SubCar](SubCar)
 * [SubGhzD](SubGhzD)
