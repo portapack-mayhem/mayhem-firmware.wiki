@@ -66,6 +66,16 @@ The following message types can be decoded:
 
 Numbered Numeric and Special Numeric variants are also supported.
 
+# Status bar
+
+The top two rows of the screen show network metadata decoded from BIW words:
+
+**Row 1:** `C<cycle>/F<frame> <bitrate> <polarity>  HH:MM:SS UTC+N`
+
+Time is reconstructed from BIW TIME as `Frame-0 time + frame*1.875s + ext_sec*0.9375s`. If the transmitter sends an ExtSec value it is shown as `UTC+N es=N`.
+
+**Row 2:** Local ID, coverage zone, country code from SSID BIWs. R flag = roaming supported.
+
 # Settings persistence
 
 The selected frequency is saved automatically and restored the next time the app is opened. Settings are stored in `SETTINGS/rx_flex.ini` on the SD card.
