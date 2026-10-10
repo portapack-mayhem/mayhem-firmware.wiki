@@ -84,9 +84,13 @@ Date and time fields are pre-populated from the PortaPack's RTC clock when the a
 
 When enabled, includes a BIW time word. Fields: Hour, Minute, Second. The second value is quantized to 7.5-second steps per the FLEX specification.
 
-### TZ / DST
+The app uses standard mode: BIW TIME encodes the time at Frame 0 of the current cycle (`minute = cycle*4, second = 0`, hour from the RTC). The pager adds `frame*1.875s` internally to recover the real current time.
+
+### TZ / DST / ExtSec
 
 When enabled, includes a timezone BIW sysinfo word. Select from a list of UTC offsets. The DST checkbox indicates whether daylight saving time is active (pre-populated from the PortaPack's DST setting).
+
+**ExtSec** (0-7, default 0): extended seconds trim in 0.9375s steps. Used by real infrastructure to compensate for clock/frame-grid misalignment. Leave at 0 for normal use.
 
 ### LocID / CovZone
 
@@ -129,7 +133,7 @@ Press **START** to begin transmitting. The progress bar shows transmission progr
 
 Each frame transmission is sent as a single package: a short ERS preamble (8 cycles, 96 bytes) followed by the frame data (379 bytes), totaling about 475 bytes. 
 
-The shared memory buffer used to pass data to the baseband processor is 512 bytes, so there is only room for one frame at a time. A real FLEX network transmits a continuous time-synchronized signal - 15 cycles per hour, 128 frames per cycle (each 1.875 seconds), with frame 0 of cycle 0 aligned to the top of each hour. The PortaPack cannot maintain such a signal because the baseband buffer is too small to hold more than one frame, and there is no GPS time reference or real-time frame scheduler. Instead, it transmits individual frames as one-shot bursts, with the carrier dropping between steps. Because of this, it sends two copies of the message frame with small ERS preamble: the first message with the retrieve bit set (new message, pager alerts) and the second without it (retransmit, pager stores but does not alert again if it already received the first). This improves the chance of successful delivery. Transmission stops automatically when complete.
+The shared memory buffer used to pass data to the baseband processor is 512 bytes, so there is only room for one frame at a time. A real FLEX network transmits a continuous time-synchronized signal - 15 cycles per hour, 128 frames per cycle (each 1.875 seconds), with frame 0 of cycle 0 aligned to the top of each hour. The PortaPack cannot maintain such a signal because the baseband buffer is too small to hold more than one frame, and there is no GPS time reference or real-time frame scheduler. Instead, it transmits individual frames as one-shot bursts, with the carrier dropping between steps. The FIW carries the real FLEX cycle and frame number derived from the RTC at the moment of transmission, so a standard pager reconstructs the correct current time as `BIW TIME + frame*1.875s`. Because of this, it sends two copies of the message frame with small ERS preamble: the first message with the retrieve bit set (new message, pager alerts) and the second without it (retransmit, pager stores but does not alert again if it already received the first). This improves the chance of successful delivery. Transmission stops automatically when complete.
 
 ## USB Serial
 
