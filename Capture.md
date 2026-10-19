@@ -52,4 +52,10 @@ Please check the video below for HackRF PortaPack Capture/Replay functionality.
   [![HackRF PortaPack Capture/Replay functionality](http://img.youtube.com/vi/Pe30Jvyhmzk/0.jpg)](http://www.youtube.com/watch?v=Pe30Jvyhmzk "HackRF PortaPack Capture/Replay functionality")
 
 > [!NOTE]  
-> If you have an external GPS module attached, and after starting the Capture app you receive a valid GPS signal the CAPTURE will contain GPS meta data too. The filename will get _GEO appended. If you share this recording, it could contain sensitive info. You can remove it by editing the TXT, and removing the GPS data. 
+> (1) If you have an external GPS module attached, and after starting the Capture app you receive a valid GPS signal the CAPTURE will contain GPS meta data too. The filename will get _GEO appended. If you share this recording, it could contain sensitive info. You can remove it by editing the TXT, and removing the GPS data. 
+
+> (2) : Recording weak signals and avoiding DC-related artifacts
+
+When recording weak signals, especially AM signals, it is recommended to capture the desired signal with a small frequency offset from the IQ center frequency.  This helps prevent the signal of interest from overlapping the DC spike that may become visible when the recording is transmitted using Replay. Choose an offset large enough to separate the wanted signal from the DC artifact, while keeping the complete signal bandwidth inside the recorded IQ spectrum.
+
+**Note:** This technique avoids placing the wanted signal directly at DC; it does not remove the DC component itself.
