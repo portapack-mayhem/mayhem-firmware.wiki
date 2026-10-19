@@ -63,3 +63,11 @@ When a new capture file is added to an empty playlist, a new playlist file is cr
 # Settings Persistence
 
 Settings are saved to `tx_replay.ini`.
+
+# High sample-rate Replay and SD-card performance
+High sample-rate Replay requires sufficiently fast SD-card read performance. The required data throughput depends on the IQ sample format:
+<img width="764" height="234" alt="image" src="https://github.com/user-attachments/assets/37ebe972-1d8d-474d-b7a9-015d9818a19e" />
+
+
+<p><span>These values represent the theoretical minimum sustained read throughput, excluding filesystem and processing overhead.</span></p><p><span>Actual performance depends on the SD card, PortaPack hardware, SD interface and firmware implementation. A card's advertised speed or its performance in a PC does not necessarily reflect the throughput achievable on the PortaPack.</span></p><p><span>If Replay reports missed samples or exhibits interrupted playback at high sample rates, consider SD-card read throughput as a possible limiting factor. 
+As a rule of thumb, we recommend using C8 files rather than C16 for Replay at source sample rates of 2 MHz or higher, to reduce the required SD-card read throughput.</span></p></body></html>
