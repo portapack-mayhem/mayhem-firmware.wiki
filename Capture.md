@@ -47,9 +47,7 @@ Pls. find attached some screenshot examples , capturing the same tuned AM MF ban
 (Old process description : )
 Depending on the tuned frequency, (mainly visible in 25k, 32k, 50k and 75k)  we may got a random strange left picture effect -on the screen, it seems not affecting to the recorded files.C16 or .C8 -   with “vertical stripes” , this can be easily corrected, just readjusting the center frequency  some Hz up or down ,  till trying to have full convergence of these vertical red carriers to the central unique one , with +-10Hz steps.
 
-![image](https://github.com/portapack-mayhem/mayhem-firmware/assets/86470699/50cc3ae2-d49e-4700-b6a4-f0f9ef49985e)
-<img width="557" height="368" alt="image" src="https://github.com/user-attachments/assets/8f25e369-b995-4b6e-ad25-bd9d7cb2ffca" />
-
+<img width="557" height="368" alt="image" src="https://github.com/user-attachments/assets/a8484e38-e4c7-4cba-8174-641ce40f749e" />
 
 
 Please check the video below for HackRF PortaPack Capture/Replay functionality.
