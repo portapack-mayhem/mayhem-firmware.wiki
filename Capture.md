@@ -42,6 +42,10 @@ Pls. find attached some screenshot examples , capturing the same tuned AM MF ban
 ![image](https://github.com/portapack-mayhem/mayhem-firmware/assets/86470699/3c9c851f-a311-4411-a2a3-09920ce34797)
 ![image](https://github.com/portapack-mayhem/mayhem-firmware/assets/86470699/d4aa10f5-1155-4924-a35b-c44dd12dc8bc)
 
+## **Note : (this below retuning process description, it is not longer necessary) :**
+ About  +- n x 10 Hz  it is not necessary anymore , after that PR :  [Capture: fix discontinuous IQ samples in low-rate waterfall FFTs- #3390](https://github.com/portapack-mayhem/mayhem-firmware/pull/3390) In fact was an small bug, now solved. ) 
+
+(Old process description : )
 Depending on the tuned frequency, (mainly visible in 25k, 32k, 50k and 75k)  we may got a random strange left picture effect -on the screen, it seems not affecting to the recorded files.C16 or .C8 -   with “vertical stripes” , this can be easily corrected, just readjusting the center frequency  some Hz up or down ,  till trying to have full convergence of these vertical red carriers to the central unique one , with +-10Hz steps.
 
 ![image](https://github.com/portapack-mayhem/mayhem-firmware/assets/86470699/50cc3ae2-d49e-4700-b6a4-f0f9ef49985e)
