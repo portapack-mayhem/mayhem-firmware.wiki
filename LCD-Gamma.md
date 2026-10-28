@@ -21,7 +21,7 @@ If your screen looks washed out or the colors are clearly wrong compared to anot
 2. Check **IPS panel (inversion)**.
 3. Press **Save**. The change applies immediately, no reboot needed.
 
-![Display settings]
+[Display settings]
 
 The **Normally black only** checkbox is the older option (previously labelled "IPS Screen"). It only flips the panel polarity and keeps the TN color curve. When **IPS panel** is checked, **Normally black only** is ignored.
 
