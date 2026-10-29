@@ -1,4 +1,8 @@
 > [!WARNING]
+> The method this app uses is fixed in Android and iOs too. Only works with old os versions. Since PP can't handle two way communication over BLE within a little time frame, it is not possible to fix it. You can use an ESP based solution for recent OS versions.
+
+
+> [!WARNING]
 > Using this app to disrupt or crash other people's devices without their consent may be illegal in your jurisdiction. The **iOs crash** mode explicitly crashes nearby unpatched iOS devices. Use responsibly and only on devices you own or have permission to test.
 
 BLESpam continuously transmits spoofed Bluetooth Low Energy advertisement packets to trigger pairing popups, notifications, or instability on nearby devices. The MAC address and BLE channel (37, 38, or 39) are randomised automatically with each new packet. Each packet is transmitted 4 times before the app moves to the next one.
