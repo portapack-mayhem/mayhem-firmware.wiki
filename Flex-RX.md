@@ -15,6 +15,7 @@ The key items that can be selected with the cursor and changed with the encoder 
 * **Title bar:** The usual items may be changed and displayed.
 * **Frequency:** The default frequency is 931.74 MHz. Adjust to match the local paging network channel.
 * **AMP / LNA / VGA:** Gain controls. Start with AMP off, LNA 24, VGA 24 and adjust based on received signal strength shown in the RSSI indicator.
+* **Config:** Opens the configuration screen (logging, capcode filter, display font) — see [Config screen](#config-screen) below.
 
 ## Common frequencies
 
@@ -66,9 +67,24 @@ The following message types can be decoded:
 
 Numbered Numeric and Special Numeric variants are also supported.
 
+# Config screen
+
+A **Config** button at the top of the screen opens a settings page, much like POCSAG RX. The choices are kept in the app settings and restored the next time the app is opened:
+
+* **Enable Log** — writes each decoded page to `LOGS/FLEX.TXT`, timestamped.
+* **Log Raw Data** — in addition, logs every packet with all of its fields (the serial output format), including system information (BIW). This is the complete capture and is not affected by the capcode filter.
+* **Use Small Font** — shows the message list in the compact 5×8 font, fitting more lines on screen.
+* **Hide Tone Only** — tone-only pages carry no message text and are hidden by default. Uncheck to list them as well.
+* **Filter Mode** — `None`, `Drop` or `Keep`, used together with a **Capcode** value (64-bit, so long addresses fit):
+  * `None` — no filtering (default).
+  * `Drop` — hide the pages addressed to the given capcode.
+  * `Keep` — show only the pages addressed to the given capcode.
+
+> **Note:** The capcode filter affects only the pages shown on screen and the normal log (**Enable Log**). **Log Raw Data** and the USB serial output always keep the complete, unfiltered capture.
+
 # Status bar
 
-The top two rows of the screen show network metadata decoded from BIW words:
+The top two rows of the screen show network metadata decoded from BIW words. An RSSI meter at the top of the screen shows live signal strength.
 
 **Row 1:** `C<cycle>/F<frame> <bitrate> <polarity>  HH:MM:SS UTC+N`
 
@@ -78,7 +94,7 @@ Time is reconstructed from BIW TIME as `Frame-0 time + frame*1.875s + ext_sec*0.
 
 # Settings persistence
 
-The selected frequency is saved automatically and restored the next time the app is opened. Settings are stored in `SETTINGS/rx_flex.ini` on the SD card.
+The selected frequency is saved automatically and restored the next time the app is opened. The Config-screen choices (logging, raw logging, small font, hide tone-only, and the capcode filter mode and value) are saved as well. Settings are stored in `SETTINGS/rx_flex.ini` on the SD card.
 
 # Legal notice
 
