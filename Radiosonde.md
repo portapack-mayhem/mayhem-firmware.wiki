@@ -17,23 +17,25 @@ Receives and decodes telemetry from meteorological radiosondes — weather ballo
 
 The app displays a common set of fields for all sonde types. Fields that are not available for a given sonde type are shown as `...`. Vertical speed is calculated by the app from successive GPS altitude readings and packet timestamps.
 
-| Field | Meteomodem M10 | Meteomodem M20 | Meteomodem M2K2 | Vaisala RS41-SG |
-|-------|:--------------:|:--------------:|:---------------:|:---------------:|
-| Type | ✓ | ✓ | ✓ | ✓ |
-| ID / Serial | ✓ | ✓ | — | ✓ |
-| DateTime | ✓ | ✓ | ✓ | ✓ |
-| Battery voltage | ✓ | ✓ | ✓ | ✓ |
-| Frame number | — | ✓ | — | ✓ |
-| Temperature | ✓ | ✓ | — | ✓ |
-| Humidity | ✓ | ✓ | — | ✓ |
-| Pressure | — | ✓ | — | — |
-| GPS (Lat / Lon / Alt) | ✓ | ✓ | ✓ | ✓ |
-| Vertical speed | ✓ | ✓ | ✓ | ✓ |
+| Field | Meteomodem M10 | Meteomodem M20 | Meteomodem M2K2 | Vaisala RS41-SG | Meteo-Radiy MRZ-N1 / MP3-H1 |
+|-------|:--------------:|:--------------:|:---------------:|:---------------:|:---------------------------:|
+| Type | ✓ | ✓ | ✓ | ✓ | ✓ |
+| ID / Serial | ✓ | ✓ | — | ✓ | ✓ |
+| DateTime | ✓ | ✓ | ✓ | ✓ | ✓ |
+| Battery voltage | ✓ | ✓ | ✓ | ✓ | ✓ |
+| Frame number | — | ✓ | — | ✓ | — |
+| Temperature | ✓ | ✓ | — | ✓ | ✓ |
+| Humidity | ✓ | ✓ | — | ✓ | ✓ |
+| Pressure | — | ✓ | — | — | — |
+| GPS (Lat / Lon / Alt) | ✓ | ✓ | ✓ | ✓ | ✓ |
+| Vertical speed | ✓ | ✓ | ✓ | ✓ | ✓ |
+
+> **Note:** The Meteo-Radiy MRZ-N1 / MP3-H1 (shown as `Meteo-Radiy MRZ`) transmits around 403 MHz and was added in [#3388](https://github.com/portapack-mayhem/mayhem-firmware/pull/3388) (issue [#3309](https://github.com/portapack-mayhem/mayhem-firmware/issues/3309), October 2026). Until the next release it is only in the nightly builds. It has no running frame counter, so the frame-number field stays empty; the GPS time of day stands in for it internally.
 
 ## Checkboxes
 
 * **Log**: Logs received packets to the SD card. A new timestamped file is created each time the app is opened: `LOGS/SONDE_YYYYMMDD_HHMMSS.TXT`. The log contains raw packet bit data and a reception timestamp.
-* **CRC**: Enables CRC checking. When active, packets that fail their checksum are discarded rather than displayed. CRC is supported for M10, M20, and RS41-SG; M2K2 does not have a CRC implementation.
+* **CRC**: Enables CRC checking. When active, packets that fail their checksum are discarded rather than displayed. CRC is supported for M10, M20, RS41-SG and MRZ-N1 / MP3-H1; M2K2 does not have a CRC implementation.
 
 ## Beep on Packet
 
