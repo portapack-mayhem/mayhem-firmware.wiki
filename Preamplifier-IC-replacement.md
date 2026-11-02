@@ -11,7 +11,7 @@ If you find on a strong signal such as an broadcast FM station that you select A
 
 It is possible to replace the damaged IC with simple tools (soldering iron, solder wick). First solder flood the damaged component to remove it, preferably protecting the surrounding. Clean the pads and replace the component: 
 
-<img src="img/preamp-1.jpg" height="400"> 
+<img width="326" height="437" alt="image" src="https://github.com/user-attachments/assets/f56d1636-7079-4253-81af-f8ef26d4df81" />
 
 # TX problems
 
@@ -28,7 +28,7 @@ That you should better not use maximum power set up below 100 MHz .
  and be aware, that it needs medium / advanced solder skills ability.
 
  In case that your Hackrf ONE has a front-end metal shielding part. You will need to remove it , just by mechanical up pressure.
- The top metal shielding part is inserted to many shield can clips, similar to the below drawing : 
+ The top metal shielding part is inserted to many shield can clips, similar to the below pictures : 
 
 <img width="162" height="128" alt="image" src="https://github.com/user-attachments/assets/371e1eb2-2a43-4e82-b9cc-c935ddfc3343" />
 
