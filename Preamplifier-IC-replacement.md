@@ -16,10 +16,16 @@ It is possible to replace the damaged IC with simple tools (soldering iron, sold
 # TX problems
 
 The same component , is used for TX in Hackrf ONE , which also can be damaged. 
+
 Although the MGA-81563 datasheet mention that its operational frequency range is from 100 MHz to 6 GHz. In general, we can transmit quite safely  from HF (> 14 MHz onward) to Microwave area ,but be aware , 
 That you should better not use maximum power set up below 100 MHz . 
-* And of course, prior to any TX with max RF power set up , you should better adjust telescopic antenna to aprox 1/4 of wave length. 
-* And please take special care to not transmit to any low frequency (MF , ex 520 Khz to 1700 Khz )  with maximum power (GAIN 47, RF AMP = 1).Because in those low frequecny conditions, it is very easy to damage the IC . 
+* And of course, prior to any TX with max RF power set up , you should better try to adjust telescopic antenna to aprox 1/4 of wave length (or rough close enough). 
+* And please take special care to not transmit to any low frequency (MF , ex 520 Khz to 1700 Khz )  with maximum power (GAIN 47, RF AMP = 1).Because in those low frequecny conditions, it is very easy to damage the TX IC . 
+
+# REPLACING  MGA-81563
+
+ Due to small SMD size ,and small IC pitch pins , it is highly recommended to use any optical magnifying glass support ,
+ and be aware, that it needs medium / advanced solder skills ability.
 
  Below is an example of the replacement procedure. First remove and clean the pads. This can be done with hot air or normal soldering iron:
 
