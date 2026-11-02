@@ -27,6 +27,15 @@ That you should better not use maximum power set up below 100 MHz .
  Due to small SMD size ,and small IC pitch pins , it is highly recommended to use any optical magnifying glass support ,
  and be aware, that it needs medium / advanced solder skills ability.
 
+ In case that your Hackrf ONE has a front-end metal shielding part. You will need to remove it , just by mechanical up pressure.
+ The top metal shielding part is inserted to many shield can clips, similar to the below drawing : 
+
+<img width="162" height="128" alt="image" src="https://github.com/user-attachments/assets/371e1eb2-2a43-4e82-b9cc-c935ddfc3343" />
+
+ 
+<img width="592" height="297" alt="image" src="https://github.com/user-attachments/assets/32add265-ec8c-483d-9abc-2138de2ea0e3" />
+
+
  Below is an example of the replacement procedure. First remove and clean the pads. This can be done with hot air or normal soldering iron:
 
 ![image](https://github.com/portapack-mayhem/mayhem-firmware/assets/1091420/28bdbccc-ba8a-4016-bdd9-fc8ce7db4d59)
@@ -34,4 +43,6 @@ That you should better not use maximum power set up below 100 MHz .
 For the orientation, you could use the text of the chip itself. It should be "up", pointing to the antenna jack of the HackRF:
 
 ![image](https://github.com/portapack-mayhem/mayhem-firmware/assets/1091420/b6ccd68b-e261-4810-8e0f-dea8a2ff5b95)
+
+Once tested that the new replaced IC works well , do not forget to attach the top metal shielding , inserting correctly that part to all shield can clips.
 
