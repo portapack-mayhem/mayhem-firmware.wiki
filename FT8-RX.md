@@ -48,3 +48,22 @@ The Goertzel bank takes almost all of the baseband core: the CPU counter reads a
 ## Settings Persistence
 
 Frequency and gains are saved to `rx_ft8.ini` on the SD card when **App Settings** is enabled in the global [Settings](Settings#app-settings) menu.
+
+## Map
+
+<!-- screenshot: map with stations and lines -->
+
+The globe button at the right of the second line opens a map of the stations heard. Every decoded message that ends in a 4-character Maidenhead locator (for example `CQ PA3XYZ JO21`) puts that station on the map; reports and `RR73` do not.
+
+* **QTH**: your own locator, 4 characters (field and square, for example `JO21`). With a QTH set, your station is marked and a direct line is drawn to each station heard; the list then also shows distance and bearing. Saved with the app settings.
+* **-** / **+**: zoom out / in. Drag a finger over the map to pan.
+* **Clear**: empties the list of stations heard.
+* The list below the map shows the stations: callsign, grid, country (from the callsign prefix) and, with a QTH set, distance in km and bearing in degrees. It keeps the last 24 stations; the header then reads `LAST` instead of `HEARD`. Scroll the list with the encoder.
+
+Select a station in the list to see its details: **Grid**, **Country**, **Distance** and **Bearing** (great-circle, with a QTH set), **Freq** (the audio frequency of its last decode) and **Type** (`CQ` or a reply).
+
+The lines on the map are straight lines on the map's projection, not great-circle paths; a line that crosses the 180° meridian is split at the edge. Distance and bearing are great-circle values.
+
+The map uses the light world map `world_map_2048.bin` in the `/ADSB/` folder on the SD card (it is part of the SD card content). Without it the app shows *No map*.
+
+New stations appear on the map once per 15-second slot, after the slot's decodes.
