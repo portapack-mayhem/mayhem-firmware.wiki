@@ -42,6 +42,10 @@ Map View.  The map can be zoomed in or out by moving the cursor down to the map 
 
 ![Map View](https://i.ibb.co/SrD1gbv/SCR-0007.png)
 
+**Moving the map:** with the cursor on the map, the arrow keys move it in steps, so you can look around freely instead of only zooming. The item being followed (the selected aircraft, vessel, station or sonde) keeps its marker at its real position while the map is moved, and moves on it as new positions come in. The map no longer follows the item once you have moved it.
+
+The coordinate picker (where you enter a latitude/longitude) is not affected: there the arrow keys still move between the fields.
+
 A/C Details
 
 ![A/C Details](https://i.ibb.co/SRq38gJ/SCR-0008.png)
