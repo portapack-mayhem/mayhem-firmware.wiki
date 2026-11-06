@@ -30,7 +30,7 @@ Writes a file containing debug information (persistent memory contents, firmware
 
 ## Ext Module
 
-Displays information about a connected PortaPack expansion module (PPMod) communicating over I2C. Shows the module name, firmware version, and a list of apps provided by the module. If no module is connected, the screen shows "No module connected". The display updates once per second.
+Displays information about a connected PortaPack expansion module (PPMod) communicating over I2C. Shows the module name, firmware version, and a list of apps provided by the module. The list scrolls, so a module can offer more than five apps; a read that fails now and then while the list is being fetched is retried instead of leaving the list empty. If no module is connected, the screen shows "No module connected". The display updates once per second.
 
 ## ExtSensor
 
