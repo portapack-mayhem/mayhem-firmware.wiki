@@ -43,6 +43,7 @@ Receiver apps decode, display, or log radio signals. The list below covers all r
 | [Tetra RX](Tetra-RX) | Decodes TETRA (Terrestrial Trunked Radio) downlink: network parameters, frame structure and call-control events (external app) |
 | [Time Sink](Time-Sink) | Time-domain waveform viewer (oscilloscope): plots the I component of the IQ stream |
 | [TPMS RX](TPMS-Rx) | Decodes Tire Pressure Monitoring System (TPMS) sensor transmissions at 315 / 433.9 MHz |
+| [VDL2 RX](VDL2-RX) | Receives VHF Data Link mode 2 (VDL2) aircraft datalink and ACARS messages; lists aircraft by ICAO address with registration, flight and frame counts, plus ground stations (external app) |
 | [VOR RX](VOR-RX) | Decodes VHF Omnidirectional Range (VOR) aviation navigation beacons (108–117.95 MHz) and shows the bearing to/from the station |
 | [Weather](Weather) | Decodes wireless weather station sensors (26 protocols; temperature, humidity) |
 | [WeatherFax (WeFax)](WeatherFax) | Receives HF weather fax (radiofax) image broadcasts |
