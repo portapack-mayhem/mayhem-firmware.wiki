@@ -259,6 +259,7 @@
 * [Encoder Dial](Settings#encoder-dial)
 * [Freq. Correct](Settings#freqcorrect)
 * [Hard Reset](Settings#hard-reset)
+* [LCD Gamma](LCD-Gamma)
 * [Menu Color](Settings#menu-color)
 * [P.Mem Mgmt](Settings#pmemory-mgmt)
 * [Radio](Settings#radio)
