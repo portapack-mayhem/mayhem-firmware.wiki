@@ -26,4 +26,4 @@ Each application icon has a color indicating its implementation status:
 
 ## External Apps
 
-External apps (`.ppma` files) are placed in the `APPS/` folder on the SD card. Their version must match the currently running firmware. Developers may move lesser-used or incomplete apps from internal flash to external to free up space for new applications
+[External apps](External-apps-informations) (`.ppma` files) are placed in the `APPS/` folder on the SD card. Their version must match the currently running firmware. Developers may move lesser-used or incomplete apps from internal flash to external to free up space for new applications. See [External apps informations](External-apps-informations) for how they work, and [Create a Simple External App](Create-a-simple-external-app) to build one.
