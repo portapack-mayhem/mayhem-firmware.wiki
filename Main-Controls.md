@@ -68,3 +68,17 @@ A good starting point for most signals is: **AMP off, LNA 16, VGA 16**. Increase
 | **Gain** | TX VGA | 0 – 47 dB | 1 dB |
 
 The TX amp is shown as `0` or `14` in TX apps.
+
+
+## Global gestures
+
+Two d-pad chord gestures work in every app, so you can navigate without the touchscreen. They are handled globally:
+
+| Gesture | Action |
+|---------|--------|
+| **Left + Up** | Back — go back one screen (like the status-bar back button) |
+| **Left + Down** | Home — return straight to the main menu from any app |
+
+Hold the two keys together (the d-pad rocker tilts cleanly into the corner). Each gesture fires once per press, not repeatedly while held. A view that handles Back itself — for example to leave a sub-mode — gets it first; otherwise Back goes up one screen.
+
+Chord gestures can be switched on or off under **Settings → Buttons** (the "Button Speed" screen) with the **Chord gestures** option. The screen there shows the reminder `Left+Up=Back  Left+Down=Home`.
