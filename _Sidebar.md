@@ -126,6 +126,7 @@
 * [Tetra RX](Tetra-RX)
 * [Time Sink](Time-Sink)
 * [TPMS RX](TPMS-RX)
+* [VDL2 RX](VDL2-RX)
 * [VOR RX](VOR-RX)
 * [Weather](Weather)
 * [WeFax](WeatherFax)
