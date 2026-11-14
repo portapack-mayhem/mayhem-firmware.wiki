@@ -55,6 +55,8 @@ Adjusts the response time when a button is held down. Three options can each be 
 * Repeat speed — how quickly the held button repeats
 * Long press delay — how long a button must be held to trigger a long-press action
 
+The **Chord gestures** option (ON/OFF) enables or disables the global d-pad shortcuts **Left+Up = Back** and **Left+Down = Home**. See [Global gestures](Main-Controls#global-gestures).
+
 ## Calibration
 ![SCR_0036](https://github.com/portapack-mayhem/mayhem-firmware/assets/129641948/8ffcbfde-6261-4d64-a1ce-5704f8f8b741)
 
