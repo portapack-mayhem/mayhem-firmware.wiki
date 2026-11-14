@@ -146,6 +146,12 @@ Press **Erase sel.** to carry out the selected actions, or **No** to cancel and 
 > [!WARNING]
 > This permanently deletes the selected files and settings. Use it when apps misbehave after a firmware update (for example, external apps that no longer match the firmware version).
 
+## LCD Gamma
+
+An external app in the Settings menu for tuning the colours of the 240×320 LCD (custom gamma and VCOM), with live test patterns, presets and an easy/advanced mode. It works together with the **IPS panel** option under [Display](#display). See the full [LCD Gamma](LCD-Gamma) page for details. Only for 240×320 ILI9341 panels (H1, H2, H4M); on 320×480 displays it does nothing.
+
+This is an [external app](External-apps-informations) (`.ppma` file on the SD card) and appears in the Settings menu.
+
 ## Menu Color
 The Menu Color app can be used to change the background color scheme of the app menu buttons from the default grey to suit your preference.
 
