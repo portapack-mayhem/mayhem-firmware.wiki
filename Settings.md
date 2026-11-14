@@ -103,7 +103,12 @@ Note that it takes about a second to save the time when the Save button is press
 <img width="240" height="320" alt="SCR_0043" src="https://github.com/user-attachments/assets/ae0edabb-c407-4b48-b02e-67661435b665" />
 
 
-An IPS Screen checkbox is available — enable this if your PortaPack has an IPS display panel, and reboot to apply.
+Two checkboxes affect IPS panels:
+
+* **IPS panel (inversion)** — proper support for IPS glass (display inversion plus an IPS colour curve). Enable this if your PortaPack has an IPS display; it applies immediately, no reboot needed, and fixes the washed-out, low-contrast look that IPS panels have on the default settings.
+* **Normally black only** (previously labelled "IPS Screen") — the older option; it only flips the panel polarity and keeps the TN colour curve. It is ignored when **IPS panel** is checked.
+
+For fine colour and gamma tuning, use the [LCD Gamma](LCD-Gamma) app (also in the Settings menu).
 
 
 ## Encoder Dial
