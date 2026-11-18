@@ -10,7 +10,9 @@ The **EPIRB RX** application receives and decodes **ELT/EPIRB/PLB** [COSPAS/SARS
 This is an [external app](External-apps-informations) (`.ppma` file on the SD card).
 
 ## 🆘 Beacons
-The **EPIRB RX** application decodes 406 MHz distress beacon transmissions from EPIRBs (Emergency Position-Indicating Radio Beacons), PLBs (Personal Locator Beacons), and ELTs (Emergency Locator Transmitters).
+The **EPIRB RX** application decodes FGB (First Generation Beacon) 406 MHz distress beacon transmissions from EPIRBs (Emergency Position-Indicating Radio Beacons), PLBs (Personal Locator Beacons), and ELTs (Emergency Locator Transmitters).
+
+Note : The EPIRB Tx App can handle both FGB/SGB (First and Second Generation Beacon) . SGB  stands for Second Generation Beacon, it's for new Cospas/Sarsat frames that use a different modulation (DSS/OQPSK). Portapack doesn't have the enough MCU resources to decode SGB at this point,so our Mayhem EPIRB Rx app only decodes FBG.
 
 COSPAS/SARSAT [emergency beacons](https://www.sarsat.noaa.gov/emergency-406-beacons/) are used in boats (**EPIRB**), planes (**ELT**) or by individuals (**PLB**) to support Search And Rescue (**SAR**) operations by helping to locate accident sites.<br>
 
