@@ -21,6 +21,7 @@ Receiver apps decode, display, or log radio signals. The list below covers all r
 | [FPV Detect](FPV-Detect) | Detects FPV drone video transmitters in the 5.8 GHz band |
 | [FT8 RX](FT8-RX) | Decodes FT8 on the HF bands: callsigns, grid locators and reports, with the audio frequency of each decode |
 | [gfxEQ](gfxEQ) | Graphic equaliser-style spectrum display for audio signals |
+| [Horus RX](Horus-RX) | Decodes Horus Binary telemetry from high-altitude balloons and amateur radiosondes (e.g. RS41 running rs41-nfw): callsign, GPS position, altitude, speed and sensors, with a map view (external app) |
 | [Level](Level) | Simple RSSI level meter for measuring received signal strength at a given frequency |
 | [Looking Glass](Looking-Glass) | Wideband spectrum sweep: scans up to several hundred MHz and displays a waterfall |
 | [Meteor LRPT](Meteor) | Decodes Meteor-M2 series weather satellite LRPT image transmissions near 137 MHz (external app) |
