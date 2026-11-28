@@ -105,6 +105,7 @@
 * [FPV-Detect](FPV-Detect)
 * [FT8 RX](FT8-RX)
 * [gfxEQ](gfxEQ)
+* [Horus RX](Horus-RX)
 * [Level](Level)
 * [Meteor](Meteor)
 * [Morse RX](Morse-RX)
