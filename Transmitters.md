@@ -1,6 +1,6 @@
 
 > [!TIP]
-**Apps in this category: 37**
+> **Apps in this category: 37**
 
 > **Before you transmit, know your local laws. HackRF One has not been tested for compliance with regulations governing the transmission of radio signals. You are responsible for using your HackRF One legally.**
 
