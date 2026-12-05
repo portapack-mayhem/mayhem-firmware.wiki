@@ -1,3 +1,5 @@
+**Apps in this category: 37**
+
 > **Before you transmit, know your local laws. HackRF One has not been tested for compliance with regulations governing the transmission of radio signals. You are responsible for using your HackRF One legally.**
 
 Transmitter apps generate and broadcast RF signals. The list below covers all transmitter apps currently in Mayhem.
