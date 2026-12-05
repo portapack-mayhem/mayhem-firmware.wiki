@@ -49,6 +49,7 @@ Receiver apps decode, display, or log radio signals. The list below covers all r
 | [Weather](Weather) | Decodes wireless weather station sensors (26 protocols; temperature, humidity) |
 | [WeatherFax (WeFax)](WeatherFax) | Receives HF weather fax (radiofax) image broadcasts |
 | [WMBus RX](WMBus-RX) | Decodes Wireless M-Bus (wM-Bus) utility meter telemetry at 868 MHz (S / T / C modes) — water, gas, heat and electricity meters |
+| [WSPR RX](WSPR-RX) | Receives and decodes WSPR (Weak Signal Propagation Reporter) beacons: callsign, Maidenhead grid locator, reported power (dBm) and SNR, with a per-station history (external app) |
 
 ## HackRF Receive Power Limits
 
