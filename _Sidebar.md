@@ -132,6 +132,7 @@
 * [Weather](Weather)
 * [WeFax](WeatherFax)
 * [WMBus RX](WMBus-RX)
+* [WSPR RX](WSPR-RX)
 </details>
 
 <details><summary>📤 <b><a href="Transmitters">Transmitters</a></b></summary>
