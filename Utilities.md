@@ -3,7 +3,7 @@ The Utilities category contains tools and helper applications. Apps marked with 
 * [Antenna Length](https://github.com/portapack-mayhem/mayhem-firmware/wiki/antennas) ⬡ — Calculates antenna lengths for common antenna types.
 * [Calculator](https://github.com/portapack-mayhem/mayhem-firmware/wiki/Calculator) ⬡ — General-purpose calculator.
 * [Cart Lock](https://github.com/portapack-mayhem/mayhem-firmware/wiki/Cart-Lock) ⬡ — Shopping cart lock transmitter.
-| [CW Studio](CW-Studio) | Offline Morse (CW) listening/copy trainer — adjustable character and effective (Farnsworth) speed, with WAV export; no radio |
+* [CW Studio](https://github.com/portapack-mayhem/mayhem-firmware/wiki/CW-Studio) — Offline Morse (CW) learning studio: codebook, copy drill, fist coach, QSO phrases and WAV practice export.
 * [Debug](https://github.com/portapack-mayhem/mayhem-firmware/wiki/Debug) — Hardware and software diagnostic tools.
 * [File Manager](https://github.com/portapack-mayhem/mayhem-firmware/wiki/File-manager) — Browse, copy, move, rename and delete files on the SD card.
 * [Flash Utility](https://github.com/portapack-mayhem/mayhem-firmware/wiki/Flash-Utility) — Flash firmware images stored on the SD card.
