@@ -1,3 +1,5 @@
+
+> [!TIP]
 **Entries in this menu: 16**
 
 The Debug menu provides hardware diagnostics, memory inspection tools, and developer utilities. Some items are built-in; others are external apps (`.ppma`) that load dynamically from the SD card and appear in the Debug menu automatically when the SD card is present.
