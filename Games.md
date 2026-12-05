@@ -6,7 +6,6 @@ Mayhem includes several games and visual demos playable directly on the PortaPac
 | [Battleship](Battleship) | Two-player naval strategy game played over RF between two PortaPack devices using POCSAG2 |
 | [Blackjack](Blackjack) | Classic casino card game against an automated dealer |
 | [Breakout](Breakout) | Classic brick-breaking arcade game |
-| [CW Studio](CW-Studio) | Offline Morse (CW) listening/copy trainer — adjustable character and effective (Farnsworth) speed, with WAV export; no radio |
 | [Digital Rain](Digital-Rain) | Matrix-style falling character screensaver — no interaction, press back to exit |
 | [Dino Game](Dino-Game) | Endless runner — jump and duck to avoid obstacles |
 | [Doom](Doom) | Port of the classic first-person shooter |
