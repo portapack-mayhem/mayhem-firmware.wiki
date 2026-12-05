@@ -2,16 +2,17 @@
 
 The main menu is organized into the following categories:
 
-* [[Receivers|Receivers]]
-* [[Transmitters|Transmitters]]
-* [[Transceivers|Transceivers]]
+* [[Receivers|Receivers]] — 46 apps
+* [[Transmitters|Transmitters]] — 37 apps
+* [[Transceivers|Transceivers]] — 3 apps
 * [[Recon]]
 * [[Capture]]
 * [[Replay]]
 * [[Remote]]
 * [[Looking-Glass|Looking Glass]]
-* [[Utilities]]
-* [[Games]]
+* [[Utilities]] — 20 apps
+  * [[Debug]] — 16 entries
+* [[Games]] — 12 apps
 * [[Settings]]
 * [[HackRF]]
 
