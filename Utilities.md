@@ -1,6 +1,6 @@
 
 > [!TIP]
-**Apps in this category: 20**
+> **Apps in this category: 20**
 
 The Utilities category contains tools and helper applications. Apps marked with ⬡ are external apps stored as `.ppma` files on the SD card and must match the currently running firmware version.
 
