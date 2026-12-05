@@ -235,6 +235,7 @@
 * [Battleship](Battleship)
 * [Blackjack](Blackjack)
 * [Breakout](Breakout)
+* [CW Studio](CW-Studio)
 * [Digital Rain](Digital-Rain)
 * [Dino Game](Dino-Game)
 * [Doom](Doom)
