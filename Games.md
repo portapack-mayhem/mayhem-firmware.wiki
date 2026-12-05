@@ -1,3 +1,5 @@
+**Apps in this category: 12**
+
 Mayhem includes several games and visual demos playable directly on the PortaPack without any radio activity.
 
 | App | Description |
