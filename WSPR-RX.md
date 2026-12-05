@@ -52,7 +52,7 @@ WSPR transmissions are strictly aligned to even UTC minutes and each lasts ~110.
 
 # Protocol details
 
-WSPR is a 4-FSK mode at ~1.4648 baud with ~5.86 Hz tone spacing, occupying only about 6 Hz of bandwidth inside a 200 Hz sub-band. A message packs the callsign, 4-character grid and power into 50 bits, adds convolutional FEC and is sent over 162 symbols in one two-minute slot. The app runs the radio at a wide sample rate and lets the baseband narrow down to the 1.4–1.6 kHz WSPR sub-band for the decoder.
+WSPR is a 4-FSK mode at 1.4648 baud; its four tones are spaced 1.4648 Hz apart, so a single signal occupies only about 6 Hz of bandwidth and many fit inside the 200 Hz WSPR window (1.4–1.6 kHz in the audio passband). A message packs the callsign, 4-character grid and power into 50 bits, adds convolutional FEC and is sent as 162 symbols in one two-minute slot (about 111 s of transmission).
 
 # Settings persistence
 
