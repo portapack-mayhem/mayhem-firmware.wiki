@@ -1,3 +1,5 @@
+**Apps in this category: 3**
+
 The **Transceiver** category contains apps that can both transmit and receive — operating in half-duplex mode (one direction at a time).
 
 ## Apps
