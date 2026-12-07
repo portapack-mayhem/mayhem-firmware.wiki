@@ -4,7 +4,12 @@
 
 # Wav Viewer
 
-The Wav Viewer app can be used to view and play back 8-bit unsigned or 16-bit signed mono WAV files. Sample WAV files may be found in the `WAV/` folder of the SD card, and WAV files captured using the Audio app will be placed in the `AUDIO/` folder.
+The Wav Viewer app can be used to view and play back 8-bit unsigned or 16-bit signed mono WAV files. 
+Sample WAV files may be found in the `WAV/` folder of the SD card, and WAV files captured using the Audio app will be placed in the `AUDIO/` folder.
+
+(The `AUDIO/` folder is also used by Mayhem to store demodulated audio recordings from Audio App , typically: WFM: 48 kHz, NFM: 24 kHz, AM:  12 kHz.)
+
+Compatible mono recordings can be used directly in WAV Viewer and Soundboard without prior conversion.
 
 This is an [external app](External-apps-informations) (`.ppma` file on the SD card).
 
