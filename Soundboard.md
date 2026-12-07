@@ -13,7 +13,7 @@ Files must be mono and either 8-bit unsigned PCM or 16-bit signed PCM. The input
 
 See the Supported Audio Formats section below for detailed specifications.
 
-## Supported Audio Formats
+# Supported Audio Formats
 
 Soundboard shares the AudioTX processing architecture and supported WAV file formats with WAV Viewer.
 
