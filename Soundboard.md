@@ -85,13 +85,15 @@ The bandwidth field in the TX bar sets the FM channel bandwidth (deviation), not
 
 # Preparing WAV Files
 
-Files must be mono, 8-bit unsigned or 16-bit signed PCM, sampled at 24,000–48,000 Hz. The included sample files are 48,000 Hz / 8-bit. A quick conversion with `sox`:
+Files must be mono, 8-bit unsigned or 16-bit signed PCM,
+with input sample rates from 8 kHz to 96 kHz.
 
-```
-for f in ./*.wav; do sox "$f" -r 48000 -c 1 -b 8 --norm "conv/$f"; done
-```
+The included sample files are 48 kHz / 8-bit PCM.
 
-In Audacity: mix down to mono via **Tracks → Mix → Mix Stereo Down to Mono**, then export as **Other Uncompressed Files** with Header **WAV (Microsoft)** and Encoding **Unsigned 8-bit PCM**.
+For new audio files, 48 kHz / 16-bit PCM mono is recommended.
+
+For detailed conversion instructions using Audacity or ffmpeg,
+see [Creating Compatible WAV Files](https://github.com/portapack-mayhem/mayhem-firmware/wiki/Wav-viewer#creating-compatible-wav-files).
 
 # Settings Persistence
 
