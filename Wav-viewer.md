@@ -11,12 +11,29 @@ This is an [external app](External-apps-informations) (`.ppma` file on the SD ca
 ## Creating Compatible WAV Files
 
 Using a PC, WAV files can be converted from existing audio using Audacity or ffmpeg:
+
+### Using ffmpeg
 ```bash
 # 8-bit unsigned mono, 48000 Hz
 ffmpeg -i lovely_music.mp3 -ar 48000 -ac 1 -acodec pcm_u8 lovely_music.wav
 
 # 16-bit signed mono, 48000 Hz
 ffmpeg -i lovely_music.mp3 -ar 48000 -ac 1 -acodec pcm_s16le lovely_music.wav
+```
+### Using Audacity
+```bash
+To create a compatible WAV file:
+
+1. Open or import your audio file.
+2. If the source is stereo, convert it to mono using **Tracks → Mix → Mix Stereo Down to Mono**.
+3. Select **File → Export Audio**.
+4. Select WAV (Microsoft) as the file format.
+5. Select Mono as the channel configuration.
+6. Select a sample rate between 8,000 and 96,000 Hz (48,000 Hz recommended).
+7. Select one of the following encodings:
+   - Unsigned 8-bit PCM.
+   - Signed 16-bit PCM (recommended).
+8. Save the WAV file to the SD card, for example in the `WAV/` folder.
 ```
 ## Supported Audio Formats
 
