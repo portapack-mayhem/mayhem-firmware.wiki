@@ -47,15 +47,19 @@ WAV Viewer supports the following audio file specifications on both HackRF ONE a
 | 88.2 kHz | 48 kHz | Fractional downsampling |
 | 96 kHz | 48 kHz | Downsampling ×2 |
 
-Input audio is internally resampled to 48 kHz and reproduced on both headphone channels.
+Input audio is internally resampled to a fixed output sample rate of 48 kHz and reproduced on both headphone channels.
 
-For best audio quality, 48 kHz, 16-bit PCM mono is recommended.
+Although WAV files with sample rates up to 96 kHz are supported, this does not imply an audio bandwidth of 48 kHz. The internal I2S audio interface operates at 48 ksps, with a theoretical Nyquist frequency of 24 kHz. The actual audio bandwidth also depends on the audio codec and analog filtering.
+
+The internal resampling process uses the original AudioTX Q16 fixed-point algorithm, which is computationally efficient but does not incorporate advanced interpolation or anti-aliasing filters.
+
+For best audio quality, 48 kHz, 16-bit PCM mono is the recommended format, as it avoids internal sample rate conversion and minimizes quantization noise compared to 8-bit PCM.
 
 Stereo, 24-bit PCM, 32-bit PCM and compressed audio files must be converted to a supported format.
 
 WAV Viewer plays audio locally without enabling RF transmission.
 
-Validated on HackRF ONE and PRO with [PR #3451](https://github.com/portapack-mayhem/mayhem-firmware/pull/3451).
+Validated on HackRF ONE (WM8731 and AK4951) and HackRF PRO (WM8731) with [PR #3451](https://github.com/portapack-mayhem/mayhem-firmware/pull/3451).
 
 
 > [!NOTE]
