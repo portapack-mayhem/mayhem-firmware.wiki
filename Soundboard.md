@@ -9,7 +9,9 @@ This is an [external app](External-apps-informations) (`.ppma` file on the SD ca
 
 WAV files are loaded from the `WAV/` directory on the SD card. Up to 50 files are shown per page; use the `<=` and `=>` buttons to navigate between pages. The current page number and total files on that page are shown above the list.
 
-Files must be mono and either 8-bit unsigned PCM or 16-bit signed PCM. The sample rate is read automatically from the WAV header — files sampled between 24,000 and 48,000 Hz work reliably. Stereo files and other bit depths are silently skipped.
+Files must be mono and either 8-bit unsigned PCM or 16-bit signed PCM. The input sample rate is automatically read from the WAV header. Sample rates from 8 kHz to 96 kHz are supported.
+
+See the Supported Audio Formats section below for detailed specifications.
 
 # Controls
 
