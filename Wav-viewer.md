@@ -80,7 +80,7 @@ Validated on HackRF ONE (WM8731 and AK4951) and HackRF PRO (WM8731) with [PR #34
 
 
 > [!NOTE]
-> Only **mono** WAV files with **8-bit unsigned** or **16-bit signed** PCM encoding are supported (as indicated in above table). Stereo or other formats will show an error on load.
+> Only **mono** WAV files with **8-bit unsigned** or **16-bit signed** PCM encoding are supported (as indicated in the table above). Stereo or other formats will show an error on load.
 
 
 ## File Information Displayed
