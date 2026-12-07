@@ -78,8 +78,10 @@ Validated on HackRF ONE (WM8731 and AK4951) and HackRF PRO (WM8731) with [PR #34
 |---|---|
 | Modulation | FM |
 | Bandwidth | 1.75 MHz (baseband) |
-| Sample rate | Read from WAV header |
+| WAV input sample rate | Read automatically from WAV header |
+| Internal audio monitoring sample rate | Fixed at 48 kHz |
 | TX gain | 0–47 dB (LNA), 0/14 dB (AMP) |
+
 
 The bandwidth field in the TX bar sets the FM channel bandwidth (deviation), not the WAV sample rate. The sample rate is applied automatically from the file header.
 
