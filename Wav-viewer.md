@@ -33,6 +33,20 @@ WAV Viewer supports the following audio file specifications on both HackRF ONE a
 | Internal Audio output sample rate | Fixed at 48 kHz |
 | Audio codecs | WM8731 and AK4951 |
 
+| WAV input sample rate | Internal audio output sample rate | Processing |
+| --- | --- | --- |
+| 8 kHz | 48 kHz | Upsampling ×6 |
+| 11.025 kHz | 48 kHz | Fractional upsampling |
+| 12 kHz | 48 kHz | Upsampling ×4 |
+| 16 kHz | 48 kHz | Upsampling ×3 |
+| 22.05 kHz | 48 kHz | Fractional upsampling |
+| 24 kHz | 48 kHz | Upsampling ×2 |
+| 32 kHz | 48 kHz | Upsampling ×1.5 |
+| 44.1 kHz | 48 kHz | Fractional upsampling |
+| 48 kHz | 48 kHz | 1:1 (no resampling) |
+| 88.2 kHz | 48 kHz | Fractional downsampling |
+| 96 kHz | 48 kHz | Downsampling ×2 |
+
 Input audio is internally resampled to 48 kHz and reproduced on both headphone channels.
 
 For best audio quality, 48 kHz, 16-bit PCM mono is recommended.
