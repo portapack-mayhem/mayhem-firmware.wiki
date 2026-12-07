@@ -47,7 +47,7 @@ WAV Viewer supports the following audio file specifications on both HackRF ONE a
 | Bit depth | 8-bit unsigned or 16-bit signed PCM |
 | Input sample rate | 8 kHz to 96 kHz |
 | Tested sample rates (kHz) | 8, 11.025, 12, 16, 22.05, 24, 32, 44.1, 48, 88.2, 96 |
-| Internal Audio output sample rate | Fixed at 48 kHz |
+| Internal audio output sample rate | Fixed at 48 kHz |
 | Audio codecs | WM8731 and AK4951 |
 
 | WAV input sample rate | Internal audio output sample rate | Processing |
