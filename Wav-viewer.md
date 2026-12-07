@@ -33,7 +33,7 @@ To create a compatible WAV file:
 7. Select one of the following encodings:
    - Unsigned 8-bit PCM.
    - Signed 16-bit PCM (recommended).
-8. Save the WAV file to the SD card, for example in the `AUDIO/` or `WAV/` folders.
+8. Save the WAV file to the SD card, for example in either the `AUDIO/` or `WAV/` folder.
 ```
 ## Supported Audio Formats
 
