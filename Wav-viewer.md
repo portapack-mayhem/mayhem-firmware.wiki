@@ -18,9 +18,35 @@ ffmpeg -i lovely_music.mp3 -ar 48000 -ac 1 -acodec pcm_u8 lovely_music.wav
 # 16-bit signed mono, 48000 Hz
 ffmpeg -i lovely_music.mp3 -ar 48000 -ac 1 -acodec pcm_s16le lovely_music.wav
 ```
+## Supported Audio Formats
+
+WAV Viewer supports the following audio file specifications on both HackRF ONE and PRO:
+
+| Parameter | Specification |
+| --- | --- |
+| File format | WAV (.wav) |
+| Audio encoding | Uncompressed PCM |
+| Channels | Mono |
+| Bit depth | 8-bit unsigned or 16-bit signed PCM |
+| Input sample rate | 8 kHz to 96 kHz |
+| Tested sample rates (kHz) | 8, 11.025, 12, 16, 22.05, 24, 32, 44.1, 48, 88.2, 96 |
+| Internal Audio output sample rate | Fixed at 48 kHz |
+| Audio codecs | WM8731 and AK4951 |
+
+Input audio is internally resampled to 48 kHz and reproduced on both headphone channels.
+
+For best audio quality, 48 kHz, 16-bit PCM mono is recommended.
+
+Stereo, 24-bit PCM, 32-bit PCM and compressed audio files must be converted to a supported format.
+
+WAV Viewer plays audio locally without enabling RF transmission.
+
+Validated on HackRF ONE and PRO with [PR #3451](https://github.com/portapack-mayhem/mayhem-firmware/pull/3451).
+
 
 > [!NOTE]
-> Only **mono** WAV files with **8-bit unsigned** or **16-bit signed** PCM encoding are supported. Stereo or other formats will show an error on load.
+> Only **mono** WAV files with **8-bit unsigned** or **16-bit signed** PCM encoding are supported (as indicated in above table). Stereo or other formats will show an error on load.
+
 
 ## File Information Displayed
 
