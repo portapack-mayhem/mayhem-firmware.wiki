@@ -96,6 +96,14 @@ There are three option filters in that Secondary settings:
  
 > ![image](https://github.com/portapack-mayhem/mayhem-firmware/assets/86470699/88ef7389-d7c0-47a8-84ed-05d836879af5)
 
+
+**Stereo and RDS:**
+
+* **Stereo:** a **MONO / STEREO** selector in the WFM secondary settings. In STEREO it uses the 19 kHz pilot tone to recover the left/right channels. A stereo indicator shows `ST NN%` in green when the pilot is locked (NN = stereo blend), `ST --` when STEREO is selected but no lock is found, and nothing in MONO. The choice is remembered (`wfm_stereo`).
+* **RDS:** when the station carries RDS on its 57 kHz subcarrier, the app shows the station's **Programme Service name (PS)** (short station name, in cyan), the **PI code** (`RDS PI:`) and the scrolling **Radio Text**. The RDS decoder resets automatically when you retune.
+* **Stereo recording:** in STEREO mode the WFM recording is written as a 2-channel (stereo) WAV; in MONO it stays single-channel.
+
+
 ### **SPEC**
 
 The spectrum Secondary Items allows the view of the RF spectrum with different setting for maximum bandwidth shown:
@@ -125,7 +133,8 @@ That below example is calibrating H2+ old r6 version (max2837) that has 31 steps
 * **CTCSS:** This Continuous Tone Coded Squelch System is a display at the end of the secondary information line. It is used by many systems and standardised by EIA/TIA, with a description [here.](https://en.wikipedia.org/wiki/Continuous_Tone-Coded_Squelch_System ) In the NFM mode in Audio app, the tone field is increased from 11 to 14 characters.
 Now , the CTCSS tone frequency and CTCSS code numbers are displayed at once (if a matching freq was found in the tone_key table). See the Annex to this document below. It should be noted that most of the time the display is jumping around and only clearly displays the received tone when there is a gap in the voice and the Signal is of good quality. 
 
-* **Record:** The record button if selected will show the record file name, % of the SD Card used, and at the end of the line is the total recording time available left on the SD card and this decrements when recording. The file name of the recorded 16-bit mono WAV file includes the date, time, and radio tuning frequency.  The WAV file sampling rate depends on the receiver mode; 48KHz for WFM, 24KHz for NFM, or 12KHz for AM.
+* **Record:** The record button if selected will show the record file name, % of the SD Card used, and at the end of the line is the total recording time available left on the SD card and this decrements when recording. The file name of the recorded 16-bit WAV file includes the date, time, and radio tuning frequency.  The WAV file sampling rate depends on the receiver mode; 48KHz for WFM, 24KHz for NFM, or 12KHz for AM. WFM recordings are mono, or 2-channel stereo when STEREO mode is active.
+
 
 ## CTCSS Tone List
 
