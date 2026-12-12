@@ -17,7 +17,7 @@ Receiver apps decode, display, or log radio signals. The list below covers all r
 | [APRS RX](APRS-RX) | Decodes APRS position reports and messages on 144.800 MHz (EU) / 144.390 MHz (US) |
 | [Audio](Audio-Receivers) | General-purpose audio receiver: AM, NFM, WFM, DSB, LSB, USB |
 | [BLE RX](Bluetooth-Low-Energy-Receiver) | Scans and decodes Bluetooth Low Energy 2.4 GHz advertisement packets |
-| [DAB+ RX](DAB-RX) | Receives and plays DAB+ (AAC) digital radio: tunes a DAB channel, shows the service label and dynamic text and decodes the audio — DAB+ only, classic MP2 DAB is not supported (external app) |
+| [DAB+ RX](DAB-Plus-RX) | Receives and plays DAB+ (AAC) digital radio: tunes a DAB channel, shows the service label and dynamic text and decodes the audio — DAB+ only, classic MP2 DAB is not supported (external app) |
 | [Detector](Detector) | Wideband signal presence detector with configurable squelch |
 | [EPIRB RX](EPIRB-RX) | Decodes 406 MHz distress beacon transmissions (EPIRB, PLB, ELT) with BCH error correction and map display |
 | [ERT Meter](ERT) | Decodes Encoder Receiver Transmitter (ERT) utility meter transmissions (IDM/SCM) |
