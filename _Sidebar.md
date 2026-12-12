@@ -97,7 +97,7 @@
 * [APRS RX](APRS-RX)
 * [Audio](Audio-Receivers)
 * [BLE RX](Bluetooth-Low-Energy-Receiver)
-* [DAB+ RX](DAB+-RX)
+* [DAB+ RX](DAB-RX)
 * [Detector](Detector)
 * [EPIRB RX](EPIRB-RX)
 * [ERT Meter](ERT)
