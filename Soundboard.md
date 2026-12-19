@@ -1,7 +1,11 @@
 
 ![SCR_0070](https://github.com/portapack-mayhem/mayhem-firmware/assets/129641948/006888cf-8518-4253-b6a2-6a6d562668d0)
 
-Soundboard transmits `.WAV` files from the SD card as FM audio. Select a file from the list and press START, or enable Random mode to play files in random order.
+Soundboard (Soundbrd TX) transmits mono or stereo WAV files from the SD card using FM modulation.
+
+Stereo WAV files are played in stereo through the headphone output, while RF transmission remains mono.
+
+Select a file from the list and press START, or enable Random mode to play files in random order.
 
 This is an [external app](External-apps-informations) (`.ppma` file on the SD card).
 
