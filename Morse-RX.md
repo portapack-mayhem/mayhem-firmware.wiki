@@ -19,6 +19,8 @@ The decoder uses automatic tone and speed detection, which may take a few moment
 * **Squelch (0–99):** Sets the squelch level. Signals below this threshold are ignored. Adjust to suppress background noise without cutting off the desired signal.
 * **Mode:** Selects the demodulation mode — `AM/CW`, `NFM`, `AM/DSB`, `AM/USB`, or `AM/LSB`. Use `AM/CW` for standard HF CW, `NFM` for VHF/UHF Morse beacons.
 * **Speed: XX wpm:** Displays the estimated receive speed in words per minute. This is calculated automatically from the detected dit/dah timing. If decoding goes wrong the value will visibly adapt as the algorithm self-corrects.
+* **Sidetone** (checkbox): Generates a clean audible tone in time with the decoded CW, instead of the raw demodulated on/off clicks. Makes weak or noisy signals much easier to follow by ear.
+* **Sidetone freq:** Pitch of that tone in Hz (default 800 Hz).
 
 **Third row:**
 
