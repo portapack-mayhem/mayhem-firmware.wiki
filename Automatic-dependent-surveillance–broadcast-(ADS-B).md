@@ -1,3 +1,7 @@
+## Per-aircraft telemetry log
+
+On an aircraft's **Details** page there is a **Log** checkbox. While it is enabled, every update received for that aircraft is appended to a text file on the SD card at `ADSB/Logs/AC_<ICAO>.TXT` — one file per aircraft, named by its ICAO address. This is separate from the general log above and lets you record the full track of a single aircraft.
+
 ![Main View of ADS-B](https://i.ibb.co/ZN5vhN1/SCR-0005.png)
 
 > [!NOTE]
