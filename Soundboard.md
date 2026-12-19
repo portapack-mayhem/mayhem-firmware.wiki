@@ -53,7 +53,7 @@ Averaging both channels preserves the nominal full-scale modulation range withou
 
 When playing mono WAV files, the same audio signal is reproduced on both headphone channels.
 
-Headphone monitoring is disabled when a Key tone is enabled.
+Headphone monitoring is disabled when a Key tone (CTCSS) is enabled.
 
 
 # Controls
