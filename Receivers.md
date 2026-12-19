@@ -1,6 +1,6 @@
 
 > [!TIP]
-> **Apps in this category: 47**
+> **Apps in this category: 50**
 
 Receiver apps decode, display, or log radio signals. The list below covers all receiver apps currently in Mayhem. For signal quality and gain guidance that applies to all receiver apps, see [Receive Quality Issues](Help!-Im-not-receiving-anything!---Receive-Quality-Issues).
 
@@ -19,6 +19,7 @@ Receiver apps decode, display, or log radio signals. The list below covers all r
 | [BLE RX](Bluetooth-Low-Energy-Receiver) | Scans and decodes Bluetooth Low Energy 2.4 GHz advertisement packets |
 | [DAB+ RX](DAB-Plus-RX) | Receives and plays DAB+ (AAC) digital radio: tunes a DAB channel, shows the service label and dynamic text and decodes the audio — DAB+ only, classic MP2 DAB is not supported (external app) |
 | [Detector](Detector) | Wideband signal presence detector with configurable squelch |
+| [Drone RID](Drone-RID) | Decodes Open Drone ID / Remote ID beacons broadcast by drones over Bluetooth LE (channels 37/38/39): UAS ID, operator ID, drone and operator position, altitude, speed and heading, with a map view and logging to BLERX/DRONE (external app) |
 | [EPIRB RX](EPIRB-RX) | Decodes 406 MHz distress beacon transmissions (EPIRB, PLB, ELT) with BCH error correction and map display |
 | [ERT Meter](ERT) | Decodes Encoder Receiver Transmitter (ERT) utility meter transmissions (IDM/SCM) |
 | [Flex RX](Flex-Rx) | Decodes FLEX paging protocol (1600 / 3200 / 6400 baud) |
@@ -26,9 +27,11 @@ Receiver apps decode, display, or log radio signals. The list below covers all r
 | [FPV Detect](FPV-Detect) | Detects FPV drone video transmitters in the 5.8 GHz band |
 | [FT8 RX](FT8-RX) | Decodes FT8 on the HF bands: callsigns, grid locators and reports, with the audio frequency of each decode |
 | [gfxEQ](gfxEQ) | Graphic equaliser-style spectrum display for audio signals |
+| [GSM Scan](GSM-Scan) | Scans GSM downlink cells (EGSM900, GSM850, DCS1800, PCS1900) and decodes BCCH system information: MCC/MNC, LAC, Cell ID, BSIC, neighbours and flags, with optional CSV logging (external app) |
 | [Horus RX](Horus-RX) | Decodes Horus Binary telemetry from high-altitude balloons and amateur radiosondes (e.g. RS41 running rs41-nfw): callsign, GPS position, altitude, speed and sensors, with a map view (external app) |
 | [Level](Level) | Simple RSSI level meter for measuring received signal strength at a given frequency |
 | [Looking Glass](Looking-Glass) | Wideband spectrum sweep: scans up to several hundred MHz and displays a waterfall |
+| [LTE Scan](LTE-Scan) | Scans LTE downlink cells across common bands (B1–B28) and lists EARFCN, physical cell ID (PCI) and signal level (RSRP), with optional CSV logging (external app) |
 | [Meteor LRPT](Meteor) | Decodes Meteor-M2 series weather satellite LRPT image transmissions near 137 MHz (external app) |
 | [Morse RX](Morse-RX) | Decodes Morse code (CW) to text |
 | [NOAA](NOAA) | Receives NOAA weather satellite APT audio for image reconstruction |
