@@ -23,7 +23,7 @@ The right side contains a configurable set of icons, added left to right in this
 | **Stealth** | Stealth mode on/off | Toggles [[Stealth-Mode\|stealth mode]] | Green |
 | **Converter** (up/down arrow) | Up- or down-converter selected | Toggles converter on/off | **Red** when active |
 | **Bias Tee** | DC power on antenna port on/off | Toggles antenna bias with confirmation | **Yellow** when active |
-| **Clock** (int/ext icon) | Current clock reference source (internal or external) | Toggles clock output (CLKOUT) on/off | Green when CLKOUT is enabled |
+| **Clock** (reference icon) | Current clock reference source (internal, PortaPack TCXO, or external) | Toggles clock output (CLKOUT) on/off | Green when CLKOUT is enabled |
 | **Mute** (speaker/headphone) | Audio mute on/off | Toggles audio mute | Green when muted |
 | **Speaker** | Speaker output on/off | Toggles speaker output | Green when enabled |
 | **Battery icon** | Battery level and charging status | Opens battery details | — |
@@ -42,11 +42,7 @@ The converter icon switches between an up-arrow (`icon_upconvert`) and a down-ar
 
 ## Clock icon detail
 
-The clock icon switches between `icon_clk_int` (internal reference) and `icon_clk_ext` (external reference) based on the currently active clock source. The icon turns **green** when the clock output (CLKOUT on the expansion port) is enabled. Tapping it toggles CLKOUT on/off — it does not switch between internal and external clock sources.
-
-## Navigating the title bar with hardware buttons
-
-On H1/H2 models, pressing **Up** while the focus is on the main menu area moves the highlight into the title bar. Icons can then be selected using the directional buttons. On H4M, the touchscreen is the primary method.
+The clock icon shows which reference the device is currently locked to, with a distinct icon per source: `icon_clk_int` (HackRF's internal reference), `icon_clk_pp` (the PortaPack's 10 MHz TCXO) and `icon_clk_ext` (an external clock on the HackRF's clock input). The icon turns **green** when the clock output (CLKOUT on the expansion port) is enabled. Tapping it toggles CLKOUT on/off — it does not switch between clock sources.
 
 ## Hiding icons
 
