@@ -16,3 +16,5 @@ The Key Items on the App that can be selected with the cursor and changed with t
 
 The App page shows two columns of received data, the [Maritime Mobile Service Identity](https://en.wikipedia.org/wiki/Maritime_Mobile_Service_Identity) and the vessel name or call sign, if it was received. By selecting the  received data line this opens a detailed view, giving the most recent details received from the vessel. It should be noted that dependant on the activity of the vessel that the information will be sent every few minutes to every few seconds if traveling at speed.
 
+When a vessel is shown on the map, its course and speed are labelled **CoG** (course over ground) and **SoG** (speed over ground) — the correct terms for vessels — rather than heading and altitude.
+
