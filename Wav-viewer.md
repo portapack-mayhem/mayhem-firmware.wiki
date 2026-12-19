@@ -147,3 +147,7 @@ At the natural end of the file, the position and sample counter are also reset t
 
 A progress bar tracks playback through the file. The position fields update during playback.
 Waveform view changes are applied once playback stops. 
+
+## Validation
+Stereo playback, PCM WAVEX compatibility and waveform channel selection were implemented and validated on
+HackRF One and HackRF Pro in [PR #3491](https://github.com/portapack-mayhem/mayhem-firmware/pull/3491).
