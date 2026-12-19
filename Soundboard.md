@@ -74,7 +74,7 @@ Headphone monitoring is disabled when a Key tone is enabled.
 | Baseband bandwidth | 1.75 MHz |
 | WAV input sample rate | Read automatically from WAV header |
 | Internal audio monitoring sample rate | Fixed at 48 kHz |
-| TX gain | 0–47 dB (LNA), 0/14 dB (AMP) |
+| TX gain | 0–47 dB (IF GAIN), 0/14 dB (RF AMP) |
 
 The deviation field in the TX bar specifies the peak FM frequency deviation (±Hz) at full-scale audio modulation, not the occupied RF bandwidth or the WAV sample rate.
 
