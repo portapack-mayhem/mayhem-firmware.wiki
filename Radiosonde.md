@@ -17,25 +17,27 @@ Receives and decodes telemetry from meteorological radiosondes — weather ballo
 
 The app displays a common set of fields for all sonde types. Fields that are not available for a given sonde type are shown as `...`. Vertical speed is calculated by the app from successive GPS altitude readings and packet timestamps.
 
-| Field | Meteomodem M10 | Meteomodem M20 | Meteomodem M2K2 | Vaisala RS41-SG | Meteo-Radiy MRZ-N1 / MP3-H1 |
-|-------|:--------------:|:--------------:|:---------------:|:---------------:|:---------------------------:|
-| Type | ✓ | ✓ | ✓ | ✓ | ✓ |
-| ID / Serial | ✓ | ✓ | — | ✓ | ✓ |
-| DateTime | ✓ | ✓ | ✓ | ✓ | ✓ |
-| Battery voltage | ✓ | ✓ | ✓ | ✓ | ✓ |
-| Frame number | — | ✓ | — | ✓ | — |
-| Temperature | ✓ | ✓ | — | ✓ | ✓ |
-| Humidity | ✓ | ✓ | — | ✓ | ✓ |
-| Pressure | — | ✓ | — | — | — |
-| GPS (Lat / Lon / Alt) | ✓ | ✓ | ✓ | ✓ | ✓ |
-| Vertical speed | ✓ | ✓ | ✓ | ✓ | ✓ |
+| Field | Meteomodem M10 | Meteomodem M20 | Meteomodem M2K2 | Vaisala RS41-SG | Meteo-Radiy MRZ-N1 / MP3-H1 | Meisei iMS-100 | GRAW DFM-09 / DFM-17 |
+|-------|:--------------:|:--------------:|:---------------:|:---------------:|:---------------------------:|:--------------:|:--------------------:|
+| Type | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ |
+| ID / Serial | ✓ | ✓ | — | ✓ | ✓ | ✓ | ✓ |
+| DateTime | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ |
+| Battery voltage | ✓ | ✓ | ✓ | ✓ | ✓ | — | ✓ |
+| Frame number | — | ✓ | — | ✓ | — | ✓ | ✓ |
+| Temperature | ✓ | ✓ | — | ✓ | ✓ | ✓ | ✓ |
+| Humidity | ✓ | ✓ | — | ✓ | ✓ | ✓ | — |
+| Pressure | — | ✓ | — | — | — | — | — |
+| GPS (Lat / Lon / Alt) | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ |
+| Vertical speed | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ |
 
 > **Note:** The Meteo-Radiy MRZ-N1 / MP3-H1 (shown as `Meteo-Radiy MRZ`) transmits around 403 MHz and was added in [#3388](https://github.com/portapack-mayhem/mayhem-firmware/pull/3388) (issue [#3309](https://github.com/portapack-mayhem/mayhem-firmware/issues/3309), October 2026). Until the next release it is only in the nightly builds. It has no running frame counter, so the frame-number field stays empty; the GPS time of day stands in for it internally.
+
+> **Note:** The Meisei iMS-100 (shown as `Meisei iMS-100`, flown in Japan in the 400–406 MHz band) and the GRAW DFM-09 / DFM-17 (shown as e.g. `GRAW DFM-17`) were added in [#3464](https://github.com/portapack-mayhem/mayhem-firmware/pull/3464) (issues [#3461](https://github.com/portapack-mayhem/mayhem-firmware/issues/3461) and [#1303](https://github.com/portapack-mayhem/mayhem-firmware/issues/1303), December 2026). Until the next release they are only in the nightly builds. Both spread their serial number and calibration over several frames, so the ID, temperature, humidity (iMS-100) and battery voltage (DFM) appear up to about half a minute after the first frame. The iMS-100 sends its position and its temperature / humidity in alternate 0.5 s frames. The Meisei RS-11G uses the same signal as the iMS-100 but is not decoded. The DFM has no running frame counter, so the frame-number field shows the GPS time of day in seconds. Older DFM-06 sondes have not been tested.
 
 ## Checkboxes
 
 * **Log**: Logs received packets to the SD card. A new timestamped file is created each time the app is opened: `LOGS/SONDE_YYYYMMDD_HHMMSS.TXT`. The log contains raw packet bit data and a reception timestamp.
-* **CRC**: Enables CRC checking. When active, packets that fail their checksum are discarded rather than displayed. CRC is supported for M10, M20, RS41-SG and MRZ-N1 / MP3-H1; M2K2 does not have a CRC implementation.
+* **CRC**: Enables CRC checking. When active, packets that fail their checksum are discarded rather than displayed. CRC is supported for M10, M20, RS41-SG, MRZ-N1 / MP3-H1, iMS-100 and DFM; M2K2 does not have a CRC implementation. The iMS-100 check is its BCH error correction on every block plus the GPS checksum. The DFM has no CRC: the check is that its Hamming error correction could decode every block.
 
 ## Beep on Packet
 
