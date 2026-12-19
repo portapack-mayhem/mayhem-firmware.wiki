@@ -1,3 +1,5 @@
+# Wav Viewer
+
 Playing a MONO .wav file
 
 ![SCR_0069](https://github.com/portapack-mayhem/mayhem-firmware/assets/129641948/7ed6853e-909b-4aff-80a0-c7f7c7dbe106)
@@ -7,7 +9,7 @@ Playing a STEREO .wav file (we can select to see WAVE L or WAVE R)
 Example : Independent visualization of the left (1 kHz) and right (2 kHz) channels of a 48 kHz PCM16 stereo WAVEX test file, using the existing waveform display area.
 
 <img width="562" height="422" alt="image" src="https://github.com/user-attachments/assets/4cf49145-8cdb-4ec2-b681-8092078e111d" />
-# Wav Viewer
+
 
 The WAV Viewer app supports playback and waveform visualization of mono and stereo WAV files using unsigned 8-bit or signed 16-bit PCM encoding.
 
