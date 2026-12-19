@@ -1,8 +1,8 @@
-Playing a MONO .wav
+Playing a MONO .wav file
 
 ![SCR_0069](https://github.com/portapack-mayhem/mayhem-firmware/assets/129641948/7ed6853e-909b-4aff-80a0-c7f7c7dbe106)
 
-Playing a STEREO .wav  (we can select to see WAVE L or WAVE R) 
+Playing a STEREO .wav file (we can select to see WAVE L or WAVE R) 
 
 Example : Independent visualization of the left (1 kHz) and right (2 kHz) channels of a 48 kHz PCM16 stereo WAVEX test file, using the existing waveform display area.
 
@@ -115,6 +115,10 @@ Once a file is opened, the app shows:
 - The main **waveform** panel shows the audio samples for the current view window.
 - Below the waveform, a compressed **amplitude overview** bar shows the overall signal level across the entire file using a color spectrum (darker = quieter, brighter = louder).
 - A small **window indicator** shows which portion of the full file is currently visible in the waveform.
+ For stereo WAV files, the **Wave L/R** selector   allows visualization of either the left or right   audio channel.
+- Only one channel is displayed at a time.
+- Channel selection affects waveform visualization only. Headphone playback remains stereo.
+- The channel selector is disabled during playback   and hidden for mono files.
 
 ## Controls
 
