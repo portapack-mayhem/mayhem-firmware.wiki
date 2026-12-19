@@ -29,6 +29,9 @@ BLE TX transmits Bluetooth Low Energy advertisement packets loaded from a .TXT f
 
 **Long-press on packet data:** Hold a value in the data packet display to edit it in real time using the encoder knob and buttons.
 
+> [!NOTE]
+> Advertising data loaded from a file may use the full 31-byte legacy advertising payload (up to 62 hex characters). Previously files with a 31-byte payload were rejected.
+
 **Clear Marked:** Removes all marked bytes from the data editor.
 
 **Save Packet:** Saves the current packet list to a new file in BLETX/ named BLETX_XXXX.TXT.
