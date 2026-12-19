@@ -20,6 +20,9 @@ The hop counter (e.g. `03/12`) next to the Type field shows which 1 MHz segment 
 
 # Settings
 
+> [!NOTE]
+> The Jammer remembers its last-used settings (such as range type, speed and hop/pause timing) and restores them the next time the app is opened.
+
 * **Type**: Signal type generated in each hop segment:
 
   | Option | Description |
