@@ -2,7 +2,7 @@
 
 The main menu is organized into the following categories:
 
-* [[Receivers|Receivers]] — 47 apps
+* [[Receivers|Receivers]] — 50 apps
 * [[Transmitters|Transmitters]] — 37 apps
 * [[Transceivers|Transceivers]] — 4 apps
 * [[Recon]]
@@ -16,7 +16,7 @@ The main menu is organized into the following categories:
 * [[Settings]]
 * [[HackRF]]
 
-**Total: 120 apps** (Debug's 16 entries are part of Utilities)
+**Total: 123 apps** (Debug's 16 entries are part of Utilities)
 
 ## Colors
 
