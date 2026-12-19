@@ -1,11 +1,19 @@
+Playing a MONO .wav
 
 ![SCR_0069](https://github.com/portapack-mayhem/mayhem-firmware/assets/129641948/7ed6853e-909b-4aff-80a0-c7f7c7dbe106)
 
+Playing a STEREO .wav  (we can select to see WAVE L or WAVE R) 
 
+Example : Independent visualization of the left (1 kHz) and right (2 kHz) channels of a 48 kHz PCM16 stereo WAVEX test file, using the existing waveform display area.
+
+<img width="562" height="422" alt="image" src="https://github.com/user-attachments/assets/4cf49145-8cdb-4ec2-b681-8092078e111d" />
 # Wav Viewer
 
-The Wav Viewer app can be used to view and play back 8-bit unsigned or 16-bit signed mono or stereo WAV files. 
-Sample WAV files may be found in the `WAV/` folder of the SD card, and WAV files captured using the Audio app will be placed in the `AUDIO/` folder.
+The WAV Viewer app supports playback and waveform visualization of mono and stereo WAV files using unsigned 8-bit or signed 16-bit PCM encoding.
+
+Sample files can be found in the `WAV/` folder of the SD card. Audio recordings created using the Audio app are stored in the `AUDIO/` folder. 
+
+Compatible mono and stereo recordings, including native Mayhem WFM stereo recordings at 48 kHz, can be played directly without prior conversion.
 
 (The `AUDIO/` folder is also used by Mayhem to store demodulated audio recordings from Audio App , typically: WFM: 48 kHz mono or stereo, NFM: 24 kHz, AM:  12 kHz.)
 
