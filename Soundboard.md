@@ -17,8 +17,6 @@ Both mono (1-channel) and stereo (2-channel) WAV files are supported, using unsi
 
 The input sample rate is automatically read from the WAV header. Sample rates from 8 kHz to 96 kHz are supported.
 
-Files must be mono or stereo and either 8-bit unsigned PCM or 16-bit signed PCM. The input sample rate is automatically read from the WAV header. 
-
 See the Supported Audio Formats section below for detailed specifications.
 
 # Supported Audio Formats
@@ -51,20 +49,19 @@ When playing stereo WAV files:
 
   **MONO = (L + R) / 2**
 
-Averaging both channels prevents overflow and preserves the nominal full-scale modulation range.
+Averaging both channels preserves the nominal full-scale modulation range without clipping.
 
 When playing mono WAV files, the same audio signal is reproduced on both headphone channels.
 
-Headphone monitoring is disabled when a Key tone addition is selected.
+Headphone monitoring is disabled when a Key tone is enabled.
 
 
 # Controls
 
 * **Loop** (checkbox) — Repeats the currently selected file continuously until stopped.
 * **Random** (checkbox) — Plays a randomly chosen file from the list each time START is pressed. When the file ends, a new random file is selected and played automatically.
-* **Key** — Selects a subaudible tone to encode on the carrier. The full list includes standard CTCSS tones (labeled by EIA code, e.g. "1 XZ" through "50 ZZ") followed by wireless microphone pilot tones: Shure 19 kHz, Axient 28 kHz, Sennheiser 32.000 kHz, Sony 32.382 kHz, and Sennheiser 32.768 kHz. Select **None** (default) to disable.
-* **Vol** — Controls the audio output volume to the speaker.
-- **Vol** — Controls the local audio monitoring volume.  Headphone monitoring is disabled and the volume   indication displays `--` when a Key tone is active.
+* **Key** — Selects a subaudible CTCSS tone to encode on the carrier. The full list includes standard CTCSS tones (labeled by EIA code, e.g. "1 XZ" through "50 ZZ") followed by wireless microphone pilot tones: Shure 19 kHz, Axient 28 kHz, Sennheiser 32.000 kHz, Sony 32.382 kHz, and Sennheiser 32.768 kHz. Select **None** (default) to disable.
+* **Vol** — Controls the local audio monitoring volume. Audio monitoring is disabled and the volume indication displays `--` when a Key tone is active.
 * **START / STOP** — Starts or stops transmission.
 * **Progress bar** — Shows playback position within the current file.
 
@@ -72,14 +69,12 @@ Headphone monitoring is disabled when a Key tone addition is selected.
 
 | Parameter | Value |
 |---|---|
-| Modulation | FM |
-| Bandwidth | 1.75 MHz (baseband) |
+| Modulation | Mono FM |
+| FM peak deviation | User configurable |
+| Baseband bandwidth | 1.75 MHz |
 | WAV input sample rate | Read automatically from WAV header |
 | Internal audio monitoring sample rate | Fixed at 48 kHz |
 | TX gain | 0–47 dB (LNA), 0/14 dB (AMP) |
-
-
-The bandwidth field in the TX bar sets the FM channel bandwidth (deviation), not the WAV sample rate. The sample rate is applied automatically from the file header.
 
 The deviation field in the TX bar specifies the peak FM frequency deviation (±Hz) at full-scale audio modulation, not the occupied RF bandwidth or the WAV sample rate.
 
