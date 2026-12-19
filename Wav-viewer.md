@@ -133,7 +133,17 @@ Once a file is opened, the app shows:
 | **Cursor A** | Position of cursor A (cyan) on the waveform (0–239 pixels) |
 | **Cursor B** | Position of cursor B (magenta) on the waveform (0–239 pixels) |
 | **Delta** | Time difference between Cursor A and Cursor B, shown as duration and equivalent frequency |
+| Wave L/R | Select the left or right waveform for stereo WAV files. Available when playback is stopped. |
 
 ## Playback
 
-Pressing ▶ starts audio playback from the current position. A progress bar tracks playback through the file. The position fields update live during playback. Waveform view changes made during playback are applied once playback finishes.
+Pressing ▶ always starts playback from the beginning of the file.
+
+Pressing ■ stops playback and retains the current waveform position for inspection.
+
+When playback is restarted, the waveform position and sample counter are reset to zero.
+
+At the natural end of the file, the position and sample counter are also reset to zero.
+
+A progress bar tracks playback through the file. The position fields update during playback.
+Waveform view changes are applied once playback stops. 
