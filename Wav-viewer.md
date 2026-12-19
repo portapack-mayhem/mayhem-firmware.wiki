@@ -32,21 +32,25 @@ ffmpeg -i lovely_music.mp3 -ar 48000 -ac 1 -acodec pcm_u8 lovely_music.wav
 
 # 16-bit signed mono, 48000 Hz
 ffmpeg -i lovely_music.mp3 -ar 48000 -ac 1 -acodec pcm_s16le lovely_music.wav
+
+# 16-bit signed stereo, 48000 Hz
+ffmpeg -i lovely_music.mp3 -ar 48000 -ac 2 -acodec pcm_s16le lovely_music_stereo.wav
 ```
 ### Using Audacity
 ```bash
 To create a compatible WAV file:
 
 1. Open or import your audio file.
-2. If the source is stereo, convert it to mono using **Tracks → Mix → Mix Stereo Down to Mono**.
-3. Select **File → Export Audio**.
-4. Select WAV (Microsoft) as the file format.
-5. Select Mono as the channel configuration.
-6. Select a sample rate between 8,000 and 96,000 Hz (48,000 Hz recommended).
-7. Select one of the following encodings:
+2. Select **File → Export Audio**.
+3. Select WAV (Microsoft) as the file format.
+4. Select Mono or Stereo as the channel configuration.
+5. Select a sample rate between 8,000 and 96,000 Hz
+   (48,000 Hz recommended).
+6. Select one of the following encodings:
    - Unsigned 8-bit PCM.
    - Signed 16-bit PCM (recommended).
-8. Save the WAV file to the SD card, for example in either the `AUDIO/` or `WAV/` folder.
+7. Save the WAV file to the SD card, for example
+   in either the `AUDIO/` or `WAV/` folder.
 ```
 ## Supported Audio Formats
 
@@ -54,9 +58,9 @@ WAV Viewer supports the following audio file specifications on both HackRF ONE a
 
 | Parameter | Specification |
 | --- | --- |
-| File format | WAV (.wav) |
-| Audio encoding | Uncompressed PCM |
-| Channels | Mono or stereo (2-channel) |
+| File format | WAV (.wav), including WAVE_FORMAT_EXTENSIBLE (WAVEX) |
+| Audio encoding | Uncompressed integer PCM |
+| Channels | Mono (1 channel) or stereo (2 channels) |
 | Bit depth | 8-bit unsigned or 16-bit signed PCM |
 | Input sample rate | 8 kHz to 96 kHz |
 | Tested sample rates (kHz) | 8, 11.025, 12, 16, 22.05, 24, 32, 44.1, 48, 88.2, 96 |
