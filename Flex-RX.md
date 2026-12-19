@@ -16,6 +16,7 @@ The key items that can be selected with the cursor and changed with the encoder 
 * **Frequency:** The default frequency is 931.74 MHz. Adjust to match the local paging network channel.
 * **AMP / LNA / VGA:** Gain controls. Start with AMP off, LNA 24, VGA 24 and adjust based on received signal strength shown in the RSSI indicator.
 * **Config:** Opens the configuration screen (logging, capcode filter, display font) — see [Config screen](#config-screen) below.
+* **Pause:** Freezes the message console so a fast burst of pages can be read. Scrolling stops while paused; logging and the serial feed keep running in the background and the list catches up when you resume.
 
 ## Common frequencies
 
