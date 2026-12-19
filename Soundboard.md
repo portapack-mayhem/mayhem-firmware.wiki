@@ -72,7 +72,7 @@ Headphone monitoring is disabled when a Key tone (CTCSS) is enabled.
 | Modulation | Mono FM |
 | FM peak deviation | User configurable |
 | Baseband bandwidth | 1.75 MHz |
-| WAV input sample rate | Read automatically from WAV header |
+| WAV input sample rate | Read automatically from WAV header (range from 8 kHz to 96 kHz) |
 | Internal audio monitoring sample rate | Fixed at 48 kHz |
 | TX gain | 0–47 dB (IF GAIN), 0/14 dB (RF AMP) |
 
