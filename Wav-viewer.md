@@ -48,7 +48,7 @@ WAV Viewer supports the following audio file specifications on both HackRF ONE a
 | --- | --- |
 | File format | WAV (.wav) |
 | Audio encoding | Uncompressed PCM |
-| Channels | Mono |
+| Channels | Mono or stereo (2-channel) |
 | Bit depth | 8-bit unsigned or 16-bit signed PCM |
 | Input sample rate | 8 kHz to 96 kHz |
 | Tested sample rates (kHz) | 8, 11.025, 12, 16, 22.05, 24, 32, 44.1, 48, 88.2, 96 |
