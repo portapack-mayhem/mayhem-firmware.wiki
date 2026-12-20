@@ -89,6 +89,8 @@
 <details><summary>📥 <b><a href="Receivers">Receivers</a></b></summary>
 
 * [2-Tone-RX](2-Tone-RX)
+* [3G UMTS Scan](3G-UMTS-Scan)
+* [5G NR Scan](5G-NR-Scan)
 * [ACARS](ACARS)
 * [ADS-B](Automatic-dependent-surveillance–broadcast-(ADS-B))
 * [AFSK](AFSK)
@@ -109,6 +111,7 @@
 * [gfxEQ](gfxEQ)
 * [GSM Scan](GSM-Scan)
 * [Horus RX](Horus-RX)
+* [Iridium IRA](Iridium-IRA)
 * [Level](Level)
 * [LTE Scan](LTE-Scan)
 * [Meteor](Meteor)
