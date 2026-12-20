@@ -1,6 +1,6 @@
 
 > [!TIP]
-> **Apps in this category: 53**
+> **Apps in this category: 51 (52 incl. Meteor LRPT, PR #3175 pending)**
 
 Receiver apps decode, display, or log radio signals. The list below covers all receiver apps currently in Mayhem. For signal quality and gain guidance that applies to all receiver apps, see [Receive Quality Issues](Help!-Im-not-receiving-anything!---Receive-Quality-Issues).
 
@@ -33,7 +33,6 @@ Receiver apps decode, display, or log radio signals. The list below covers all r
 | [Horus RX](Horus-RX) | Decodes Horus Binary telemetry from high-altitude balloons and amateur radiosondes (e.g. RS41 running rs41-nfw): callsign, GPS position, altitude, speed and sensors, with a map view (external app) |
 | [Iridium IRA](Iridium-IRA) | Decodes Iridium satellite IRA (Ring Alert) frames in the 1626 MHz L-band: satellite and beam IDs plus the broadcast cell position, with optional logging (external app) |
 | [Level](Level) | Simple RSSI level meter for measuring received signal strength at a given frequency |
-| [Looking Glass](Looking-Glass) | Wideband spectrum sweep: scans up to several hundred MHz and displays a waterfall |
 | [LTE Scan](LTE-Scan) | Scans LTE downlink cells across common bands (B1–B28) and lists EARFCN, physical cell ID (PCI) and signal level (RSRP), with optional CSV logging (external app) |
 | [Meteor LRPT](Meteor) | Decodes Meteor-M2 series weather satellite LRPT image transmissions near 137 MHz (external app) |
 | [Morse RX](Morse-RX) | Decodes Morse code (CW) to text |
