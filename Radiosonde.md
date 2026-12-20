@@ -34,6 +34,8 @@ The app displays a common set of fields for all sonde types. Fields that are not
 
 > **Note:** The Meisei iMS-100 (shown as `Meisei iMS-100`, flown in Japan in the 400–406 MHz band) and the GRAW DFM-09 / DFM-17 (shown as e.g. `GRAW DFM-17`) were added in [#3464](https://github.com/portapack-mayhem/mayhem-firmware/pull/3464) (issues [#3461](https://github.com/portapack-mayhem/mayhem-firmware/issues/3461) and [#1303](https://github.com/portapack-mayhem/mayhem-firmware/issues/1303), December 2026). Until the next release they are only in the nightly builds. Both spread their serial number and calibration over several frames, so the ID, temperature, humidity (iMS-100) and battery voltage (DFM) appear up to about half a minute after the first frame. The iMS-100 sends its position and its temperature / humidity in alternate 0.5 s frames. The Meisei RS-11G uses the same signal as the iMS-100 but is not decoded. The DFM has no running frame counter, so the frame-number field shows the GPS time of day in seconds. Older DFM-06 sondes have not been tested.
 
+> **Note:** The Vaisala RS41 decoder now also handles the newer ("modern") RS41 frame format used by current-production sondes, in addition to the classic format ([#3498](https://github.com/portapack-mayhem/mayhem-firmware/pull/3498), December 2026). No setting is needed — both formats decode automatically.
+
 ## Checkboxes
 
 * **Log**: Logs received packets to the SD card. A new timestamped file is created each time the app is opened: `LOGS/SONDE_YYYYMMDD_HHMMSS.TXT`. The log contains raw packet bit data and a reception timestamp.
