@@ -1,6 +1,6 @@
 
 > [!TIP]
-> **Apps in this category: 50**
+> **Apps in this category: 53**
 
 Receiver apps decode, display, or log radio signals. The list below covers all receiver apps currently in Mayhem. For signal quality and gain guidance that applies to all receiver apps, see [Receive Quality Issues](Help!-Im-not-receiving-anything!---Receive-Quality-Issues).
 
@@ -9,6 +9,8 @@ Receiver apps decode, display, or log radio signals. The list below covers all r
 | App | Description |
 |-----|-------------|
 | [2-Tone-RX](2-Tone-RX) | Decodes Motorola/QCII style 2-tone paging frequencies. |
+| [3G UMTS Scan](3G-UMTS-Scan) | Scans UMTS/3G downlink cells (bands B1, B2, B4, B5, B8) and lists UARFCN, primary scrambling code (PSC), PLMN (MCC/MNC), LAC and signal level (RSCP), with optional CSV logging (external app) |
+| [5G NR Scan](5G-NR-Scan) | Scans 5G NR downlink cells across common FR1 bands (n1, n3, n7, n8, n20, n28, n41, n71, n77, n78) and lists GSCN, physical cell ID (PCI), subcarrier spacing, RSRP and RSRQ, with optional CSV logging (external app) |
 | [ACARS](ACARS) | Decodes ACARS aircraft data link messages on VHF (default 131.825 MHz): registration, flight ID, label, and free-text payload |
 | [ADS-B](Automatic-dependent-surveillance–broadcast-(ADS-B)) | Decodes 1090 MHz ADS-B aircraft transponder broadcasts: callsign, position, altitude, speed |
 | [AFSK](AFSK) | Decodes Audio Frequency Shift Keying (Bell 202 / 1200 baud) — used for APRS and similar packet radio |
@@ -29,6 +31,7 @@ Receiver apps decode, display, or log radio signals. The list below covers all r
 | [gfxEQ](gfxEQ) | Graphic equaliser-style spectrum display for audio signals |
 | [GSM Scan](GSM-Scan) | Scans GSM downlink cells (EGSM900, GSM850, DCS1800, PCS1900) and decodes BCCH system information: MCC/MNC, LAC, Cell ID, BSIC, neighbours and flags, with optional CSV logging (external app) |
 | [Horus RX](Horus-RX) | Decodes Horus Binary telemetry from high-altitude balloons and amateur radiosondes (e.g. RS41 running rs41-nfw): callsign, GPS position, altitude, speed and sensors, with a map view (external app) |
+| [Iridium IRA](Iridium-IRA) | Decodes Iridium satellite IRA (Ring Alert) frames in the 1626 MHz L-band: satellite and beam IDs plus the broadcast cell position, with optional logging (external app) |
 | [Level](Level) | Simple RSSI level meter for measuring received signal strength at a given frequency |
 | [Looking Glass](Looking-Glass) | Wideband spectrum sweep: scans up to several hundred MHz and displays a waterfall |
 | [LTE Scan](LTE-Scan) | Scans LTE downlink cells across common bands (B1–B28) and lists EARFCN, physical cell ID (PCI) and signal level (RSRP), with optional CSV logging (external app) |
@@ -40,7 +43,7 @@ Receiver apps decode, display, or log radio signals. The list below covers all r
 | [ProtoView](ProtoView) | Generic OOK/ASK signal visualiser and protocol analyser with waveform zoom |
 | [Radio](Radio) | FM/AM broadcast radio receiver with audio output |
 | [Radiosonde](Radiosonde) | Decodes RS41, M10, M20, M2K2, MRZ-N1/MP3-H1, Meisei iMS-100 and GRAW DFM-09/DFM-17 weather balloon telemetry (temperature, humidity, GPS) |
-| [RDS RX](RDS-RX) | Decodes RDS (Radio Data System) data from FM broadcast stations: PI code, programme service name (PS), programme type (PTY), TP flag and radiotext |
+| [RDS RX](RDS-RX) | Decodes RDS/RBDS from FM broadcast stations: PI, PS, PTY/PTYN, flags, RadioText and enhanced RadioText (eRT), alternative frequencies (AF), clock-time (CT) and TMC (external app) |
 | [RTTY RX](RTTY-RX) | Decodes RTTY (Baudot/ITA2) at standard baud rates (45–200 baud) |
 | [Scanner](Scanner) | Frequency list scanner with squelch-based channel locking |
 | [Search](Search) | Wideband FFT-based signal search across a configurable frequency range |
