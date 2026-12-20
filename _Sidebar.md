@@ -183,11 +183,14 @@
 * [VOR TX](VOR-TX)
 </details>
 
-* 🔄 **[Transceivers](Transceivers)**
-    * [Microphone Transceiver](Microphone-Transceiver)
-    * [KISS TNC](KISS-TNC)
-    * [SubGhz Chat](SubGhz-Chat)
-    * [File share](File-share)
+<details><summary>🔄 <b><a href="Transceivers">Transceivers</a></b></summary>
+
+* [Microphone Transceiver](Microphone-Transceiver)
+* [KISS TNC](KISS-TNC)
+* [SubGhz Chat](SubGhz-Chat)
+* [File Share](File-share)
+
+</details>
 * 🟡 **[Recon](Recon)**
 * 🔴 **[Capture](Capture)**
     * [C16 Format](C16-format)
