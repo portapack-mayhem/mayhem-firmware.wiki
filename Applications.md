@@ -16,7 +16,7 @@ The main menu is organized into the following categories:
 * [[Settings]]
 * [[HackRF]]
 
-**Total: 123 apps** (Debug's 16 entries are part of Utilities)
+**Total: 126 apps** (Debug's 16 entries are part of Utilities)
 
 ## Colors
 
