@@ -88,9 +88,17 @@
 
 <details><summary>📥 <b><a href="Receivers">Receivers</a></b></summary>
 
-* [2-Tone-RX](2-Tone-RX)
+
+<details><summary>&nbsp;&nbsp;&nbsp;↳ 📡 <b><a href="2G,-3G,-4G,-5G--Scanner">Cellular Scanners</a></b></summary>
+
+* [GSM Scan](GSM-Scan)
 * [3G UMTS Scan](3G-UMTS-Scan)
+* [LTE Scan](LTE-Scan)
 * [5G NR Scan](5G-NR-Scan)
+
+</details>
+
+* [2-Tone-RX](2-Tone-RX)
 * [ACARS](ACARS)
 * [ADS-B](Automatic-dependent-surveillance–broadcast-(ADS-B))
 * [AFSK](AFSK)
@@ -109,11 +117,9 @@
 * [FPV-Detect](FPV-Detect)
 * [FT8 RX](FT8-RX)
 * [gfxEQ](gfxEQ)
-* [GSM Scan](GSM-Scan)
 * [Horus RX](Horus-RX)
 * [Iridium IRA](Iridium-IRA)
 * [Level](Level)
-* [LTE Scan](LTE-Scan)
 * [Meteor](Meteor)
 * [Morse RX](Morse-RX)
 * [NOAA](NOAA)
