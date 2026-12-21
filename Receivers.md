@@ -4,6 +4,8 @@
 
 Receiver apps decode, display, or log radio signals. The list below covers all receiver apps currently in Mayhem. For signal quality and gain guidance that applies to all receiver apps, see [Receive Quality Issues](Help!-Im-not-receiving-anything!---Receive-Quality-Issues).
 
+For a side-by-side technical comparison of the cellular scanners (2G/3G/4G/5G), see [Cellular Scanners overview](2G,-3G,-4G,-5G--Scanner).
+
 ## Receiver Apps
 
 | App | Description |
