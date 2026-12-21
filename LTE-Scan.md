@@ -2,6 +2,8 @@
 
 **LTE Scan** is an external receiver app that scans **LTE downlink** channels, detects base-station cells and lists their identity and signal strength. It is a passive cell scanner — it does not decode user data.
 
+*See also: [Cellular Scanners overview (2G/3G/4G/5G)](2G,-3G,-4G,-5G--Scanner) — a side-by-side comparison of the GSM, UMTS, LTE and NR scanners.*
+
 > [!NOTE]
 > The app reads the cell's synchronisation and broadcast signals to identify it. Calls and user traffic are not decoded.
 
