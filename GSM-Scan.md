@@ -2,6 +2,8 @@
 
 **GSM Scan** is an external receiver app that scans **GSM downlink** channels, locks onto a base station's broadcast control channel (BCCH) and decodes the system information it carries. It builds a live list of the cells it finds and can log them to the SD card.
 
+*See also: [Cellular Scanners overview (2G/3G/4G/5G)](2G,-3G,-4G,-5G--Scanner) — a side-by-side comparison of the GSM, UMTS, LTE and NR scanners.*
+
 > [!NOTE]
 > This is a passive receiver for the GSM **broadcast** control channels. It does not decode calls or user traffic.
 
