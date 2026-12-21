@@ -2,6 +2,8 @@
 
 **5G NR Scan** is an external receiver app that scans **5G NR (FR1) downlink** channels, detects base-station cells from their synchronisation signal block (SSB) and lists each cell's identity and signal quality. It is a passive cell scanner — it does not decode user data.
 
+*See also: [Cellular Scanners overview (2G/3G/4G/5G)](2G,-3G,-4G,-5G--Scanner) — a side-by-side comparison of the GSM, UMTS, LTE and NR scanners.*
+
 > [!TIP]
 > This app runs on all boards (HackRF One / H4M included); the 5G acquisition is DSP-intensive, so a good antenna for the chosen band and a clean signal make a real difference.
 
