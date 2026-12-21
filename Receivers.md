@@ -4,15 +4,23 @@
 
 Receiver apps decode, display, or log radio signals. The list below covers all receiver apps currently in Mayhem. For signal quality and gain guidance that applies to all receiver apps, see [Receive Quality Issues](Help!-Im-not-receiving-anything!---Receive-Quality-Issues).
 
-For a side-by-side technical comparison of the cellular scanners (2G/3G/4G/5G), see [Cellular Scanners overview](2G,-3G,-4G,-5G--Scanner).
+## Cellular Scanners (2G / 3G / 4G / 5G)
+
+Four passive, receive-only cell scanners — GSM, UMTS, LTE and NR. For a side-by-side technical comparison (baseband, bands, decoded fields, log/settings files) see [Cellular Scanners overview](2G,-3G,-4G,-5G--Scanner).
+
+
+| App | Description |
+|-----|-------------|
+| [GSM Scan](GSM-Scan) | Scans GSM downlink cells (EGSM900, GSM850, DCS1800, PCS1900) and decodes BCCH system information: MCC/MNC, LAC, Cell ID, BSIC, neighbours and flags, with optional CSV logging (external app) |
+| [3G UMTS Scan](3G-UMTS-Scan) | Scans UMTS/3G downlink cells (bands B1, B2, B4, B5, B8) and lists UARFCN, primary scrambling code (PSC), PLMN (MCC/MNC), LAC and signal level (RSCP), with optional CSV logging (external app) |
+| [LTE Scan](LTE-Scan) | Scans LTE downlink cells across common bands (B1–B28) and lists EARFCN, physical cell ID (PCI) and signal level (RSRP), with optional CSV logging (external app) |
+| [5G NR Scan](5G-NR-Scan) | Scans 5G NR downlink cells across common FR1 bands (n1, n3, n7, n8, n20, n28, n41, n71, n77, n78) and lists GSCN, physical cell ID (PCI), subcarrier spacing, RSRP and RSRQ, with optional CSV logging (external app) |
 
 ## Receiver Apps
 
 | App | Description |
 |-----|-------------|
 | [2-Tone-RX](2-Tone-RX) | Decodes Motorola/QCII style 2-tone paging frequencies. |
-| [3G UMTS Scan](3G-UMTS-Scan) | Scans UMTS/3G downlink cells (bands B1, B2, B4, B5, B8) and lists UARFCN, primary scrambling code (PSC), PLMN (MCC/MNC), LAC and signal level (RSCP), with optional CSV logging (external app) |
-| [5G NR Scan](5G-NR-Scan) | Scans 5G NR downlink cells across common FR1 bands (n1, n3, n7, n8, n20, n28, n41, n71, n77, n78) and lists GSCN, physical cell ID (PCI), subcarrier spacing, RSRP and RSRQ, with optional CSV logging (external app) |
 | [ACARS](ACARS) | Decodes ACARS aircraft data link messages on VHF (default 131.825 MHz): registration, flight ID, label, and free-text payload |
 | [ADS-B](Automatic-dependent-surveillance–broadcast-(ADS-B)) | Decodes 1090 MHz ADS-B aircraft transponder broadcasts: callsign, position, altitude, speed |
 | [AFSK](AFSK) | Decodes Audio Frequency Shift Keying (Bell 202 / 1200 baud) — used for APRS and similar packet radio |
@@ -31,11 +39,9 @@ For a side-by-side technical comparison of the cellular scanners (2G/3G/4G/5G), 
 | [FPV Detect](FPV-Detect) | Detects FPV drone video transmitters in the 5.8 GHz band |
 | [FT8 RX](FT8-RX) | Decodes FT8 on the HF bands: callsigns, grid locators and reports, with the audio frequency of each decode |
 | [gfxEQ](gfxEQ) | Graphic equaliser-style spectrum display for audio signals |
-| [GSM Scan](GSM-Scan) | Scans GSM downlink cells (EGSM900, GSM850, DCS1800, PCS1900) and decodes BCCH system information: MCC/MNC, LAC, Cell ID, BSIC, neighbours and flags, with optional CSV logging (external app) |
 | [Horus RX](Horus-RX) | Decodes Horus Binary telemetry from high-altitude balloons and amateur radiosondes (e.g. RS41 running rs41-nfw): callsign, GPS position, altitude, speed and sensors, with a map view (external app) |
 | [Iridium IRA](Iridium-IRA) | Decodes Iridium satellite IRA (Ring Alert) frames in the 1626 MHz L-band: satellite and beam IDs plus the broadcast cell position, with optional logging (external app) |
 | [Level](Level) | Simple RSSI level meter for measuring received signal strength at a given frequency |
-| [LTE Scan](LTE-Scan) | Scans LTE downlink cells across common bands (B1–B28) and lists EARFCN, physical cell ID (PCI) and signal level (RSRP), with optional CSV logging (external app) |
 | [Meteor LRPT](Meteor) | Decodes Meteor-M2 series weather satellite LRPT image transmissions near 137 MHz (external app) |
 | [Morse RX](Morse-RX) | Decodes Morse code (CW) to text |
 | [NOAA](NOAA) | Receives NOAA weather satellite APT audio for image reconstruction |
