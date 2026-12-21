@@ -2,6 +2,8 @@
 
 **3G UMTS Scan** is an external receiver app that scans **UMTS / 3G (W-CDMA) downlink** channels, detects base-station cells and lists their identity and signal strength. It is a passive cell scanner — it does not decode calls or user data.
 
+*See also: [Cellular Scanners overview (2G/3G/4G/5G)](2G,-3G,-4G,-5G--Scanner) — a side-by-side comparison of the GSM, UMTS, LTE and NR scanners.*
+
 # Controls
 
 * **Band** — which UMTS band to scan: **B1** (2100 MHz, default), **B2**, **B4**, **B5**, **B8**.
