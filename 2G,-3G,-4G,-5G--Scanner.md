@@ -15,10 +15,10 @@ All four applications are **100% passive, receive-only cell scanners** that deco
 
 | App (`Receive -> ...`) | Tech | Baseband Tag | Sample Rate / BW | Decoded Channels | Main Decoded Identifiers & Metrics | CSV Log File | Settings File |
 |------------------------|------|--------------|------------------|------------------|------------------------------------|--------------|---------------|
-| **GSM Scan** | 2G GSM | `PGSM` | 2.167 MSPS / 1.75 MHz | FCCH, SCH, BCCH (SI3, SI4, SI2/2bis/2ter) | ARFCN, MCC, MNC, LAC, Cell ID, BSIC (NCC/BCC), FN, Neighbors, RXLEV/TXPWR, GPRS/CBCH, RSSI, SNR, CFO | `/LOGS/GSM_SCAN.CSV` | `rx_gsm.ini` |
-| **3G UMTS Scan** | 3G WCDMA | `PUMT` | 7.68 MSPS / 5.0 MHz | PSCH, SSCH, CPICH, P-CCPCH (BCH MIB/SIB1/SIB3) | UARFCN, PSC, SCG, MCC, MNC, LAC, RAC, Cell ID, SFN, STTD, RSCP, Ec/Io, RSSI, SNR, CFO | `/LOGS/UMTS_SCAN.CSV` | `rx_umts.ini` |
-| **LTE Scan** | 4G LTE | `PLTE` | 1.92 MSPS / 1.75 MHz | PSS, SSS, CRS, PBCH (MIB) | EARFCN, PCI (NID1/NID2), FDD/TDD, CP, BW (1.4–20 MHz), TX Ant, PHICH, SFN, RSRP, RSRQ, RSSI, SNR, CFO | `/LOGS/LTE_SCAN.CSV` | `rx_lte.ini` |
-| **5G NR Scan** | 5G NR FR1 | `PNR5` | 3.84 MSPS (15 kHz) / 7.68 MSPS (30 kHz) | SSB: PSS, SSS, PBCH DMRS, Polar-decoded MIB | GSCN, NR-ARFCN, PCI, SSB/Common SCS, SSB Index, SFN, k_SSB, CORESET#0, SS#0, Access Flags, RSRP, RSRQ, SINR, CFO | `/LOGS/NR_SCAN.CSV` | `rx_nr.ini` |
+| [**GSM Scan**](GSM-Scan) | 2G GSM | `PGSM` | 2.167 MSPS / 1.75 MHz | FCCH, SCH, BCCH (SI3, SI4, SI2/2bis/2ter) | ARFCN, MCC, MNC, LAC, Cell ID, BSIC (NCC/BCC), FN, Neighbors, RXLEV/TXPWR, GPRS/CBCH, RSSI, SNR, CFO | `/LOGS/GSM_SCAN.CSV` | `rx_gsm.ini` |
+| [**3G UMTS Scan**](3G-UMTS-Scan) | 3G WCDMA | `PUMT` | 7.68 MSPS / 5.0 MHz | PSCH, SSCH, CPICH, P-CCPCH (BCH MIB/SIB1/SIB3) | UARFCN, PSC, SCG, MCC, MNC, LAC, RAC, Cell ID, SFN, STTD, RSCP, Ec/Io, RSSI, SNR, CFO | `/LOGS/UMTS_SCAN.CSV` | `rx_umts.ini` |
+| [**LTE Scan**](LTE-Scan) | 4G LTE | `PLTE` | 1.92 MSPS / 1.75 MHz | PSS, SSS, CRS, PBCH (MIB) | EARFCN, PCI (NID1/NID2), FDD/TDD, CP, BW (1.4–20 MHz), TX Ant, PHICH, SFN, RSRP, RSRQ, RSSI, SNR, CFO | `/LOGS/LTE_SCAN.CSV` | `rx_lte.ini` |
+| [**5G NR Scan**](5G-NR-Scan) | 5G NR FR1 | `PNR5` | 3.84 MSPS (15 kHz) / 7.68 MSPS (30 kHz) | SSB: PSS, SSS, PBCH DMRS, Polar-decoded MIB | GSCN, NR-ARFCN, PCI, SSB/Common SCS, SSB Index, SFN, k_SSB, CORESET#0, SS#0, Access Flags, RSRP, RSRQ, SINR, CFO | `/LOGS/NR_SCAN.CSV` | `rx_nr.ini` |
 
 ---
 
