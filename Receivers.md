@@ -26,6 +26,7 @@ Four passive, receive-only cell scanners — GSM, UMTS, LTE and NR. For a side-b
 | [AFSK](AFSK) | Decodes Audio Frequency Shift Keying (Bell 202 / 1200 baud) — used for APRS and similar packet radio |
 | [AIS Boats](AIS-Boats) | Decodes Automatic Identification System (AIS) maritime vessel traffic on 161.975 / 162.025 MHz |
 | [Analog TV](Analog-TV-Receiver) | Receives analogue television video (PAL/NTSC) |
+| [ANT+ RX](ANT-Plus-RX) | Lists ANT+ sensor broadcasts in the 2.4 GHz band (heart rate, power, speed/cadence, temperature, radar and more) with live values and signal strength (external app) |
 | [APRS RX](APRS-RX) | Decodes APRS position reports and messages on 144.800 MHz (EU) / 144.390 MHz (US) |
 | [Audio](Audio-Receivers) | General-purpose audio receiver: AM, NFM, WFM, DSB, LSB, USB |
 | [BLE RX](Bluetooth-Low-Energy-Receiver) | Scans and decodes Bluetooth Low Energy 2.4 GHz advertisement packets |
@@ -60,6 +61,7 @@ Four passive, receive-only cell scanners — GSM, UMTS, LTE and NR. For a side-b
 | [SSTV RX](SSTV-Rx) | Decodes Slow Scan Television (SSTV) image transmissions (Scottie, Martin, SC2 modes) |
 | [SubCar](SubCar) | Decodes sub-GHz car remote keyless entry signals (Suzuki, VW, Subaru, Kia, Ford, Fiat, BMW) |
 | [SubGhzD](SubGhzD) | Decodes sub-GHz OOK/AM remote controls across 45 protocols |
+| [TEMPEST RX](TEMPEST-RX) | Experimental: reconstructs a video display's picture from its unintended RF emanations (van Eck phreaking); receive-only (external app) |
 | [Tetra RX](Tetra-RX) | Decodes TETRA (Terrestrial Trunked Radio) downlink: network parameters, frame structure and call-control events (external app) |
 | [Time Sink](Time-Sink) | Time-domain waveform viewer (oscilloscope): plots the I component of the IQ stream |
 | [TPMS RX](TPMS-Rx) | Decodes Tire Pressure Monitoring System (TPMS) sensor transmissions at 315 / 433.9 MHz |
@@ -67,6 +69,7 @@ Four passive, receive-only cell scanners — GSM, UMTS, LTE and NR. For a side-b
 | [VOR RX](VOR-RX) | Decodes VHF Omnidirectional Range (VOR) aviation navigation beacons (108–117.95 MHz) and shows the bearing to/from the station |
 | [Weather](Weather) | Decodes wireless weather station sensors (26 protocols; temperature, humidity) |
 | [WeatherFax (WeFax)](WeatherFax) | Receives HF weather fax (radiofax) image broadcasts |
+| [Wi-Fi Scanner](Wi-Fi-Scanner) | Passively scans the 2.4 GHz Wi-Fi band (channels 1–13) and lists access points from their beacon frames: SSID, BSSID, channel, security and RSSI (external app) |
 | [WMBus RX](WMBus-RX) | Decodes Wireless M-Bus (wM-Bus) utility meter telemetry at 868 MHz (S / T / C modes) — water, gas, heat and electricity meters |
 | [WSPR RX](WSPR-RX) | Receives and decodes WSPR (Weak Signal Propagation Reporter) beacons: callsign, Maidenhead grid locator, reported power (dBm) and SNR, with a per-station history (external app) |
 
