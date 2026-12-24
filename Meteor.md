@@ -1,6 +1,6 @@
 <img width="800" height="564" alt="meteor-m2en" src="https://github.com/user-attachments/assets/6e6710e5-e036-4a98-98cd-fea26e48b5d5" />
 
-**Meteor LRPT** (menu name **LRPT RX**) is an external receive app for the **Meteor-M N2-3** and **N2-4** weather satellites. It decodes their **LRPT** (Low Rate Picture Transmission) downlink near **137 MHz**, shows the image live on the screen and can save it as a full-size BMP on the SD card.
+**LRPT RX (Meteor)** is an external receive app for the **Meteor-M N2-3** and **N2-4** weather satellites. It decodes their **LRPT** (Low Rate Picture Transmission) downlink near **137 MHz**, shows the image live on the screen and can save it as a full-size BMP on the SD card.
 
 # Where to find it
 
