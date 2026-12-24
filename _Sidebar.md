@@ -156,6 +156,7 @@
 * [2-Tone-TX](2-Tone-TX)
 * [ADS-B(S) TX](ADS-B(S))
 * [Adult Toys](Adult-Toys)
+* [ANT+ TX](ANT-Plus-TX)
 * [APRS TX](APRS-TX)
 * [BHT Xy/EP](BHT)
 * [BLE TX](Bluetooth-Low-Energy-Transmitter)
@@ -165,6 +166,7 @@
 * [EPIRB TX](EPIRB-TX)
 * [Flex TX](Flex-TX)
 * [FlipperTX](FlipperTX)
+* [GPS L1 TX](GPS-L1-TX)
 * [GPS Sim](GPS-Sim)
 * [Hopper](Hopper)
 * [Jammer](Jammer)
@@ -189,7 +191,9 @@
 * [TEDI/LCR](LCR)
 * [TouchTunes](TouchTunes)
 * [TPMS TX](TPMS-TX)
+* [TV TX](TV-TX)
 * [VOR TX](VOR-TX)
+* [Wi-Fi TX](Wi-Fi-TX)
 </details>
 
 <details><summary>🔄 <b><a href="Transceivers">Transceivers</a></b></summary>
