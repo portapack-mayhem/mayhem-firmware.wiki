@@ -2,8 +2,8 @@
 
 The main menu is organized into the following categories:
 
-* [[Receivers|Receivers]] — 51 apps (52 incl. Meteor LRPT, PR #3175 pending)
-* [[Transmitters|Transmitters]] — 37 apps
+* [[Receivers|Receivers]] — 56
+* [[Transmitters|Transmitters]] — 41 apps
 * [[Transceivers|Transceivers]] — 4 apps
 * [[Recon]]
 * [[Capture]]
@@ -16,7 +16,7 @@ The main menu is organized into the following categories:
 * [[Settings]]
 * [[HackRF]]
 
-**Total: 124 apps (125 incl. Meteor LRPT, PR #3175 pending)** 
+**Total: 133 apps**
 
 (Debug's 16 entries are part of Utilities)
 
