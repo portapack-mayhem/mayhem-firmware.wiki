@@ -13,6 +13,7 @@ Transmitter apps generate and broadcast RF signals. The list below covers all tr
 | [2-Tone-TX](2-Tone-TX) | Transmits a Motorola / QCII style two-tone page with configurable Tone A, Tone B |
 | [ADS-B(S) TX](ADS-B(S)) | Transmits ADS-B Mode S aircraft transponder frames — for simulation and testing only |
 | [Adult Toys](Adult-Toys) | Transmits BLE control packets compatible with Love Spouse brand Bluetooth devices |
+| [ANT+ TX](ANT-Plus-TX) | Transmits simulated ANT+ sensor data in the 2.4 GHz band (heart rate, bike power, speed/cadence, temperature, footpod) to test fitness receivers (external app) |
 | [APRS TX](APRS-TX) | Transmits APRS position reports and messages using Bell 202 AFSK at 1200 baud |
 | [BHT Xy/EP](BHT) | Transmits BHT streetlight management protocol (Xylos and EPAR variants) |
 | [BLE TX](Bluetooth-Low-Energy-Transmitter) | Transmits Bluetooth Low Energy 2.4 GHz advertisement packets |
@@ -22,6 +23,7 @@ Transmitter apps generate and broadcast RF signals. The list below covers all tr
 | [EPIRB TX](EPIRB-TX) | Transmits 406 MHz EPIRB distress beacon test signals |
 | [Flex TX](FLEX-TX) | Transmits FLEX paging protocol messages (1600 / 3200 / 6400 baud) |
 | [FlipperTX](FlipperTX) | Transmits sub-GHz signals from Flipper Zero `.sub` capture files |
+| [GPS L1 TX](GPS-L1-TX) | Experimental: transmits a simulated GPS L1 C/A constellation at 1575.42 MHz to spoof a receiver's position; constellation built on-device (external app) |
 | [GPS Sim](GPS-Sim) | Transmits a simulated GPS L1 C/A signal to spoof GPS receiver position |
 | [Hopper](Hopper) | Frequency hopper: transmits a carrier that sweeps across a configurable frequency list |
 | [Jammer](Jammer) | Transmits noise across a frequency range to disrupt communications — use responsibly and legally |
@@ -46,7 +48,9 @@ Transmitter apps generate and broadcast RF signals. The list below covers all tr
 | [TEDI/LCR](LCR) | Transmits TEDI/LCR train identification and signalling protocol messages |
 | [TouchTunes](TouchTunes) | Transmits TouchTunes jukebox IR-over-RF remote control signals |
 | [TPMS TX](TPMS-TX) | Transmits simulated TPMS tyre pressure sensor signals at 315 / 433.9 MHz |
+| [TV TX](TV-TX) | Transmits a still image (BMP) or EBU colour bars as an analogue PAL/NTSC television signal on a chosen channel (external app) |
 | [VOR TX](VOR-TX) | Transmits a simulated VOR aviation navigation beacon for a user-programmable radial (DSB-AM + 9960 Hz subcarrier + optional Morse ID) |
+| [Wi-Fi TX](Wi-Fi-TX) | Transmits 802.11b Wi-Fi beacon frames advertising one or more SSIDs (manual or from a file) on 2.4 GHz channels 1–13 (external app) |
 
 ## HackRF Transmit Power
 
