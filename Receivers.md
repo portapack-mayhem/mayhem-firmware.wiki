@@ -43,7 +43,7 @@ Four passive, receive-only cell scanners — GSM, UMTS, LTE and NR. For a side-b
 | [Horus RX](Horus-RX) | Decodes Horus Binary telemetry from high-altitude balloons and amateur radiosondes (e.g. RS41 running rs41-nfw): callsign, GPS position, altitude, speed and sensors, with a map view (external app) |
 | [Iridium IRA](Iridium-IRA) | Decodes Iridium satellite IRA (Ring Alert) frames in the 1626 MHz L-band: satellite and beam IDs plus the broadcast cell position, with optional logging (external app) |
 | [Level](Level) | Simple RSSI level meter for measuring received signal strength at a given frequency |
-| [LRPT RX (Meteor)](Meteor) | Receives Meteor-M N2-3 / N2-4 weather satellite images (LRPT) on 137.9 / 137.1 MHz with live preview and BMP recording (external app) |
+| [LRPT RX (Meteor)](LRPT-RX-(Meteor)) | Receives Meteor-M N2-3 / N2-4 weather satellite images (LRPT) on 137.9 / 137.1 MHz with live preview and BMP recording (external app) |
 | [Mode‐S EHS](Mode‐S-EHS) | Mode-S Enhanced Surveillance / Comm-B / ACAS-TCAS receiver at 1090 MHz: decodes autopilot intent, airspeeds, upper-air weather and TCAS resolution advisories (external app) |
 | [Morse RX](Morse-RX) | Decodes Morse code (CW) to text |
 | [NOAA](NOAA) | Receives NOAA weather satellite APT audio for image reconstruction |
