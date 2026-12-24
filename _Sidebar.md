@@ -121,7 +121,7 @@
 * [Horus RX](Horus-RX)
 * [Iridium IRA](Iridium-IRA)
 * [Level](Level)
-* [LRPT RX (Meteor)](Meteor)
+* [LRPT RX (Meteor)](LRPT-RX-(Meteor))
 * [Mode‐S EHS](Mode‐S-EHS)
 * [Morse RX](Morse-RX)
 * [NOAA](NOAA)
