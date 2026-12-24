@@ -2,7 +2,7 @@
 
 The main menu is organized into the following categories:
 
-* [[Receivers|Receivers]] — 56
+* [[Receivers|Receivers]] — 56 apps
 * [[Transmitters|Transmitters]] — 41 apps
 * [[Transceivers|Transceivers]] — 4 apps
 * [[Recon]]
