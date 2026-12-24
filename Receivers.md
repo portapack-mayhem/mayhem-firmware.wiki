@@ -1,6 +1,6 @@
 
 > [!TIP]
-> **Apps in this category: 56 apps**
+> **Apps in this category: 56**
 
 Receiver apps decode, display, or log radio signals. The list below covers all receiver apps currently in Mayhem. For signal quality and gain guidance that applies to all receiver apps, see [Receive Quality Issues](Help!-Im-not-receiving-anything!---Receive-Quality-Issues).
 
