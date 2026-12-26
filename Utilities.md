@@ -1,11 +1,12 @@
 
 > [!TIP]
-> **Apps in this category: 20**
+> **Apps in this category: 21**
 
 The Utilities category contains tools and helper applications. Apps marked with ⬡ are external apps stored as `.ppma` files on the SD card and must match the currently running firmware version.
 
 * [Antenna Length](https://github.com/portapack-mayhem/mayhem-firmware/wiki/antennas) ⬡ — Calculates antenna lengths for common antenna types.
 * [Calculator](https://github.com/portapack-mayhem/mayhem-firmware/wiki/Calculator) ⬡ — General-purpose calculator.
+* [Calendar](https://github.com/portapack-mayhem/mayhem-firmware/wiki/Calendar) ⬡ — SD-backed monthly calendar: browse months, add and delete day events, set the device date.
 * [Cart Lock](https://github.com/portapack-mayhem/mayhem-firmware/wiki/Cart-Lock) ⬡ — Shopping cart lock transmitter.
 * [CW Studio](https://github.com/portapack-mayhem/mayhem-firmware/wiki/CW-Studio) — Offline Morse (CW) learning studio: codebook, copy drill, fist coach, QSO phrases and WAV practice export.
 * [Debug](https://github.com/portapack-mayhem/mayhem-firmware/wiki/Debug) — Hardware and software diagnostic tools.
