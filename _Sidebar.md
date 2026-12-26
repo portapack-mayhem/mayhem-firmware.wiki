@@ -115,7 +115,7 @@
 * [ERT Meter](ERT)
 * [Flex RX](Flex-RX)
 * [Fox-Hunt](Fox-Hunt)
-* [FPV-Detect](FPV-Detect)
+* [FPV Video](FPV-Video)
 * [FT8 RX](FT8-RX)
 * [gfxEQ](gfxEQ)
 * [Horus RX](Horus-RX)
