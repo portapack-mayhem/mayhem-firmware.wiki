@@ -37,7 +37,7 @@ Four passive, receive-only cell scanners — GSM, UMTS, LTE and NR. For a side-b
 | [ERT Meter](ERT) | Decodes Encoder Receiver Transmitter (ERT) utility meter transmissions (IDM/SCM) |
 | [Flex RX](Flex-Rx) | Decodes FLEX paging protocol (1600 / 3200 / 6400 baud) |
 | [Fox Hunt](Fox-Hunt) | Signal direction-finding aid: displays received signal level for manual fox-hunting / RDF |
-| [FPV Detect](FPV-Detect) | Detects FPV drone video transmitters in the 5.8 GHz band |
+| [FPV Video](FPV-Video) | Receives and displays analogue 5.8 GHz FPV video (NTSC/PAL) on the screen: 40-channel selector (bands A/B/E/F/R), auto-scan and full-screen mode (external app) |
 | [FT8 RX](FT8-RX) | Decodes FT8 on the HF bands: callsigns, grid locators and reports, with the audio frequency of each decode |
 | [gfxEQ](gfxEQ) | Graphic equaliser-style spectrum display for audio signals |
 | [Horus RX](Horus-RX) | Decodes Horus Binary telemetry from high-altitude balloons and amateur radiosondes (e.g. RS41 running rs41-nfw): callsign, GPS position, altitude, speed and sensors, with a map view (external app) |
