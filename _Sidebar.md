@@ -216,6 +216,7 @@
 
 * [Antenna length](antennas)
 * [Calculator](Calculator)
+* [Calendar](Calendar)
 * [Cart Lock](Cart-Lock)
 * [CW Studio](CW-Studio)
 * [File manager](File-manager)
