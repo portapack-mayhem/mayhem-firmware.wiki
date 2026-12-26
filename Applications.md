@@ -10,7 +10,7 @@ The main menu is organized into the following categories:
 * [[Replay]]
 * [[Remote]]
 * [[Looking-Glass|Looking Glass]]
-* [[Utilities]] — 20 apps
+* [[Utilities]] — 21 apps
   * [[Debug]] — 16 entries
 * [[Games]] — 12 apps
 * [[Settings]]
